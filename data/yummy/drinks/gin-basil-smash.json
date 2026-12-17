@@ -1,0 +1,24 @@
+{
+  "id": "gin-basil-smash",
+  "title": "Gin Basil Smash",
+  "category": "Cocktails",
+  "subtitle": "Smaragdgrüner Hamburger Klassiker mit frischem Basilikum, Zitrone und Dry Gin",
+  "image": "images/yummy/basil-smash.jpg",
+  "glass": "Vorgekühlter Tumbler auf Eis",
+  "garnish": "Kleiner Basilikumzweig",
+  "tasteProfile": ["Kräutrig", "Frisch", "Säuerlich"],
+  "occasion": "Sommerabend & Dinner mit Freunden",
+  "ingredients": [
+    { "name": "Dry Gin", "amount": "6 cl" },
+    { "name": "Frischer Zitronensaft", "amount": "2,5 cl" },
+    { "name": "Zuckersirup (1:1)", "amount": "2 cl" },
+    { "name": "Frisches Basilikum (inkl. Stiele)", "amount": "1 kräftige Handvoll" }
+  ],
+  "steps": [
+    "Basilikum mit Zuckersirup im Shaker sanft mit dem Stößel andrücken, damit die ätherischen Öle frei werden.",
+    "Gin, frischen Zitronensaft und reichlich Eiswürfel dazugeben und 15 Sekunden kräftig schütteln.",
+    "Doppelt durch ein Feinsieb auf frisches Eis in einen Tumbler abseihen und mit einem Basilikumblatt garnieren."
+  ],
+  "tastingNotes": "Knallgrün und unglaublich aromatisch – die Stiele unbedingt mitshaken, da dort besonders viel Geschmack steckt.",
+  "rating": 5
+}

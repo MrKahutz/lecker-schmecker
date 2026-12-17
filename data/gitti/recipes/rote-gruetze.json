@@ -1,0 +1,29 @@
+{
+  "id": "rote-gruetze",
+  "world": "gitti",
+  "title": "Norddeutsche Rote Grütze mit Vanillesoße",
+  "subtitle": "Fruchtig aus Sommerbeeren, nicht zu süß und herrlich samtig",
+  "category": "Desserts & Süßes",
+  "prepMinutes": 10,
+  "cookMinutes": 10,
+  "servings": 4,
+  "image": "images/gitti/rote-gruetze.jpg",
+  "tags": ["Dessert", "Beeren", "Klassiker"],
+  "veggie": true,
+  "ingredients": [
+    { "name": "Gemischte rote Beeren (Kirschen, Himbeeren, Johannisbeeren)", "amount": 600, "unit": "g", "note": "frisch oder TK" },
+    { "name": "Roter Trauben- oder Kirschsaft", "amount": 300, "unit": "ml" },
+    { "name": "Zucker", "amount": 60, "unit": "g" },
+    { "name": "Vanillezucker", "amount": 1, "unit": "Päckchen" },
+    { "name": "Speisestärke", "amount": 35, "unit": "g" },
+    { "name": "Kaltes Wasser", "amount": 5, "unit": "EL", "note": "zum Anrühren der Stärke" },
+    { "name": "Vanillesoße oder flüssige Sahne", "amount": 250, "unit": "ml", "note": "zum Servieren" }
+  ],
+  "steps": [
+    "Den Saft mit Zucker und Vanillezucker in einem Topf aufkochen. Die Beeren dazugeben und 3 Minuten sanft köcheln lassen, sodass sie noch leicht in Form bleiben.",
+    "Die Speisestärke mit dem kalten Wasser in einer kleinen Tasse klümpchenfrei glatt rühren.",
+    "Die angerührte Stärke unter ständigem Rühren in die kochenden Früchte gießen und 2 Minuten leicht aufkochen, bis die Grütze glänzend eindickt.",
+    "In eine Glasschüssel oder vier Dessertschälchen füllen und abkühlen lassen. Mit kühler Vanillesoße oder einem Schuss Sahne servieren."
+  ],
+  "tips": "Wer mag, streut direkt auf die noch warme Grütze einen Hauch Zucker – so bildet sich beim Abkühlen keine Haut."
+}

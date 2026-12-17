@@ -1,0 +1,25 @@
+{
+  "name": "Gittis Rezepte",
+  "short_name": "Gittis Rezepte",
+  "description": "Unser warmes Familien-Kochbuch",
+  "lang": "de",
+  "start_url": "/lecker-schmecker/gitti/",
+  "scope": "/lecker-schmecker/gitti/",
+  "display": "standalone",
+  "background_color": "#FAF6F0",
+  "theme_color": "#FAF6F0",
+  "icons": [
+    {
+      "src": "/lecker-schmecker/gitti/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/lecker-schmecker/gitti/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

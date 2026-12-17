@@ -1,0 +1,24 @@
+{
+  "id": "negroni-sbagliato",
+  "title": "Negroni Sbagliato",
+  "category": "Aperitifs",
+  "subtitle": "Spritzige Mailänder Variante mit Prosecco statt Gin – bitter-fruchtig und leicht",
+  "image": "images/yummy/negroni-sbagliato.jpg",
+  "glass": "Tumbler auf großem Eiswürfel",
+  "garnish": "Frische Orangenzeste",
+  "tasteProfile": ["Bitter-süß", "Prickelnd", "Zitrus"],
+  "occasion": "Aperitivo auf dem Balkon",
+  "ingredients": [
+    { "name": "Campari", "amount": "3 cl" },
+    { "name": "Roter Wermut (z. B. Antica Formula)", "amount": "3 cl" },
+    { "name": "Trockener Prosecco", "amount": "6 cl" },
+    { "name": "Orangenscheibe oder Zeste", "amount": "1 Stück" }
+  ],
+  "steps": [
+    "Ein Tumbler-Glas mit einem großen, klaren Eiswürfel füllen.",
+    "Campari und roten Wermut direkt über das Eis gießen und kurz umrühren.",
+    "Mit gut gekühltem Prosecco auffüllen, vorsichtig einmal anheben und mit Orangenzeste ausdrücken."
+  ],
+  "tastingNotes": "Entspannter als der klassische Negroni und ideal für den späten Nachmittag. Passt super zu Oliven, Chips oder Burrata.",
+  "rating": 5
+}

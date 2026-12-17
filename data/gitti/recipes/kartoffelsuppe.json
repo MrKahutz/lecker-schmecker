@@ -1,0 +1,34 @@
+{
+  "id": "kartoffelsuppe",
+  "world": "gitti",
+  "title": "Omas cremige Kartoffelsuppe",
+  "subtitle": "Herzhaft mit Wurzelgemüse, Majoran und auf Wunsch Würstchen",
+  "category": "Suppen & Eintöpfe",
+  "prepMinutes": 15,
+  "cookMinutes": 25,
+  "servings": 4,
+  "image": "images/gitti/kartoffelsuppe.jpg",
+  "tags": ["Wärmend", "Alltag", "Hausmannskost"],
+  "veggie": true,
+  "ingredients": [
+    { "name": "Mehligkochende Kartoffeln", "amount": 800, "unit": "g", "note": "geschält und gewürfelt" },
+    { "name": "Möhren", "amount": 2, "unit": "Stück", "note": "in dünnen Scheiben" },
+    { "name": "Stange Lauch", "amount": 1, "unit": "Stück", "note": "gewaschen und in Ringe geschnitten" },
+    { "name": "Knollensellerie", "amount": 150, "unit": "g", "note": "klein gewürfelt" },
+    { "name": "Zwiebel", "amount": 1, "unit": "Stück", "note": "gewürfelt" },
+    { "name": "Butter", "amount": 30, "unit": "g" },
+    { "name": "Gemüsebrühe", "amount": 1000, "unit": "ml" },
+    { "name": "Sahne", "amount": 100, "unit": "ml" },
+    { "name": "Getrockneter Majoran", "amount": 1, "unit": "TL" },
+    { "name": "Frisch geriebene Muskatnuss", "amount": 1, "unit": "Prise" },
+    { "name": "Frische Petersilie", "amount": 1, "unit": "Bund", "note": "gehackt" }
+  ],
+  "steps": [
+    "Kartoffeln, Sellerie und Zwiebel schälen und in etwa gleich große Würfel schneiden. Möhren in Scheiben und Lauch in feine Ringe schneiden.",
+    "Die Butter in einem großen Suppentopf erhitzen. Zwiebel, Lauch, Möhren und Sellerie darin 5 Minuten glasig andünsten, ohne dass das Gemüse braun wird.",
+    "Die Kartoffelwürfel dazugeben, kurz mitdünsten und mit der heißen Gemüsebrühe aufgießen. Majoran zugeben und zugedeckt 20 Minuten weich kochen.",
+    "Etwa ein Drittel des Gemüses mit einer Kelle herausnehmen, den Rest im Topf fein pürieren oder mit dem Kartoffelstampfer sämig drücken.",
+    "Das herausgenommene Gemüse zurück in die Suppe geben, die Sahne einrühren und alles noch 3 Minuten sanft erhitzen. Mit Salz, Pfeffer und Muskatnuss abschmecken und mit viel Petersilie servieren."
+  ],
+  "tips": "Schmeckt am nächsten Tag fast noch besser. Dazu passen geröstete Brotwürfel oder Bockwürstchen."
+}

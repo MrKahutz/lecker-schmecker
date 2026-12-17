@@ -1,0 +1,39 @@
+{
+  "id": "zitronen-ricotta-kuchen",
+  "world": "yummy",
+  "title": "Saftiger Zitronen-Ricotta-Kuchen",
+  "subtitle": "Italienisch inspiriert, wunderbar locker dank Ricotta und viel frischem Bio-Zitronenabrieb",
+  "category": "Backen & Süßes",
+  "prepMinutes": 15,
+  "cookMinutes": 45,
+  "servings": 10,
+  "servingsLabel": "Stücke",
+  "image": "images/yummy/zitronen-ricotta-kuchen.jpg",
+  "bakingPan": {
+    "type": "round",
+    "sizeA": 24,
+    "label": "Springform Ø 24 cm"
+  },
+  "tags": ["Kuchen", "Zitrone", "Wochenende"],
+  "veggie": true,
+  "ingredients": [
+    { "name": "Ricotta", "amount": 250, "unit": "g", "aisle": "Kühlregal & Milch" },
+    { "name": "Weiche Butter", "amount": 120, "unit": "g", "aisle": "Kühlregal & Milch" },
+    { "name": "Zucker", "amount": 180, "unit": "g", "aisle": "Backzutaten" },
+    { "name": "Eier", "amount": 3, "unit": "Stück", "aisle": "Kühlregal & Milch" },
+    { "name": "Bio-Zitronen", "amount": 2, "unit": "Stück", "note": "feiner Abrieb + 4 EL Saft", "aisle": "Obst & Gemüse" },
+    { "name": "Weizenmehl", "amount": 200, "unit": "g", "aisle": "Backzutaten" },
+    { "name": "Gemahlene Mandeln", "amount": 60, "unit": "g", "aisle": "Backzutaten" },
+    { "name": "Backpulver", "amount": 2, "unit": "TL", "aisle": "Backzutaten" },
+    { "name": "Salz", "amount": 1, "unit": "Prise", "aisle": "Gewürze & Öle" },
+    { "name": "Puderzucker", "amount": 2, "unit": "EL", "note": "zum Bestäuben", "aisle": "Backzutaten" }
+  ],
+  "steps": [
+    "Den Backofen auf 175 °C Ober-/Unterhitze vorheizen. Den Boden der Springform mit Backpapier auslegen und den Rand leicht buttern.",
+    "Weiche Butter, Zucker und den Zitronenabrieb in einer Schüssel 4 Minuten sehr hell und luftig aufschlagen.",
+    "Die Eier einzeln nacheinander unterrühren, danach Ricotta und Zitronensaft kurz glatt unterheben.",
+    "Mehl, gemahlene Mandeln, Backpulver und Salz mischen und nur so lange unter den Teig heben, bis gerade keine Mehlnester mehr sichtbar sind.",
+    "Den Teig in die Form streichen und 45 Minuten goldbraun backen (Stäbchenprobe). 15 Minuten in der Form ruhen lassen, dann auf einem Gitter auskühlen und vor dem Anschneiden mit Puderzucker bestäuben."
+  ],
+  "tips": "Bleibt abgedeckt problemlos drei Tage saftig – zum Espresso am nächsten Morgen fast noch besser."
+}

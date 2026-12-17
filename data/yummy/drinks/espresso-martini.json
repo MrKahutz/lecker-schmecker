@@ -1,0 +1,24 @@
+{
+  "id": "espresso-martini",
+  "title": "Espresso Martini",
+  "category": "Cocktails",
+  "subtitle": "Samtiger Crema-Schaum, frisch gezogener Espresso und feine Kaffeelikör-Note",
+  "image": "images/yummy/espresso-martini.jpg",
+  "glass": "Vorgekühlte Coupette",
+  "garnish": "3 geröstete Kaffeebohnen",
+  "tasteProfile": ["Röstig", "Samtig", "Ausgewogen süß"],
+  "occasion": "Nach dem Essen statt Dessert",
+  "ingredients": [
+    { "name": "Wodka", "amount": "5 cl" },
+    { "name": "Frisch bezogener Espresso (abgekühlt)", "amount": "3 cl" },
+    { "name": "Kaffeelikör (z. B. Mr Black)", "amount": "2 cl" },
+    { "name": "Zuckersirup", "amount": "1 cl" }
+  ],
+  "steps": [
+    "Espresso frisch ziehen und 2 Minuten leicht abkühlen lassen, damit das Eis im Shaker nicht sofort verwässert.",
+    "Alle Zutaten mit viel kaltem Eis in den Shaker geben und 15 Sekunden sehr kräftig schütteln, bis sich eine dichte Crema bildet.",
+    "Fein in eine eisgekühlte Coupette abseihen und mit drei Kaffeebohnen krönen."
+  ],
+  "tastingNotes": "Mit Mr Black statt Kahlúa deutlich kaffeeintensiver und weniger sirupartig.",
+  "rating": 4
+}

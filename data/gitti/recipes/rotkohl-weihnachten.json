@@ -1,0 +1,34 @@
+{
+  "id": "rotkohl-weihnachten",
+  "world": "gitti",
+  "title": "Weihnachts-Rotkohl mit Apfel und Nelke",
+  "subtitle": "Fein geschmort mit Apfelsaft, Gewürzen und Johannisbeergelee",
+  "category": "Feste & Weihnachten",
+  "prepMinutes": 20,
+  "cookMinutes": 60,
+  "servings": 6,
+  "image": "images/gitti/rotkohl.jpg",
+  "tags": ["Weihnachten", "Festtag", "Vorbereitbar"],
+  "veggie": true,
+  "ingredients": [
+    { "name": "Rotkohlkopf", "amount": 1000, "unit": "g", "note": "fein gehobelt" },
+    { "name": "Säuerliche Äpfel", "amount": 2, "unit": "Stück", "note": "geschält und gewürfelt" },
+    { "name": "Zwiebel", "amount": 1, "unit": "Stück", "note": "fein gewürfelt" },
+    { "name": "Butter oder Gänseschmalz", "amount": 40, "unit": "g" },
+    { "name": "Zucker", "amount": 2, "unit": "EL" },
+    { "name": "Apfelessig", "amount": 4, "unit": "EL" },
+    { "name": "Apfelsaft", "amount": 250, "unit": "ml" },
+    { "name": "Johannisbeergelee", "amount": 2, "unit": "EL" },
+    { "name": "Lorbeerblätter", "amount": 2, "unit": "Stück" },
+    { "name": "Gewürznelken", "amount": 3, "unit": "Stück" },
+    { "name": "Zimtstange", "amount": 1, "unit": "Stück" }
+  ],
+  "steps": [
+    "Den Rotkohl putzen, vierteln, den Strunk herausschneiden und den Kohl in feine Streifen hobeln. Zwiebel und Äpfel würfeln.",
+    "Butter in einem großen Bräter schmelzen, den Zucker darin leicht karamellisieren lassen und die Zwiebel 3 Minuten glasig dünsten.",
+    "Rotkohl und Apfelwürfel dazugeben, gut durchmischen und sofort mit Apfelessig und Apfelsaft ablöschen, damit die kräftige Farbe erhalten bleibt.",
+    "Lorbeerblätter, Nelken und Zimtstange (am besten in einem Tee-Ei) sowie 1 TL Salz einlegen. Zugedeckt bei kleiner Hitze 60 Minuten weich schmoren, dabei gelegentlich umrühren.",
+    "Die Gewürze herausnehmen, das Johannisbeergelee unterrühren und den Rotkohl mit Salz, Pfeffer und nach Belieben noch einem Spritzer Essig abschmecken."
+  ],
+  "tips": "Unbedingt schon am Vortag kochen – einmal aufgewärmt zieht das Aroma noch viel tiefer ein."
+}

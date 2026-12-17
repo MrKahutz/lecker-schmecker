@@ -1,0 +1,31 @@
+{
+  "id": "burrata-pfirsich-salat",
+  "world": "yummy",
+  "title": "Burrata mit gegrilltem Pfirsich & Basilikumöl",
+  "subtitle": "Sommerlicher Teller aus cremiger Burrata, karamellisierten Pfirsichen, Pistazien und gutem Olivenöl",
+  "category": "Salate & Leichtes",
+  "prepMinutes": 10,
+  "cookMinutes": 5,
+  "servings": 2,
+  "image": "images/yummy/burrata-pfirsich.jpg",
+  "tags": ["Sommer", "Schnell", "Gäste"],
+  "veggie": true,
+  "ingredients": [
+    { "name": "Burrata", "amount": 2, "unit": "Stück", "aisle": "Kühlregal & Milch" },
+    { "name": "Reife Pfirsiche oder Nektarinen", "amount": 2, "unit": "Stück", "note": "in Spalten", "aisle": "Obst & Gemüse" },
+    { "name": "Rucola", "amount": 60, "unit": "g", "aisle": "Obst & Gemüse" },
+    { "name": "Geröstete Pistazien", "amount": 30, "unit": "g", "note": "grob gehackt", "aisle": "Vorrat & Trockenes" },
+    { "name": "Frisches Basilikum", "amount": 0.5, "unit": "Bund", "aisle": "Obst & Gemüse" },
+    { "name": "Gutes Olivenöl", "amount": 3, "unit": "EL", "aisle": "Gewürze & Öle" },
+    { "name": "Honig", "amount": 1, "unit": "EL", "aisle": "Gewürze & Öle" },
+    { "name": "Weißer Balsamico", "amount": 1, "unit": "EL", "aisle": "Gewürze & Öle" },
+    { "name": "Flockensalz & schwarzer Pfeffer", "note": "nach Geschmack", "aisle": "Gewürze & Öle" }
+  ],
+  "steps": [
+    "Eine Grillpfanne stark erhitzen. Die Pfirsichspalten dünn mit 1 EL Olivenöl bestreichen und von jeder Seite 2 Minuten angrillen, bis feine Grillstreifen entstehen.",
+    "Rucola auf einer flachen Platte verteilen, die warmen Pfirsiche darauflegen und die Burrata in der Mitte behutsam aufreißen.",
+    "Übriges Olivenöl, weißen Balsamico und Honig kurz verrühren und über den Teller träufeln.",
+    "Mit gehackten Pistazien, frischen Basilikumblättern, Flockensalz und frisch gemahlenem Pfeffer vollenden."
+  ],
+  "tips": "Burrata 20 Minuten vor dem Servieren aus dem Kühlschrank nehmen – bei Zimmertemperatur ist der Kern am cremigsten."
+}

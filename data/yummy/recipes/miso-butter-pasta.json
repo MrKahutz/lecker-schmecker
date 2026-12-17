@@ -1,0 +1,32 @@
+{
+  "id": "miso-butter-pasta",
+  "world": "yummy",
+  "title": "Miso-Butter-Spaghetti mit Parmesan",
+  "subtitle": "Umami-cremige 20-Minuten-Pasta mit weißem Miso, brauner Butter und geröstetem Sesam",
+  "category": "Pasta & Bowls",
+  "prepMinutes": 5,
+  "cookMinutes": 15,
+  "servings": 2,
+  "image": "images/yummy/miso-butter-pasta.jpg",
+  "tags": ["Feierabend", "Umami", "Unter 20 Min"],
+  "veggie": true,
+  "ingredients": [
+    { "name": "Spaghetti oder Linguine", "amount": 220, "unit": "g", "aisle": "Vorrat & Trockenes" },
+    { "name": "Butter", "amount": 45, "unit": "g", "aisle": "Kühlregal & Milch" },
+    { "name": "Helle Miso-Paste (Shiro Miso)", "amount": 2, "unit": "EL", "aisle": "Gewürze & Öle" },
+    { "name": "Knoblauchzehe", "amount": 2, "unit": "Stück", "note": "fein gehackt", "aisle": "Obst & Gemüse" },
+    { "name": "Parmesan", "amount": 50, "unit": "g", "note": "frisch gerieben", "aisle": "Kühlregal & Milch" },
+    { "name": "Bio-Zitrone", "amount": 0.5, "unit": "Stück", "note": "Abrieb & etwas Saft", "aisle": "Obst & Gemüse" },
+    { "name": "Frühlingszwiebeln", "amount": 2, "unit": "Stück", "note": "in feinen Ringen", "aisle": "Obst & Gemüse" },
+    { "name": "Gerösteter Sesam", "amount": 1, "unit": "EL", "aisle": "Vorrat & Trockenes" },
+    { "name": "Schwarzer Pfeffer", "note": "frisch gemahlen", "aisle": "Gewürze & Öle" }
+  ],
+  "steps": [
+    "Einen großen Topf mit leicht gesalzenem Wasser aufsetzen (weniger Salz als üblich, da Miso salzig ist) und die Spaghetti 9 Minuten al dente kochen. Vor dem Abgießen eine große Tasse Nudelwasser abschöpfen.",
+    "Während die Pasta kocht, die Butter in einer breiten Pfanne bei mittlerer Hitze 3 Minuten leicht nussig bräunen. Gehackten Knoblauch zugeben und 45 Sekunden duftend anschwitzen.",
+    "Die Pfanne von der Hitze nehmen. Miso-Paste mit 4 EL heißem Nudelwasser glatt rühren und in die Pfanne geben.",
+    "Die abgetropften Spaghetti direkt in die Pfanne geben, Parmesan und nach Bedarf weitere 3–4 EL Nudelwasser einrühren und 1 Minute kräftig schwenken, bis eine glänzende Emulsion entsteht.",
+    "Mit Zitronenabrieb, einem Spritzer Zitronensaft und frisch gemahlenem Pfeffer abschmecken. Mit Frühlingszwiebeln und geröstetem Sesam toppen und sofort servieren."
+  ],
+  "tips": "Ein paar gebratene Shiitake-Pilze oder grüner Spargel passen hervorragend dazu, wenn noch Gemüse weg muss."
+}
