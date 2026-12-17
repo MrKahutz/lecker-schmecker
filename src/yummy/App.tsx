@@ -439,7 +439,12 @@ export default function App() {
               setTab('rezepte');
             }}
           >
-            <span className="y-brand-mark" aria-hidden="true">Y</span>
+            <img
+              className="y-brand-icon"
+              src={resolveAsset('yummy/icons/icon.svg')}
+              alt=""
+              aria-hidden="true"
+            />
             <span className="y-brand-word">Yummy</span>
           </button>
 

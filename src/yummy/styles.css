@@ -297,32 +297,13 @@ img {
   background: transparent;
 }
 
-.y-brand-mark {
-  width: 28px;
-  height: 28px;
+.y-brand-icon {
+  width: 30px;
+  height: 30px;
   border-radius: var(--r-chip);
-  background: var(--surface);
   border: 1px solid var(--line);
-  box-shadow: var(--card-bevel), var(--shadow-sm);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-display);
-  font-size: 1rem;
-  font-weight: 500;
-  color: var(--ink);
-  position: relative;
-}
-
-.y-brand-mark::after {
-  content: '';
-  position: absolute;
-  right: 4px;
-  bottom: 4px;
-  width: 4px;
-  height: 4px;
-  border-radius: 50%;
-  background: var(--accent);
+  box-shadow: var(--shadow-sm);
+  flex-shrink: 0;
 }
 
 .y-brand-word {

@@ -1,10 +1,11 @@
-const CACHE_NAME = 'gitti-rezepte-v4';
+const CACHE_NAME = 'gitti-rezepte-v5';
 const CORE_URLS = [
   '/lecker-schmecker/gitti/',
   '/lecker-schmecker/gitti/index.html',
   '/lecker-schmecker/gitti/manifest.webmanifest',
-  '/lecker-schmecker/gitti/icons/icon-192.png',
-  '/lecker-schmecker/gitti/icons/icon-512.png',
+  '/lecker-schmecker/gitti/icons/icon.svg',
+  '/lecker-schmecker/gitti/icons/icon-192.png?v=2',
+  '/lecker-schmecker/gitti/icons/icon-512.png?v=2',
 ];
 
 self.addEventListener('install', (event) => {

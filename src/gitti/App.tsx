@@ -143,7 +143,13 @@ export default function App() {
   return (
     <div className="gitti-shell gitti-fade" key="gitti-home">
       <header className="gitti-header">
-        <div>
+        <div className="gitti-brand-row">
+          <img
+            className="gitti-brand-icon"
+            src={resolveAsset('gitti/icons/icon.svg')}
+            alt=""
+            aria-hidden="true"
+          />
           <h1 className="gitti-brand">Gittis Rezepte</h1>
         </div>
         <div className="gitti-count">

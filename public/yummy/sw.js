@@ -1,10 +1,11 @@
-const CACHE_NAME = 'yummy-app-v4';
+const CACHE_NAME = 'yummy-app-v5';
 const CORE_URLS = [
   '/lecker-schmecker/yummy/',
   '/lecker-schmecker/yummy/index.html',
   '/lecker-schmecker/yummy/manifest.webmanifest',
-  '/lecker-schmecker/yummy/icons/icon-192.png',
-  '/lecker-schmecker/yummy/icons/icon-512.png',
+  '/lecker-schmecker/yummy/icons/icon.svg',
+  '/lecker-schmecker/yummy/icons/icon-192.png?v=2',
+  '/lecker-schmecker/yummy/icons/icon-512.png?v=2',
 ];
 
 self.addEventListener('install', (event) => {

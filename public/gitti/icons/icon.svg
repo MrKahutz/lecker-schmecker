@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="g-bg" cx="45%" cy="34%" r="76%">
+      <stop offset="0%" stop-color="#c66035" />
+      <stop offset="100%" stop-color="#983d1b" />
+    </radialGradient>
+  </defs>
+
+  <!-- Warm terracotta full-bleed canvas (safe for Android/iOS masks) -->
+  <rect width="512" height="512" fill="url(#g-bg)" />
+
+  <g transform="translate(256 260) scale(1.06) translate(-256 -256)">
+    <!-- Botanical sage herb sprig tucked neatly behind top-right page -->
+    <g transform="translate(334, 146) rotate(14)">
+      <path
+        d="M 0 56 C 4 28, 12 8, 24 -18"
+        fill="none"
+        stroke="#bad5c0"
+        stroke-width="7"
+        stroke-linecap="round"
+      />
+      <ellipse cx="-2" cy="22" rx="9.5" ry="18.5" transform="rotate(-38 -2 22)" fill="#a8c7af" />
+      <ellipse cx="22" cy="18" rx="9.5" ry="18.5" transform="rotate(42 22 18)" fill="#a8c7af" />
+      <ellipse cx="6" cy="-4" rx="8.5" ry="16.5" transform="rotate(-30 6 -4)" fill="#bad5c0" />
+      <ellipse cx="28" cy="-6" rx="8.5" ry="16.5" transform="rotate(38 28 -6)" fill="#bad5c0" />
+      <ellipse cx="25" cy="-24" rx="7.5" ry="14.5" transform="rotate(14 25 -24)" fill="#c7e0cc" />
+    </g>
+
+    <!-- Open archival cookbook centered inside safe zone -->
+    <g transform="translate(0, 12)">
+      <!-- Linen cover -->
+      <rect x="116" y="182" width="280" height="174" rx="16" fill="#e7dac7" />
+
+      <!-- Left page -->
+      <path
+        d="M 130 172 C 170 162, 224 166, 252 188 V 338 C 224 320, 170 318, 130 326 Z"
+        fill="#faf6f0"
+      />
+
+      <!-- Right page -->
+      <path
+        d="M 382 172 C 342 162, 288 166, 260 188 V 338 C 288 320, 342 318, 382 326 Z"
+        fill="#f4ede2"
+      />
+
+      <!-- Spine line -->
+      <line x1="256" y1="186" x2="256" y2="340" stroke="#c8b8a2" stroke-width="4" stroke-linecap="round" />
+
+      <!-- Handwritten-feel recipe lines on left page -->
+      <g stroke="#cbbba6" stroke-width="6.5" stroke-linecap="round">
+        <line x1="156" y1="212" x2="224" y2="216" />
+        <line x1="156" y1="238" x2="218" y2="241" />
+        <line x1="156" y1="264" x2="226" y2="267" />
+        <line x1="156" y1="290" x2="206" y2="292" />
+      </g>
+
+      <!-- Warm terracotta heart mark on right page -->
+      <path
+        d="M 320 274 C 320 274, 289 253, 289 232 C 289 219, 298 211, 309 211 C 315 211, 318 215, 320 219 C 322 215, 325 211, 331 211 C 342 211, 351 219, 351 232 C 351 253, 320 274, 320 274 Z"
+        fill="#b4532a"
+      />
+
+      <!-- Warm golden-ochre ribbon bookmark -->
+      <path
+        d="M 244 334 H 268 V 384 L 256 372 L 244 384 Z"
+        fill="#e7b679"
+      />
+    </g>
+  </g>
+</svg>
