@@ -72,20 +72,20 @@ export function GittiRecipeDetail({
     <article>
       <div className="gitti-topbar no-print">
         <button type="button" className="gitti-btn" onClick={onBack}>
-          <ArrowLeft size={20} strokeWidth={1.75} />
-          Zurück zur Übersicht
+          <ArrowLeft size={18} strokeWidth={1.6} />
+          Übersicht
         </button>
 
         <div className="gitti-detail-actions">
           <button
             type="button"
-            className={`gitti-btn ${isFavorite ? 'gitti-btn-primary' : ''}`}
+            className={`gitti-btn ${isFavorite ? 'gitti-btn-fav' : ''}`}
             onClick={() => onToggleFavorite(recipe.id)}
             aria-pressed={isFavorite}
           >
             <Heart
-              size={20}
-              strokeWidth={1.75}
+              size={18}
+              strokeWidth={1.6}
               fill={isFavorite ? 'currentColor' : 'none'}
             />
             {isFavorite ? 'Liebling' : 'Merken'}
@@ -96,7 +96,7 @@ export function GittiRecipeDetail({
             className="gitti-btn gitti-btn-primary"
             onClick={() => setCookModeOpen(true)}
           >
-            <CookingPot size={20} strokeWidth={1.75} />
+            <CookingPot size={18} strokeWidth={1.6} />
             Kochmodus
           </button>
 
@@ -105,7 +105,7 @@ export function GittiRecipeDetail({
             className="gitti-btn"
             onClick={() => window.print()}
           >
-            <Printer size={20} strokeWidth={1.75} />
+            <Printer size={18} strokeWidth={1.6} />
             Drucken
           </button>
         </div>
@@ -119,22 +119,22 @@ export function GittiRecipeDetail({
         />
 
         <div>
-          <span className="gitti-detail-cat">{recipe.category}</span>
+          <p className="gitti-eyebrow">{recipe.category}</p>
           <h1 className="gitti-detail-title">{recipe.title}</h1>
           {recipe.subtitle && <p className="gitti-detail-sub">{recipe.subtitle}</p>}
 
           <div className="gitti-meta-strip">
             <span className="gitti-meta-item">
-              <Clock size={18} strokeWidth={1.75} />
-              Gesamt {totalMinutes} Min.
+              <Clock size={18} strokeWidth={1.6} />
+              Gesamt {totalMinutes} Min
             </span>
             {recipe.cookMinutes ? (
               <span className="gitti-meta-item">
-                Vorbereitung {recipe.prepMinutes} Min. · Kochen/Backen {recipe.cookMinutes} Min.
+                Vorbereitung {recipe.prepMinutes} Min · Kochen {recipe.cookMinutes} Min
               </span>
             ) : null}
             <span className="gitti-meta-item">
-              <Users size={18} strokeWidth={1.75} />
+              <Users size={18} strokeWidth={1.6} />
               {servings} {recipe.servingsLabel ?? 'Portionen'}
             </span>
           </div>
@@ -180,7 +180,7 @@ export function GittiRecipeDetail({
                 disabled={servings <= 1}
                 onClick={() => setServings((s) => Math.max(1, s - 1))}
               >
-                <Minus size={20} strokeWidth={2} />
+                <Minus size={18} strokeWidth={1.8} />
               </button>
               <span className="gitti-scaler-value">{servings}</span>
               <button
@@ -190,7 +190,7 @@ export function GittiRecipeDetail({
                 disabled={servings >= 30}
                 onClick={() => setServings((s) => Math.min(30, s + 1))}
               >
-                <Plus size={20} strokeWidth={2} />
+                <Plus size={18} strokeWidth={1.8} />
               </button>
             </div>
           </div>
@@ -212,7 +212,7 @@ export function GittiRecipeDetail({
                         aria-pressed={isChecked}
                       >
                         <span className="gitti-ing-check" aria-hidden="true">
-                          {isChecked && <Check size={16} strokeWidth={2.5} />}
+                          {isChecked && <Check size={14} strokeWidth={2.4} />}
                         </span>
                         <span className="gitti-ing-text">
                           {(amountText || ing.unit) && (
@@ -268,13 +268,13 @@ export function GittiRecipeDetail({
                 onClick={() => setOriginalOpen((open) => !open)}
               >
                 <span style={{ display: 'inline-flex', alignItems: 'center', gap: 10 }}>
-                  <FileText size={20} strokeWidth={1.75} />
+                  <FileText size={18} strokeWidth={1.6} color="var(--muted)" />
                   Original-Rezept ansehen
                 </span>
                 {originalOpen ? (
-                  <ChevronUp size={22} strokeWidth={1.75} />
+                  <ChevronUp size={20} strokeWidth={1.6} color="var(--muted)" />
                 ) : (
-                  <ChevronDown size={22} strokeWidth={1.75} />
+                  <ChevronDown size={20} strokeWidth={1.6} color="var(--muted)" />
                 )}
               </button>
 
@@ -296,7 +296,7 @@ export function GittiRecipeDetail({
                           >
                             <img src={resolved} alt={`Original-Zettel ${i + 1}`} />
                             <span className="gitti-original-zoom-hint">
-                              <ZoomIn size={16} strokeWidth={1.75} />
+                              <ZoomIn size={16} strokeWidth={1.6} />
                               Zum Vergrößern antippen
                             </span>
                           </button>
@@ -335,7 +335,7 @@ export function GittiRecipeDetail({
               className="gitti-btn"
               onClick={() => setLightboxImg(null)}
             >
-              <X size={20} strokeWidth={1.75} />
+              <X size={18} strokeWidth={1.6} />
               Schließen
             </button>
           </div>

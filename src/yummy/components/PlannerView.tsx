@@ -50,25 +50,26 @@ export function PlannerView({
     <section>
       <div className="y-page-head">
         <div>
+          <p className="y-eyebrow">Montag bis Sonntag · {plan.length} geplant</p>
           <h1 className="y-page-title">Wochenplaner</h1>
           <p className="y-page-sub">
-            Gerichte für Montag bis Sonntag planen – alle Zutaten landen direkt addiert auf der Einkaufsliste.
+            Alle geplanten Gerichte landen automatisch addiert auf der Einkaufsliste
           </p>
         </div>
 
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+        <div className="y-actions-row">
           <button type="button" className="y-btn" onClick={onAutoFillWeek}>
-            <Shuffle size={15} strokeWidth={1.75} />
+            <Shuffle size={16} strokeWidth={1.6} />
             Woche vorschlagen
           </button>
           {plan.length > 0 && (
             <>
               <button type="button" className="y-btn y-btn-primary" onClick={onGoToShopping}>
-                <ShoppingBag size={15} strokeWidth={1.75} />
-                Zur Einkaufsliste
+                <ShoppingBag size={16} strokeWidth={1.6} />
+                Einkaufsliste
               </button>
               <button type="button" className="y-btn y-btn-ghost" onClick={onClearAll}>
-                <Trash2 size={15} strokeWidth={1.75} />
+                <Trash2 size={16} strokeWidth={1.6} />
                 Leeren
               </button>
             </>
@@ -85,7 +86,7 @@ export function PlannerView({
                 <span className="y-day-name">{day}</span>
                 <button
                   type="button"
-                  className="y-icon-btn"
+                  className="y-icon-btn y-icon-btn-ghost"
                   style={{ width: 28, height: 28 }}
                   aria-label={`Rezept für ${day} hinzufügen`}
                   onClick={() => {
@@ -93,26 +94,20 @@ export function PlannerView({
                     setPickerDay(day);
                   }}
                 >
-                  <Plus size={15} strokeWidth={1.75} />
+                  <Plus size={16} strokeWidth={1.6} />
                 </button>
               </div>
 
               {entries.length === 0 ? (
                 <button
                   type="button"
-                  className="y-btn y-btn-ghost y-btn-sm"
-                  style={{
-                    marginTop: 'auto',
-                    marginBottom: 'auto',
-                    border: '1px dashed var(--border-strong)',
-                    color: 'var(--text-muted)',
-                  }}
+                  className="y-btn y-btn-sm y-day-empty-btn"
                   onClick={() => {
                     setPickerQuery('');
                     setPickerDay(day);
                   }}
                 >
-                  <Plus size={14} strokeWidth={1.75} />
+                  <Plus size={14} strokeWidth={1.6} />
                   Einplanen
                 </button>
               ) : (
@@ -141,36 +136,36 @@ export function PlannerView({
                           <button
                             type="button"
                             className="y-icon-btn"
-                            style={{ width: 24, height: 24 }}
+                            style={{ width: 26, height: 26 }}
                             aria-label="Weniger Portionen"
                             onClick={() =>
                               onUpdateServings(entry.entryId, Math.max(1, entry.servings - 1))
                             }
                           >
-                            <Minus size={12} strokeWidth={2} />
+                            <Minus size={12} strokeWidth={1.8} />
                           </button>
-                          <span className="y-mono">{entry.servings} P.</span>
+                          <span className="y-mono">{entry.servings} P</span>
                           <button
                             type="button"
                             className="y-icon-btn"
-                            style={{ width: 24, height: 24 }}
+                            style={{ width: 26, height: 26 }}
                             aria-label="Mehr Portionen"
                             onClick={() =>
                               onUpdateServings(entry.entryId, Math.min(16, entry.servings + 1))
                             }
                           >
-                            <Plus size={12} strokeWidth={2} />
+                            <Plus size={12} strokeWidth={1.8} />
                           </button>
                         </div>
 
                         <button
                           type="button"
-                          className="y-icon-btn"
-                          style={{ width: 24, height: 24, border: 0 }}
+                          className="y-icon-btn y-icon-btn-ghost"
+                          style={{ width: 26, height: 26 }}
                           aria-label="Aus Plan entfernen"
                           onClick={() => onRemove(entry.entryId)}
                         >
-                          <Trash2 size={13} strokeWidth={1.75} />
+                          <Trash2 size={14} strokeWidth={1.6} />
                         </button>
                       </div>
                     </div>
@@ -201,12 +196,12 @@ export function PlannerView({
                 aria-label="Schließen"
                 onClick={() => setPickerDay(null)}
               >
-                <X size={18} strokeWidth={1.75} />
+                <X size={16} strokeWidth={1.6} />
               </button>
             </div>
 
-            <div className="y-search-box" style={{ marginBottom: 14 }}>
-              <Search className="y-search-icon" size={16} strokeWidth={1.75} />
+            <div className="y-search-box" style={{ marginBottom: 16 }}>
+              <Search className="y-search-icon" size={16} strokeWidth={1.6} />
               <input
                 type="search"
                 className="y-input"
@@ -222,35 +217,22 @@ export function PlannerView({
                 <button
                   key={r.id}
                   type="button"
+                  className="y-list-row-btn"
                   onClick={() => {
                     onAdd(pickerDay, r.id, r.servings);
                     setPickerDay(null);
                   }}
-                  style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: 12,
-                    padding: 10,
-                    borderRadius: 'var(--radius-sm)',
-                    border: '1px solid var(--border)',
-                    background: 'var(--surface-raised)',
-                    textAlign: 'left',
-                  }}
                 >
-                  <img
-                    src={resolveAsset(r.image)}
-                    alt=""
-                    style={{ width: 52, height: 40, borderRadius: 6, objectFit: 'cover', flexShrink: 0 }}
-                  />
+                  <img className="y-list-thumb" src={resolveAsset(r.image)} alt="" />
                   <div style={{ flex: 1 }}>
-                    <div style={{ fontWeight: 500, fontSize: '0.94rem' }}>{r.title}</div>
+                    <div style={{ fontWeight: 500, fontSize: '0.92rem' }}>{r.title}</div>
                     <div className="y-tag-quiet">
                       {r.category}
                       {r.world === 'gitti' ? ' · Gittis Klassiker' : ''} · {r.servings}{' '}
-                      {r.servingsLabel ?? 'Port.'}
+                      {r.servingsLabel ?? 'Port'}
                     </div>
                   </div>
-                  <Plus size={16} strokeWidth={1.75} />
+                  <Plus size={16} strokeWidth={1.6} color="var(--muted)" />
                 </button>
               ))}
             </div>

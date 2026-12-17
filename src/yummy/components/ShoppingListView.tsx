@@ -116,35 +116,37 @@ export function ShoppingListView({
     <section>
       <div className="y-page-head">
         <div>
+          <p className="y-eyebrow">
+            {openCount} offen · {plan.length} {plan.length === 1 ? 'Gericht' : 'Gerichte'}
+          </p>
           <h1 className="y-page-title">Einkaufsliste</h1>
           <p className="y-page-sub">
-            {openCount} offene {openCount === 1 ? 'Position' : 'Positionen'} aus {plan.length} geplanten{' '}
-            {plan.length === 1 ? 'Gericht' : 'Gerichten'}, nach Supermarkt-Abteilung sortiert.
+            Addierte Mengen, nach Supermarkt-Abteilung sortiert
           </p>
         </div>
 
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+        <div className="y-actions-row">
           <button
             type="button"
-            className="y-btn y-btn-olive"
+            className="y-btn y-btn-primary"
             disabled={openCount === 0}
             onClick={handleWhatsApp}
           >
-            <Send size={15} strokeWidth={1.75} />
-            Per WhatsApp senden
+            <Send size={16} strokeWidth={1.6} />
+            WhatsApp
           </button>
           <button
             type="button"
-            className="y-btn"
+            className={`y-btn ${copied ? 'y-btn-confirm' : ''}`}
             disabled={openCount === 0}
             onClick={() => void handleCopy()}
           >
-            <Copy size={15} strokeWidth={1.75} />
+            {copied ? <Check size={16} strokeWidth={2} /> : <Copy size={16} strokeWidth={1.6} />}
             {copied ? 'Kopiert' : 'Kopieren'}
           </button>
           {checkedKeys.size > 0 && (
             <button type="button" className="y-btn y-btn-ghost" onClick={onClearChecked}>
-              Häkchen zurücksetzen
+              Häkchen leeren
             </button>
           )}
         </div>
@@ -153,12 +155,12 @@ export function ShoppingListView({
       <div className="y-shop-layout">
         <div>
           {groupedByAisle.length === 0 && customItems.length === 0 ? (
-            <div className="y-panel" style={{ textAlign: 'center', padding: 36 }}>
-              <p style={{ margin: '0 0 16px', color: 'var(--text-secondary)' }}>
-                Deine Einkaufsliste ist noch leer. Plane zuerst ein paar Gerichte im Wochenplaner.
+            <div className="y-panel y-empty-panel">
+              <p style={{ margin: '0 0 16px', color: 'var(--ink-secondary)' }}>
+                Noch keine Positionen – plane zuerst Gerichte im Wochenplaner
               </p>
               <button type="button" className="y-btn y-btn-primary" onClick={onGoToPlanner}>
-                <Calendar size={16} strokeWidth={1.75} />
+                <Calendar size={16} strokeWidth={1.6} />
                 Zum Wochenplaner
               </button>
             </div>
@@ -168,7 +170,7 @@ export function ShoppingListView({
                 <div key={aisle} className="y-aisle-card">
                   <h2 className="y-aisle-title">
                     <span>{aisle}</span>
-                    <span className="y-mono" style={{ fontSize: '0.8rem' }}>
+                    <span className="y-mono" style={{ fontSize: '0.78rem', color: 'var(--muted)' }}>
                       {items.filter((i) => !checkedKeys.has(i.key)).length}/{items.length}
                     </span>
                   </h2>
@@ -185,18 +187,12 @@ export function ShoppingListView({
                             onClick={() => onToggleKey(item.key)}
                           >
                             <span className="y-check">
-                              {isChecked && <Check size={13} strokeWidth={2.5} />}
+                              {isChecked && <Check size={12} strokeWidth={2.4} />}
                             </span>
                             <span className="y-ing-label" style={{ flex: 1 }}>
                               {amt && <span className="y-ing-amt">{amt}</span>}
                               {item.name}
-                              <span
-                                style={{
-                                  display: 'block',
-                                  fontSize: '0.78rem',
-                                  color: 'var(--text-muted)',
-                                }}
-                              >
+                              <span className="y-shop-recipes-sub">
                                 {item.recipes.join(' · ')}
                               </span>
                             </span>
@@ -212,7 +208,7 @@ export function ShoppingListView({
                 <div className="y-aisle-card">
                   <h2 className="y-aisle-title">
                     <span>Außerdem</span>
-                    <span className="y-mono" style={{ fontSize: '0.8rem' }}>
+                    <span className="y-mono" style={{ fontSize: '0.78rem', color: 'var(--muted)' }}>
                       {customItems.filter((c) => !c.checked).length}/{customItems.length}
                     </span>
                   </h2>
@@ -229,18 +225,18 @@ export function ShoppingListView({
                           onClick={() => onToggleCustom(c.id)}
                         >
                           <span className="y-check">
-                            {c.checked && <Check size={13} strokeWidth={2.5} />}
+                            {c.checked && <Check size={12} strokeWidth={2.4} />}
                           </span>
                           <span className="y-ing-label">{c.name}</span>
                         </button>
                         <button
                           type="button"
-                          className="y-icon-btn"
-                          style={{ width: 28, height: 28, border: 0 }}
+                          className="y-icon-btn y-icon-btn-ghost"
+                          style={{ width: 28, height: 28 }}
                           aria-label="Eintrag entfernen"
                           onClick={() => onRemoveCustom(c.id)}
                         >
-                          <Trash2 size={14} strokeWidth={1.75} />
+                          <Trash2 size={14} strokeWidth={1.6} />
                         </button>
                       </li>
                     ))}
@@ -252,11 +248,11 @@ export function ShoppingListView({
         </div>
 
         <aside className="y-panel">
-          <h2 className="y-section-h2" style={{ marginBottom: 10 }}>
+          <h2 className="y-section-h2" style={{ marginBottom: 8 }}>
             Extra hinzufügen
           </h2>
-          <p style={{ margin: '0 0 12px', fontSize: '0.86rem', color: 'var(--text-secondary)' }}>
-            Was unabhängig vom Wochenplan noch in den Korb soll (z. B. Hafermilch, Espressobohnen).
+          <p style={{ margin: '0 0 12px', fontSize: '0.86rem', color: 'var(--ink-secondary)' }}>
+            Zusätzliche Dinge außerhalb des Wochenplans
           </p>
           <form
             onSubmit={(e) => {
@@ -274,22 +270,22 @@ export function ShoppingListView({
               onChange={(e) => setExtraInput(e.target.value)}
               placeholder="z. B. Hafermilch"
             />
-            <button type="submit" className="y-btn y-btn-primary">
-              <Plus size={16} strokeWidth={1.75} />
+            <button type="submit" className="y-btn y-btn-primary" aria-label="Hinzufügen">
+              <Plus size={16} strokeWidth={1.6} />
             </button>
           </form>
 
           {plan.length > 0 && (
-            <div style={{ marginTop: 22, paddingTop: 16, borderTop: '1px solid var(--border)' }}>
-              <div style={{ fontSize: '0.84rem', fontWeight: 600, marginBottom: 8 }}>
-                Berücksichtigte Gerichte
+            <div style={{ marginTop: 20, paddingTop: 16, borderTop: '1px solid var(--line)' }}>
+              <div style={{ fontSize: '0.82rem', fontWeight: 600, marginBottom: 8, color: 'var(--ink-secondary)' }}>
+                Geplante Gerichte
               </div>
               <ul
                 style={{
                   margin: 0,
                   paddingLeft: 18,
-                  color: 'var(--text-secondary)',
-                  fontSize: '0.85rem',
+                  color: 'var(--ink-secondary)',
+                  fontSize: '0.84rem',
                   display: 'flex',
                   flexDirection: 'column',
                   gap: 4,
@@ -300,7 +296,7 @@ export function ShoppingListView({
                   if (!r) return null;
                   return (
                     <li key={p.entryId}>
-                      {p.day}: {r.title} ({p.servings} P.)
+                      {p.day}: {r.title} ({p.servings} P)
                     </li>
                   );
                 })}

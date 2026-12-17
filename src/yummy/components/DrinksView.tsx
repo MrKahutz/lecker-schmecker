@@ -38,27 +38,28 @@ export function DrinksView({ drinks }: DrinksViewProps) {
     <section>
       <div className="y-page-head">
         <div>
+          <p className="y-eyebrow">Hausbar & Keller · {drinks.length} Einträge</p>
           <h1 className="y-page-title">Drinks & Wein</h1>
           <p className="y-page-sub">
-            Hausbar, Aperitifs und Lieblingsweine – bald direkt ergänzt aus Notion.
+            Aperitifs, Cocktails und Lieblingsweine
           </p>
         </div>
       </div>
 
       <div className="y-toolbar">
         <div className="y-search-box">
-          <Search className="y-search-icon" size={16} strokeWidth={1.75} />
+          <Search className="y-search-icon" size={16} strokeWidth={1.6} />
           <input
             type="search"
             className="y-input"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Drink, Wein oder Geschmacksnote suchen"
+            placeholder="Suche nach Drink, Wein oder Note"
           />
         </div>
       </div>
 
-      <div className="y-chips">
+      <div className="y-chips is-scroll-rail">
         {DRINK_CATS.map((c) => (
           <button
             key={c}
@@ -72,8 +73,8 @@ export function DrinksView({ drinks }: DrinksViewProps) {
       </div>
 
       {filtered.length === 0 ? (
-        <div className="y-panel" style={{ textAlign: 'center', padding: 36, color: 'var(--text-secondary)' }}>
-          Kein Eintrag in dieser Kategorie.
+        <div className="y-panel y-empty-panel" style={{ color: 'var(--ink-secondary)' }}>
+          Kein Eintrag in dieser Kategorie
         </div>
       ) : (
         <div className="y-grid">
@@ -86,8 +87,8 @@ export function DrinksView({ drinks }: DrinksViewProps) {
                 <div className="y-card-meta">
                   <span>{drink.category}</span>
                   {drink.rating && (
-                    <span style={{ display: 'inline-flex', alignItems: 'center', gap: 3 }}>
-                      <Star size={13} strokeWidth={1.75} fill="currentColor" />
+                    <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                      <Star size={13} strokeWidth={1.6} fill="currentColor" />
                       <span className="y-mono">{drink.rating}/5</span>
                     </span>
                   )}
@@ -135,7 +136,7 @@ export function DrinksView({ drinks }: DrinksViewProps) {
             <div className="y-modal-head">
               <div>
                 <div className="y-card-meta" style={{ marginBottom: 4 }}>
-                  <Wine size={14} strokeWidth={1.75} />
+                  <Wine size={14} strokeWidth={1.6} />
                   <span>{selected.category}</span>
                   {selected.vintageOrOrigin && <span>· {selected.vintageOrOrigin}</span>}
                 </div>
@@ -147,7 +148,7 @@ export function DrinksView({ drinks }: DrinksViewProps) {
                 aria-label="Schließen"
                 onClick={() => setSelected(null)}
               >
-                <X size={18} strokeWidth={1.75} />
+                <X size={16} strokeWidth={1.6} />
               </button>
             </div>
 
@@ -158,12 +159,12 @@ export function DrinksView({ drinks }: DrinksViewProps) {
                 width: '100%',
                 aspectRatio: '16 / 10',
                 objectFit: 'cover',
-                borderRadius: 'var(--radius-md)',
-                marginBottom: 14,
+                borderRadius: 'var(--r-control)',
+                marginBottom: 16,
               }}
             />
 
-            <p style={{ margin: '0 0 12px', color: 'var(--text-secondary)' }}>
+            <p style={{ margin: '0 0 12px', color: 'var(--ink-secondary)' }}>
               {selected.tastingNotes}
             </p>
 
@@ -190,13 +191,18 @@ export function DrinksView({ drinks }: DrinksViewProps) {
 
             {selected.ingredients && selected.ingredients.length > 0 && (
               <div style={{ marginTop: 16 }}>
-                <h3 style={{ margin: '0 0 8px', fontSize: '0.96rem' }}>Zutaten</h3>
+                <h3 style={{ margin: '0 0 8px', fontSize: '0.94rem' }}>Zutaten</h3>
                 <ul className="y-ing-list">
                   {selected.ingredients.map((i, idx) => (
                     <li
                       key={idx}
                       className="y-ing-row"
-                      style={{ padding: '8px 0', display: 'flex', justifyContent: 'space-between', gap: 12 }}
+                      style={{
+                        padding: '8px 0',
+                        display: 'flex',
+                        justifyContent: 'space-between',
+                        gap: 12,
+                      }}
                     >
                       <span>{i.name}</span>
                       {i.amount && <span className="y-mono">{i.amount}</span>}
@@ -208,15 +214,15 @@ export function DrinksView({ drinks }: DrinksViewProps) {
 
             {selected.steps && selected.steps.length > 0 && (
               <div style={{ marginTop: 16 }}>
-                <h3 style={{ margin: '0 0 8px', fontSize: '0.96rem' }}>Zubereitung</h3>
+                <h3 style={{ margin: '0 0 8px', fontSize: '0.94rem' }}>Zubereitung</h3>
                 <ol
                   style={{
                     margin: 0,
                     paddingLeft: 20,
                     display: 'flex',
                     flexDirection: 'column',
-                    gap: 6,
-                    color: 'var(--text-secondary)',
+                    gap: 8,
+                    color: 'var(--ink-secondary)',
                   }}
                 >
                   {selected.steps.map((s, idx) => (

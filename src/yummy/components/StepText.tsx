@@ -22,7 +22,7 @@ export function StepText({ text, recipeTitle, onStartTimer }: StepTextProps) {
             title={`Timer starten: ${seg.text}`}
             onClick={() => onStartTimer(seg.seconds!, seg.label ?? seg.text, recipeTitle)}
           >
-            <Timer size={14} strokeWidth={1.85} />
+            <Timer size={14} strokeWidth={1.6} />
             {seg.text}
           </button>
         ) : (

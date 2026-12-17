@@ -57,26 +57,26 @@ export function YummyCookMode({
   const pct = ((idx + 1) / total) * 100;
 
   return (
-    <div className="y-cook" role="dialog" aria-modal="true" aria-label="Step-by-Step-Kochmodus">
+    <div className="y-cook" role="dialog" aria-modal="true" aria-label="Kochmodus">
       <header className="y-cook-top">
         <div style={{ minWidth: 0 }}>
-          <div style={{ fontWeight: 600, fontSize: '0.96rem' }}>{recipe.title}</div>
-          <div className="y-tag-quiet">Wischen oder Pfeiltasten zum Wechseln</div>
+          <div style={{ fontWeight: 500, fontSize: '0.94rem' }}>{recipe.title}</div>
+          <div className="y-tag-quiet">Wischen oder Pfeiltasten</div>
         </div>
 
-        <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+        <div className="y-actions-row" style={{ alignItems: 'center' }}>
           {wake.active && (
-            <span className="y-match-pill">
-              <Sun size={14} strokeWidth={1.75} />
+            <span className="y-status-chip">
+              <Sun size={14} strokeWidth={1.6} />
               Display an
             </span>
           )}
           <button type="button" className="y-btn y-btn-sm" onClick={() => setShowIng(true)}>
-            <ListChecks size={16} strokeWidth={1.75} />
+            <ListChecks size={16} strokeWidth={1.6} />
             Zutaten
           </button>
-          <button type="button" className="y-icon-btn" aria-label="Kochmodus schließen" onClick={onClose}>
-            <X size={18} strokeWidth={1.75} />
+          <button type="button" className="y-icon-btn" aria-label="Schließen" onClick={onClose}>
+            <X size={16} strokeWidth={1.6} />
           </button>
         </div>
       </header>
@@ -86,8 +86,8 @@ export function YummyCookMode({
       </div>
 
       <main className="y-cook-stage" onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
-        <div className="y-mono" style={{ color: 'var(--accent)', fontSize: '0.9rem' }}>
-          Schritt {idx + 1} / {total}
+        <div className="y-mono" style={{ color: 'var(--accent-strong)', fontSize: '0.84rem' }}>
+          Schritt {idx + 1} von {total}
         </div>
         <p className="y-cook-text">
           <StepText
@@ -105,7 +105,7 @@ export function YummyCookMode({
           disabled={idx === 0}
           onClick={() => setIdx((i) => Math.max(0, i - 1))}
         >
-          <ChevronLeft size={18} strokeWidth={1.75} />
+          <ChevronLeft size={16} strokeWidth={1.6} />
           Zurück
         </button>
 
@@ -120,11 +120,11 @@ export function YummyCookMode({
             onClick={() => setIdx((i) => Math.min(total - 1, i + 1))}
           >
             Weiter
-            <ChevronRight size={18} strokeWidth={1.75} />
+            <ChevronRight size={16} strokeWidth={1.6} />
           </button>
         ) : (
-          <button type="button" className="y-btn y-btn-olive" onClick={onClose}>
-            <Check size={18} strokeWidth={2} />
+          <button type="button" className="y-btn y-btn-confirm" onClick={onClose}>
+            <Check size={16} strokeWidth={2} />
             Fertig
           </button>
         )}
@@ -146,7 +146,7 @@ export function YummyCookMode({
                 aria-label="Schließen"
                 onClick={() => setShowIng(false)}
               >
-                <X size={18} strokeWidth={1.75} />
+                <X size={16} strokeWidth={1.6} />
               </button>
             </div>
             <ul className="y-ing-list">
@@ -162,7 +162,7 @@ export function YummyCookMode({
                       onClick={() => onToggleIngredient(i)}
                     >
                       <span className="y-check">
-                        {isChecked && <Check size={13} strokeWidth={2.5} />}
+                        {isChecked && <Check size={12} strokeWidth={2.4} />}
                       </span>
                       <span className="y-ing-label">
                         {(amt || ing.unit) && (

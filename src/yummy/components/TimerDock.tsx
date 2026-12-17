@@ -27,7 +27,7 @@ export function TimerDock({
             <div className="y-timer-clock">
               {t.done ? (
                 <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
-                  <BellRing size={17} strokeWidth={1.75} />
+                  <BellRing size={16} strokeWidth={1.6} />
                   Fertig
                 </span>
               ) : (
@@ -47,7 +47,11 @@ export function TimerDock({
                 aria-label={t.running ? 'Timer pausieren' : 'Timer fortsetzen'}
                 onClick={() => onToggle(t.id)}
               >
-                {t.running ? <Pause size={16} strokeWidth={1.75} /> : <Play size={16} strokeWidth={1.75} />}
+                {t.running ? (
+                  <Pause size={16} strokeWidth={1.6} />
+                ) : (
+                  <Play size={16} strokeWidth={1.6} style={{ transform: 'translateX(1px)' }} />
+                )}
               </button>
             )}
             <button
@@ -57,7 +61,7 @@ export function TimerDock({
               aria-label="1 Minute hinzufügen"
               onClick={() => onAddMinute(t.id)}
             >
-              <Plus size={16} strokeWidth={1.75} />
+              <Plus size={16} strokeWidth={1.6} />
             </button>
             <button
               type="button"
@@ -66,16 +70,16 @@ export function TimerDock({
               aria-label="Timer zurücksetzen"
               onClick={() => onReset(t.id)}
             >
-              <RotateCcw size={15} strokeWidth={1.75} />
+              <RotateCcw size={15} strokeWidth={1.6} />
             </button>
             <button
               type="button"
-              className="y-icon-btn"
+              className="y-icon-btn y-icon-btn-ghost"
               title="Schließen"
               aria-label="Timer schließen"
               onClick={() => onRemove(t.id)}
             >
-              <X size={16} strokeWidth={1.75} />
+              <X size={16} strokeWidth={1.6} />
             </button>
           </div>
         </div>

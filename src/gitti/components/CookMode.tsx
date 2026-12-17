@@ -45,7 +45,7 @@ export function GittiCookMode({
         <div className="gitti-detail-actions">
           {wake.active && (
             <span className="gitti-wake-badge">
-              <Sun size={18} strokeWidth={1.75} />
+              <Sun size={18} strokeWidth={1.6} />
               Display bleibt an
             </span>
           )}
@@ -54,11 +54,11 @@ export function GittiCookMode({
             className="gitti-btn"
             onClick={() => setShowIngredients(true)}
           >
-            <ListChecks size={20} strokeWidth={1.75} />
+            <ListChecks size={18} strokeWidth={1.6} />
             Zutaten
           </button>
           <button type="button" className="gitti-btn" onClick={onClose}>
-            <X size={20} strokeWidth={1.75} />
+            <X size={18} strokeWidth={1.6} />
             Beenden
           </button>
         </div>
@@ -78,7 +78,7 @@ export function GittiCookMode({
           disabled={stepIndex === 0}
           onClick={() => setStepIndex((i) => Math.max(0, i - 1))}
         >
-          <ChevronLeft size={22} strokeWidth={1.75} />
+          <ChevronLeft size={20} strokeWidth={1.6} />
           Zurück
         </button>
 
@@ -89,7 +89,7 @@ export function GittiCookMode({
             onClick={() => setStepIndex((i) => Math.min(total - 1, i + 1))}
           >
             Nächster Schritt
-            <ChevronRight size={22} strokeWidth={1.75} />
+            <ChevronRight size={20} strokeWidth={1.6} />
           </button>
         ) : (
           <button
@@ -97,7 +97,7 @@ export function GittiCookMode({
             className="gitti-btn gitti-btn-sage gitti-cook-nav-btn"
             onClick={onClose}
           >
-            <Check size={22} strokeWidth={2} />
+            <Check size={20} strokeWidth={2} />
             Fertig gekocht
           </button>
         )}
@@ -120,7 +120,7 @@ export function GittiCookMode({
                 className="gitti-btn"
                 onClick={() => setShowIngredients(false)}
               >
-                <X size={20} strokeWidth={1.75} />
+                <X size={18} strokeWidth={1.6} />
                 Schließen
               </button>
             </div>
@@ -137,7 +137,7 @@ export function GittiCookMode({
                       onClick={() => onToggleIngredient(idx)}
                     >
                       <span className="gitti-ing-check" aria-hidden="true">
-                        {checked && <Check size={16} strokeWidth={2.5} />}
+                        {checked && <Check size={14} strokeWidth={2.4} />}
                       </span>
                       <span className="gitti-ing-text">
                         {(amountText || ing.unit) && (

@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { CalendarPlus, Clock, Dices, ExternalLink, X } from 'lucide-react';
+import { CalendarPlus, Check, Clock, Dices, ExternalLink, X } from 'lucide-react';
 import type { Recipe } from '../../shared/types';
 import { resolveAsset } from '../../shared/pwa';
 import type { WeekDay } from '../types';
@@ -67,11 +67,11 @@ export function RandomDice({
       <div className="y-modal">
         <div className="y-modal-head">
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-            <Dices size={20} strokeWidth={1.75} />
+            <Dices size={18} strokeWidth={1.6} color="var(--muted)" />
             <h2 className="y-modal-title">Was kochen wir heute</h2>
           </div>
           <button type="button" className="y-icon-btn" aria-label="Schließen" onClick={onClose}>
-            <X size={18} strokeWidth={1.75} />
+            <X size={16} strokeWidth={1.6} />
           </button>
         </div>
 
@@ -88,83 +88,76 @@ export function RandomDice({
             className={`y-chip ${maxMinutes === 25 ? 'is-active' : ''}`}
             onClick={() => setMaxMinutes(25)}
           >
-            Bis 25 Min.
+            Bis 25 Min
           </button>
           <button
             type="button"
             className={`y-chip ${maxMinutes === 40 ? 'is-active' : ''}`}
             onClick={() => setMaxMinutes(40)}
           >
-            Bis 40 Min.
+            Bis 40 Min
           </button>
           <button
             type="button"
             className={`y-chip ${onlyVeggie ? 'is-active' : ''}`}
             onClick={() => setOnlyVeggie((v) => !v)}
           >
-            Nur Veggie
+            Veggie
           </button>
           <button
             type="button"
             className={`y-chip ${includeGitti ? 'is-active' : ''}`}
             onClick={() => setIncludeGitti((g) => !g)}
           >
-            Inkl. Gittis Klassiker
+            Inkl. Gitti
           </button>
         </div>
 
         {!current ? (
-          <div style={{ padding: '24px 0', color: 'var(--text-muted)' }}>
-            Keine Treffer für diese Filterkombination. Lockere einen Filter und würfle neu.
+          <div style={{ padding: '20px 0', color: 'var(--muted)' }}>
+            Kein Gericht passt zu diesen Filtern
           </div>
         ) : (
-          <div
-            style={{
-              border: '1px solid var(--border)',
-              borderRadius: 'var(--radius-md)',
-              overflow: 'hidden',
-              background: 'var(--surface-raised)',
-            }}
-          >
+          <div className="y-card">
             <img
               src={resolveAsset(current.image)}
               alt={current.title}
               style={{ width: '100%', aspectRatio: '16 / 9', objectFit: 'cover' }}
             />
-            <div style={{ padding: 18 }}>
+            <div className="y-card-body">
               <div className="y-card-meta">
                 <span>{current.category}</span>
                 <span>·</span>
                 <span className="y-mono" style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
-                  <Clock size={13} strokeWidth={1.75} />
-                  {current.prepMinutes + (current.cookMinutes ?? 0)} Min.
+                  <Clock size={14} strokeWidth={1.6} />
+                  {current.prepMinutes + (current.cookMinutes ?? 0)} Min
                 </span>
                 {current.world === 'gitti' && <span>· Gittis Klassiker</span>}
               </div>
-              <h3 className="y-card-title" style={{ marginTop: 6, fontSize: '1.45rem' }}>
+              <h3 className="y-card-title" style={{ fontSize: '1.45rem' }}>
                 {current.title}
               </h3>
-              {current.subtitle && (
-                <p style={{ margin: '6px 0 16px', color: 'var(--text-secondary)', fontSize: '0.92rem' }}>
-                  {current.subtitle}
-                </p>
-              )}
+              {current.subtitle && <p className="y-card-sub">{current.subtitle}</p>}
 
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+              <div className="y-actions-row" style={{ marginTop: 8 }}>
                 <button type="button" className="y-btn y-btn-primary" onClick={roll}>
-                  <Dices size={16} strokeWidth={1.75} />
-                  Nochmal würfeln ({pool.length})
+                  <Dices size={16} strokeWidth={1.6} />
+                  Neu würfeln ({pool.length})
                 </button>
                 <button
                   type="button"
-                  className="y-btn"
+                  className={`y-btn ${planned ? 'y-btn-confirm' : ''}`}
                   onClick={() => {
                     onAddToPlan('Montag', current.id, current.servings);
                     setPlanned(true);
                   }}
                 >
-                  <CalendarPlus size={16} strokeWidth={1.75} />
-                  {planned ? 'Für Montag geplant' : 'Für Montag planen'}
+                  {planned ? (
+                    <Check size={16} strokeWidth={2} />
+                  ) : (
+                    <CalendarPlus size={16} strokeWidth={1.6} />
+                  )}
+                  {planned ? 'Für Montag geplant' : 'Einplanen'}
                 </button>
                 <button
                   type="button"
@@ -174,8 +167,8 @@ export function RandomDice({
                     onClose();
                   }}
                 >
-                  <ExternalLink size={15} strokeWidth={1.75} />
-                  Rezept öffnen
+                  <ExternalLink size={15} strokeWidth={1.6} />
+                  Öffnen
                 </button>
               </div>
             </div>

@@ -86,16 +86,16 @@ export function PantryFinder({ recipes, onSelectRecipe, onClose }: PantryFinderP
       <div className="y-modal">
         <div className="y-modal-head">
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-            <Refrigerator size={20} strokeWidth={1.75} />
+            <Refrigerator size={18} strokeWidth={1.6} color="var(--muted)" />
             <h2 className="y-modal-title">Was hab ich noch da</h2>
           </div>
           <button type="button" className="y-icon-btn" aria-label="Schließen" onClick={onClose}>
-            <X size={18} strokeWidth={1.75} />
+            <X size={16} strokeWidth={1.6} />
           </button>
         </div>
 
-        <p style={{ margin: '0 0 14px', color: 'var(--text-secondary)', fontSize: '0.92rem' }}>
-          Zutaten eintippen oder antippen – wir zeigen sofort passende Rezepte nach Trefferquote.
+        <p style={{ margin: '0 0 16px', color: 'var(--ink-secondary)', fontSize: '0.9rem' }}>
+          Zutaten antippen oder eintippen – Treffer erscheinen sortiert nach Vorrat
         </p>
 
         <form
@@ -103,17 +103,17 @@ export function PantryFinder({ recipes, onSelectRecipe, onClose }: PantryFinderP
             e.preventDefault();
             addItem(input);
           }}
-          style={{ display: 'flex', gap: 8, marginBottom: 14 }}
+          style={{ display: 'flex', gap: 8, marginBottom: 16 }}
         >
           <input
             type="text"
             className="y-input y-input-plain"
             value={input}
             onChange={(e) => setInput(e.target.value)}
-            placeholder="Zutat hinzufügen, z. B. Spinat, Lachs, Miso"
+            placeholder="Zutat, z. B. Spinat, Lachs, Miso"
           />
           <button type="submit" className="y-btn y-btn-primary">
-            <Plus size={16} strokeWidth={1.75} />
+            <Plus size={16} strokeWidth={1.6} />
             Dazu
           </button>
         </form>
@@ -140,23 +140,22 @@ export function PantryFinder({ recipes, onSelectRecipe, onClose }: PantryFinderP
               display: 'flex',
               flexWrap: 'wrap',
               alignItems: 'center',
-              gap: 6,
-              paddingBottom: 14,
-              marginBottom: 14,
-              borderBottom: '1px solid var(--border)',
+              gap: 8,
+              paddingBottom: 16,
+              marginBottom: 16,
+              borderBottom: '1px solid var(--line)',
             }}
           >
-            <span className="y-tag-quiet">Ausgewählt:</span>
+            <span className="y-tag-quiet">Ausgewählt</span>
             {selected.map((s) => (
               <button
                 key={s}
                 type="button"
                 className="y-chip is-active"
-                style={{ height: 28, fontSize: '0.78rem' }}
                 onClick={() => toggleItem(s)}
               >
                 {s}
-                <X size={12} strokeWidth={2} />
+                <X size={12} strokeWidth={1.8} />
               </button>
             ))}
             <button
@@ -170,53 +169,40 @@ export function PantryFinder({ recipes, onSelectRecipe, onClose }: PantryFinderP
         )}
 
         {selected.length === 0 ? (
-          <div style={{ padding: '20px 0', color: 'var(--text-muted)', fontSize: '0.9rem' }}>
-            Wähle oben 1 bis 5 Zutaten aus, die gerade im Kühlschrank oder Vorrat sind.
+          <div style={{ padding: '16px 0', color: 'var(--muted)', fontSize: '0.88rem' }}>
+            Wähle oben 1 bis 5 Zutaten aus deinem Vorrat
           </div>
         ) : ranked.length === 0 ? (
-          <div style={{ padding: '20px 0', color: 'var(--text-muted)', fontSize: '0.9rem' }}>
-            Kein Rezept passt direkt zu dieser Kombination – probiere allgemeinere Begriffe.
+          <div style={{ padding: '16px 0', color: 'var(--muted)', fontSize: '0.88rem' }}>
+            Kein direktes Rezept für diese Kombination gefunden
           </div>
         ) : (
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
             {ranked.map(({ recipe, matched, missing }) => {
               const mins = recipe.prepMinutes + (recipe.cookMinutes ?? 0);
               return (
                 <button
                   key={recipe.id}
                   type="button"
+                  className="y-list-row-btn"
                   onClick={() => {
                     onSelectRecipe(recipe.id);
                     onClose();
                   }}
-                  style={{
-                    display: 'flex',
-                    gap: 14,
-                    padding: 12,
-                    borderRadius: 'var(--radius-md)',
-                    border: '1px solid var(--border)',
-                    background: 'var(--surface-raised)',
-                    textAlign: 'left',
-                    alignItems: 'center',
-                  }}
                 >
-                  <img
-                    src={resolveAsset(recipe.image)}
-                    alt=""
-                    style={{ width: 72, height: 56, borderRadius: 8, objectFit: 'cover', flexShrink: 0 }}
-                  />
+                  <img className="y-list-thumb" src={resolveAsset(recipe.image)} alt="" />
                   <div style={{ flex: 1, minWidth: 0 }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-                      <span style={{ fontWeight: 600, fontSize: '0.96rem' }}>{recipe.title}</span>
-                      <span className="y-match-pill">
-                        {matched.length} von {recipe.ingredients.length} da
+                      <span style={{ fontWeight: 500, fontSize: '0.94rem' }}>{recipe.title}</span>
+                      <span className="y-status-chip">
+                        {matched.length}/{recipe.ingredients.length} da
                       </span>
                     </div>
                     <div className="y-tag-quiet" style={{ marginTop: 4 }}>
-                      <Clock size={12} strokeWidth={1.75} style={{ verticalAlign: '-1px', marginRight: 4 }} />
-                      {mins} Min.
+                      <Clock size={12} strokeWidth={1.6} style={{ verticalAlign: '-1px', marginRight: 4 }} />
+                      {mins} Min
                       {recipe.world === 'gitti' ? ' · Gittis Klassiker' : ''}
-                      {missing.length > 0 && ` · Fehlt u. a.: ${missing.slice(0, 3).join(', ')}`}
+                      {missing.length > 0 && ` · Fehlt: ${missing.slice(0, 3).join(', ')}`}
                     </div>
                   </div>
                 </button>

@@ -81,45 +81,33 @@ export function YummyRecipeDetail({
     <article>
       <div className="y-detail-bar">
         <button type="button" className="y-btn y-btn-ghost" onClick={onBack}>
-          <ArrowLeft size={17} strokeWidth={1.75} />
+          <ArrowLeft size={16} strokeWidth={1.6} />
           Zurück
         </button>
 
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-          <div style={{ position: 'relative' }}>
+        <div className="y-actions-row">
+          <div className="y-popover-wrap">
             <button
               type="button"
-              className="y-btn"
+              className={`y-btn ${addedDay ? 'y-btn-confirm' : ''}`}
               onClick={() => setPlanOpen((o) => !o)}
             >
-              <CalendarPlus size={16} strokeWidth={1.75} />
-              {addedDay ? `Geplant: ${addedDay}` : 'In den Wochenplaner'}
+              {addedDay ? (
+                <Check size={16} strokeWidth={2} />
+              ) : (
+                <CalendarPlus size={16} strokeWidth={1.6} />
+              )}
+              {addedDay ? `Geplant: ${addedDay}` : 'Wochenplaner'}
             </button>
 
             {planOpen && (
-              <div
-                style={{
-                  position: 'absolute',
-                  right: 0,
-                  top: 'calc(100% + 6px)',
-                  zIndex: 35,
-                  width: 210,
-                  background: 'var(--surface)',
-                  border: '1px solid var(--border-strong)',
-                  borderRadius: 'var(--radius-md)',
-                  boxShadow: 'var(--shadow-float)',
-                  padding: 6,
-                  display: 'flex',
-                  flexDirection: 'column',
-                  gap: 2,
-                }}
-              >
+              <div className="y-popover" role="menu">
                 {WEEK_DAYS.map((day) => (
                   <button
                     key={day}
                     type="button"
-                    className="y-btn y-btn-ghost y-btn-sm"
-                    style={{ justifyContent: 'flex-start' }}
+                    role="menuitem"
+                    className="y-popover-item"
                     onClick={() => {
                       onAddToPlan(day, recipe.id, Math.max(1, Math.round(recipe.servings * factor)));
                       setAddedDay(day);
@@ -138,8 +126,8 @@ export function YummyRecipeDetail({
             className="y-btn y-btn-primary"
             onClick={() => setCookOpen(true)}
           >
-            <CookingPot size={16} strokeWidth={1.75} />
-            Step-by-Step kochen
+            <CookingPot size={16} strokeWidth={1.6} />
+            Kochmodus
           </button>
         </div>
       </div>
@@ -152,26 +140,26 @@ export function YummyRecipeDetail({
         />
 
         <div>
-          <div className="y-card-meta">
-            <span>{recipe.category}</span>
-            {recipe.world === 'gitti' && <span>· Aus Gittis Kochbuch</span>}
-            {recipe.veggie && <span>· Veggie</span>}
-          </div>
+          <p className="y-eyebrow">
+            {recipe.category}
+            {recipe.world === 'gitti' ? ' · Gittis Klassiker' : ''}
+            {recipe.veggie ? ' · Veggie' : ''}
+          </p>
           <h1 className="y-detail-title">{recipe.title}</h1>
           {recipe.subtitle && <p className="y-detail-sub">{recipe.subtitle}</p>}
 
           <div className="y-detail-facts">
-            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
-              <Clock size={15} strokeWidth={1.75} />
-              <span className="y-mono">{totalMinutes} Min.</span> gesamt
+            <span className="y-fact-item">
+              <Clock size={16} strokeWidth={1.6} />
+              <span className="y-mono">{totalMinutes} Min</span>
             </span>
-            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
-              <Users size={15} strokeWidth={1.75} />
+            <span className="y-fact-item">
+              <Users size={16} strokeWidth={1.6} />
               <span>{scaleSummary}</span>
             </span>
-            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
-              <Timer size={15} strokeWidth={1.75} />
-              Zeitangaben im Text sind klickbare Timer
+            <span className="y-fact-item">
+              <Timer size={16} strokeWidth={1.6} />
+              <span>Zeitangaben antippen für Timer</span>
             </span>
           </div>
         </div>
@@ -182,7 +170,7 @@ export function YummyRecipeDetail({
           <div className="y-panel-head">
             <h2 className="y-section-h2">Zutaten</h2>
             {factor !== 1 && (
-              <span className="y-mono" style={{ fontSize: '0.8rem', color: 'var(--accent)' }}>
+              <span className="y-mono" style={{ fontSize: '0.8rem', color: 'var(--accent-strong)' }}>
                 × {factor.toFixed(2).replace('.', ',')}
               </span>
             )}
@@ -210,8 +198,8 @@ export function YummyRecipeDetail({
 
             {mode === 'pan' && recipe.bakingPan ? (
               <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-                <div className="y-tag-quiet" style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                  <Scale size={14} strokeWidth={1.75} />
+                <div className="y-tag-quiet" style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                  <Scale size={14} strokeWidth={1.6} />
                   Original: {recipe.bakingPan.label ?? `${recipe.bakingPan.sizeA} cm`}
                 </div>
                 <select
@@ -230,40 +218,37 @@ export function YummyRecipeDetail({
             ) : (
               <>
                 <div className="y-stepper">
-                  <span style={{ fontSize: '0.88rem', color: 'var(--text-secondary)' }}>
+                  <span style={{ fontSize: '0.88rem', color: 'var(--ink-secondary)' }}>
                     {recipe.servingsLabel ?? 'Portionen'}
                   </span>
                   <div className="y-stepper-btns">
                     <button
                       type="button"
-                      className="y-step-btn"
+                      className="y-icon-btn"
                       aria-label="Weniger Portionen"
                       disabled={servings <= 1}
                       onClick={() => setServings((s) => Math.max(1, s - 1))}
                     >
-                      <Minus size={15} strokeWidth={1.75} />
+                      <Minus size={16} strokeWidth={1.6} />
                     </button>
-                    <span className="y-mono" style={{ minWidth: 28, textAlign: 'center', fontWeight: 500 }}>
-                      {servings}
-                    </span>
+                    <span className="y-stepper-val">{servings}</span>
                     <button
                       type="button"
-                      className="y-step-btn"
+                      className="y-icon-btn"
                       aria-label="Mehr Portionen"
                       disabled={servings >= 24}
                       onClick={() => setServings((s) => Math.min(24, s + 1))}
                     >
-                      <Plus size={15} strokeWidth={1.75} />
+                      <Plus size={16} strokeWidth={1.6} />
                     </button>
                   </div>
                 </div>
-                <div style={{ display: 'flex', gap: 6 }}>
+                <div style={{ display: 'flex', gap: 8 }}>
                   {[2, 4, 6].map((preset) => (
                     <button
                       key={preset}
                       type="button"
                       className={`y-chip ${servings === preset ? 'is-active' : ''}`}
-                      style={{ height: 28, fontSize: '0.78rem' }}
                       onClick={() => setServings(preset)}
                     >
                       {preset}
@@ -287,7 +272,7 @@ export function YummyRecipeDetail({
                     onClick={() => toggleIng(i)}
                   >
                     <span className="y-check">
-                      {isChecked && <Check size={13} strokeWidth={2.5} />}
+                      {isChecked && <Check size={12} strokeWidth={2.4} />}
                     </span>
                     <span className="y-ing-label">
                       {(amt || ing.unit) && (
@@ -296,12 +281,7 @@ export function YummyRecipeDetail({
                         </span>
                       )}
                       {ing.name}
-                      {ing.note && (
-                        <span style={{ color: 'var(--text-muted)', fontSize: '0.86rem' }}>
-                          {' '}
-                          ({ing.note})
-                        </span>
-                      )}
+                      {ing.note && <span className="y-ing-note"> ({ing.note})</span>}
                     </span>
                   </button>
                 </li>
@@ -331,21 +311,9 @@ export function YummyRecipeDetail({
           </ol>
 
           {recipe.tips && (
-            <aside
-              style={{
-                marginTop: 20,
-                padding: '16px 18px',
-                borderRadius: 'var(--radius-md)',
-                background: 'var(--surface-raised)',
-                border: '1px solid var(--border)',
-              }}
-            >
-              <div style={{ fontWeight: 600, fontSize: '0.88rem', marginBottom: 4 }}>
-                Notiz aus der Küche
-              </div>
-              <p style={{ margin: 0, color: 'var(--text-secondary)', fontSize: '0.92rem' }}>
-                {recipe.tips}
-              </p>
+            <aside className="y-tip-box">
+              <div className="y-tip-title">Notiz aus der Küche</div>
+              <p className="y-tip-text">{recipe.tips}</p>
             </aside>
           )}
         </section>

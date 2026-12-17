@@ -129,7 +129,7 @@ export default function App() {
 
   if (selectedRecipe) {
     return (
-      <div className="gitti-shell">
+      <div className="gitti-shell gitti-fade" key={`gitti-${selectedRecipe.id}`}>
         <GittiRecipeDetail
           recipe={selectedRecipe}
           isFavorite={favorites.has(selectedRecipe.id)}
@@ -141,11 +141,11 @@ export default function App() {
   }
 
   return (
-    <div className="gitti-shell">
+    <div className="gitti-shell gitti-fade" key="gitti-home">
       <header className="gitti-header">
         <div>
+          <p className="gitti-eyebrow">Familien-Kochbuch</p>
           <h1 className="gitti-brand">Gittis Rezepte</h1>
-          <p className="gitti-brand-sub">Unser Familien-Kochbuch</p>
         </div>
         <div className="gitti-count">
           {recipes.length} {recipes.length === 1 ? 'Rezept' : 'Rezepte'}
@@ -153,7 +153,7 @@ export default function App() {
       </header>
 
       <div className="gitti-search-wrap">
-        <Search className="gitti-search-icon" size={22} strokeWidth={1.75} aria-hidden="true" />
+        <Search className="gitti-search-icon" size={20} strokeWidth={1.6} aria-hidden="true" />
         <input
           type="search"
           className="gitti-search-input"
@@ -189,11 +189,11 @@ export default function App() {
               {isFavTab && (
                 <Heart
                   size={18}
-                  strokeWidth={1.75}
+                  strokeWidth={1.6}
                   fill={isActive ? 'currentColor' : 'none'}
                 />
               )}
-              {isAzTab && <BookOpen size={18} strokeWidth={1.75} />}
+              {isAzTab && <BookOpen size={18} strokeWidth={1.6} />}
               <span>{cat}</span>
               {isFavTab && favorites.size > 0 && (
                 <span className="gitti-cat-count">{favorites.size}</span>
@@ -208,8 +208,8 @@ export default function App() {
           <h2>Kein Rezept gefunden</h2>
           <p>
             {activeTab === 'Lieblinge'
-              ? 'Tippe auf das Herz bei einem Rezept, um es als Liebling zu merken.'
-              : 'Für diese Suche gibt es gerade keinen Treffer.'}
+              ? 'Tippe auf das Herz bei einem Rezept, um es als Liebling zu merken'
+              : 'Für diese Suche gibt es gerade keinen Treffer'}
           </p>
           <button
             type="button"
@@ -263,7 +263,7 @@ export default function App() {
                       <div>
                         <div className="gitti-az-title">{recipe.title}</div>
                         <div className="gitti-az-meta">
-                          {recipe.category} · {mins} Min.
+                          {recipe.category} · {mins} Min
                         </div>
                       </div>
                     </button>
@@ -295,9 +295,10 @@ export default function App() {
                   <div className="gitti-card-body">
                     <div className="gitti-card-meta">
                       <span>{recipe.category}</span>
+                      <span>·</span>
                       <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
-                        <Clock size={16} strokeWidth={1.75} />
-                        {mins} Min.
+                        <Clock size={16} strokeWidth={1.6} />
+                        {mins} Min
                       </span>
                     </div>
                     <h2 className="gitti-card-title">{recipe.title}</h2>
@@ -313,8 +314,8 @@ export default function App() {
                   onClick={() => toggleFavorite(recipe.id)}
                 >
                   <Heart
-                    size={22}
-                    strokeWidth={1.75}
+                    size={20}
+                    strokeWidth={1.6}
                     fill={isFav ? 'currentColor' : 'none'}
                   />
                 </button>

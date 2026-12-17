@@ -1,29 +1,64 @@
+/* ==========================================================================
+   GITTIS REZEPTE — ORBIT ARCHIVAL COOKBOOK × UNSLOP
+   Warm linen paper, calm fountain ink, burnt terracotta & sage.
+   Generous 18px base typography, 48px touch targets, print-ready layout.
+   ========================================================================== */
+
 :root {
-  --bg: #faf6f0;
-  --bg-subtle: #f2ebe0;
+  color-scheme: light;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 130ms;
+  --dur-base: 180ms;
+
+  --bg: #f8f6f1;
   --surface: #ffffff;
-  --surface-warm: #f7f1e7;
-  --border: rgba(42, 34, 26, 0.12);
-  --border-strong: rgba(42, 34, 26, 0.22);
+  --surface-strong: #f3efe7;
+  --surface-control: #ece7dd;
+  --surface-hover: rgba(28, 25, 23, 0.045);
 
-  --text-primary: #26201a;
-  --text-secondary: #5c5146;
-  --text-muted: #7a6f63;
+  --ink: #1c1917;
+  --ink-secondary: #57534e;
+  --muted: #78716c;
 
-  --accent: #a9472c;
-  --accent-hover: #8f3a22;
-  --accent-soft: #f6e6df;
+  --line: rgba(28, 25, 23, 0.09);
+  --line-strong: rgba(28, 25, 23, 0.18);
 
-  --sage: #3e5e46;
-  --sage-soft: #e6efe8;
+  --accent: #b4532a;
+  --accent-strong: #8f3d1b;
+  --accent-soft: rgba(180, 83, 42, 0.09);
+  --accent-line: rgba(180, 83, 42, 0.28);
 
-  --shadow-card: 0 2px 10px rgba(42, 34, 26, 0.06);
-  --radius-control: 12px;
-  --radius-card: 16px;
-  --radius-panel: 20px;
+  --primary-bg: #1c1917;
+  --primary-fg: #faf8f4;
+  --primary-hover: #2e2a26;
+  --primary-bevel: inset 0 1px 0 rgba(255, 255, 255, 0.14);
 
-  --font-serif: 'Lora', Georgia, 'Times New Roman', serif;
-  --font-sans: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --sage: #2c5e3b;
+  --sage-soft: rgba(44, 94, 59, 0.1);
+  --sage-line: rgba(44, 94, 59, 0.26);
+
+  --shadow-sm:
+    0 1px 1px rgba(28, 25, 23, 0.03),
+    0 2px 4px rgba(28, 25, 23, 0.035);
+  --shadow:
+    0 1px 1px rgba(28, 25, 23, 0.025),
+    0 3px 8px rgba(28, 25, 23, 0.035),
+    0 12px 24px rgba(28, 25, 23, 0.025);
+  --shadow-float:
+    0 1px 2px rgba(28, 25, 23, 0.04),
+    0 8px 20px rgba(28, 25, 23, 0.08),
+    0 20px 44px rgba(28, 25, 23, 0.07);
+  --card-bevel: inset 0 1px 0 rgba(255, 255, 255, 0.72);
+  --scrim: rgba(28, 25, 23, 0.48);
+
+  /* Concentric radii */
+  --r-panel: 16px;
+  --r-card: 12px;
+  --r-control: 10px;
+  --r-chip: 8px;
+
+  --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Instrument Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
 *,
@@ -32,18 +67,38 @@
   box-sizing: border-box;
 }
 
+* {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--muted) 44%, transparent) transparent;
+}
+
 html {
   font-size: 18px;
   -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
   margin: 0;
-  background-color: var(--bg);
-  color: var(--text-primary);
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--ink);
   font-family: var(--font-sans);
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+p {
+  text-wrap: pretty;
 }
 
 button,
@@ -54,11 +109,21 @@ input {
 
 button {
   cursor: pointer;
+  transition:
+    background-color var(--dur-fast) var(--ease-out),
+    border-color var(--dur-fast) var(--ease-out),
+    color var(--dur-fast) var(--ease-out),
+    opacity var(--dur-fast) var(--ease-out),
+    transform var(--dur-fast) var(--ease-out),
+    box-shadow var(--dur-fast) var(--ease-out);
 }
 
-button:focus-visible,
-input:focus-visible {
-  outline: 3px solid var(--accent);
+button:active:not(:disabled) {
+  transform: scale(0.975);
+}
+
+:where(button, a, input, [tabindex]):focus-visible {
+  outline: 2.5px solid var(--accent);
   outline-offset: 2px;
 }
 
@@ -67,102 +132,169 @@ img {
   max-width: 100%;
 }
 
+@keyframes gittiFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes gittiPopoverIn {
+  from {
+    opacity: 0;
+    transform: scale(0.97) translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes gittiPop {
+  0% {
+    transform: scale(0.94);
+  }
+  55% {
+    transform: scale(1.04);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gitti-fade,
+  .gitti-cook-drawer-panel,
+  .gitti-lightbox-stage img {
+    animation: none !important;
+  }
+}
+
 .gitti-shell {
   max-width: 1040px;
   margin: 0 auto;
   padding: 24px 20px 64px;
 }
 
+.gitti-fade {
+  animation: gittiFadeIn 150ms var(--ease-out);
+}
+
 /* Header */
 .gitti-header {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: flex-end;
   justify-content: space-between;
   gap: 8px 24px;
   padding-bottom: 20px;
   margin-bottom: 24px;
-  border-bottom: 2px solid var(--border);
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.gitti-eyebrow {
+  margin: 0 0 4px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--accent-strong);
 }
 
 .gitti-brand {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: 2rem;
-  font-weight: 600;
-  line-height: 1.15;
-  letter-spacing: -0.015em;
-  color: var(--text-primary);
-}
-
-.gitti-brand-sub {
-  margin: 4px 0 0;
-  font-size: 1rem;
-  color: var(--text-secondary);
+  font-size: clamp(1.9rem, 4vw, 2.3rem);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--ink);
 }
 
 .gitti-count {
-  font-size: 0.95rem;
-  color: var(--text-muted);
+  font-size: 0.9rem;
+  color: var(--muted);
   font-variant-numeric: tabular-nums;
 }
 
 /* Search */
 .gitti-search-wrap {
   position: relative;
-  margin-bottom: 20px;
+  margin-bottom: 16px;
 }
 
 .gitti-search-icon {
   position: absolute;
-  left: 18px;
+  left: 16px;
   top: 50%;
   transform: translateY(-50%);
-  color: var(--text-muted);
+  color: var(--muted);
   pointer-events: none;
 }
 
 .gitti-search-input {
   width: 100%;
-  min-height: 58px;
-  padding: 12px 110px 12px 52px;
+  min-height: 54px;
+  padding: 12px 104px 12px 48px;
   background: var(--surface);
-  border: 1.5px solid var(--border-strong);
-  border-radius: var(--radius-control);
-  font-size: 1.05rem;
-  color: var(--text-primary);
-  transition: border-color 150ms ease;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-control);
+  font-size: 1rem;
+  color: var(--ink);
+  box-shadow: var(--shadow-sm);
+  transition:
+    border-color var(--dur-fast) var(--ease-out),
+    box-shadow var(--dur-fast) var(--ease-out);
 }
 
 .gitti-search-input::placeholder {
-  color: var(--text-muted);
+  color: var(--muted);
 }
 
 .gitti-search-input:focus {
+  outline: none;
   border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
 }
 
 .gitti-search-clear {
   position: absolute;
-  right: 10px;
+  right: 8px;
   top: 50%;
   transform: translateY(-50%);
-  min-height: 40px;
-  padding: 0 14px;
-  border-radius: 8px;
-  border: 1px solid var(--border-strong);
-  background: var(--bg-subtle);
-  color: var(--text-primary);
-  font-size: 0.9rem;
+  min-height: 38px;
+  padding: 0 12px;
+  border-radius: var(--r-chip);
+  border: 1px solid var(--line);
+  background: var(--surface-control);
+  color: var(--ink);
+  font-size: 0.86rem;
   font-weight: 500;
 }
 
-/* Categories */
+/* Category Buttons (masked horizontal scroll on narrow phone/Fold cover, wrapped grid on wider) */
 .gitti-categories {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 28px;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 600px) {
+  .gitti-categories {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    padding-bottom: 4px;
+    padding-right: 28px;
+    -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 calc(100% - 28px), transparent 100%);
+    mask-image: linear-gradient(90deg, #000 0%, #000 calc(100% - 28px), transparent 100%);
+  }
+
+  .gitti-categories::-webkit-scrollbar {
+    display: none;
+  }
 }
 
 .gitti-cat-btn {
@@ -170,30 +302,41 @@ img {
   align-items: center;
   gap: 8px;
   min-height: 48px;
-  padding: 10px 18px;
-  border-radius: var(--radius-control);
-  border: 1.5px solid var(--border-strong);
+  padding: 8px 16px;
+  border-radius: var(--r-control);
+  border: 1px solid var(--line-strong);
   background: var(--surface);
-  color: var(--text-primary);
-  font-size: 0.98rem;
+  color: var(--ink);
+  font-size: 0.94rem;
   font-weight: 500;
-  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+  white-space: nowrap;
+  flex-shrink: 0;
+  box-shadow: var(--card-bevel), var(--shadow-sm);
 }
 
-.gitti-cat-btn:hover {
-  background: var(--surface-warm);
+.gitti-cat-btn svg {
+  color: var(--muted);
+}
+
+.gitti-cat-btn:hover:not(.is-active) {
+  background: var(--surface-strong);
 }
 
 .gitti-cat-btn.is-active {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #ffffff;
+  background: var(--primary-bg);
+  border-color: transparent;
+  color: var(--primary-fg);
+  box-shadow: var(--primary-bevel), var(--shadow-sm);
+}
+
+.gitti-cat-btn.is-active svg {
+  color: var(--primary-fg);
 }
 
 .gitti-cat-count {
   font-variant-numeric: tabular-nums;
-  opacity: 0.85;
-  font-size: 0.88rem;
+  opacity: 0.78;
+  font-size: 0.84rem;
 }
 
 /* Recipe Grid */
@@ -203,7 +346,7 @@ img {
   gap: 24px;
 }
 
-@media (max-width: 720px) {
+@media (max-width: 680px) {
   .gitti-grid {
     grid-template-columns: 1fr;
     gap: 20px;
@@ -215,16 +358,15 @@ img {
   display: flex;
   flex-direction: column;
   background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-card);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
   overflow: hidden;
-  box-shadow: var(--shadow-card);
-  transition: border-color 160ms ease, box-shadow 160ms ease;
+  box-shadow: var(--card-bevel), var(--shadow);
+  transition: border-color var(--dur-fast) var(--ease-out);
 }
 
 .gitti-card:hover {
-  border-color: var(--border-strong);
-  box-shadow: 0 6px 20px rgba(42, 34, 26, 0.09);
+  border-color: var(--line-strong);
 }
 
 .gitti-card-open {
@@ -237,11 +379,15 @@ img {
   background: transparent;
 }
 
+.gitti-card-open:active {
+  transform: none;
+}
+
 .gitti-card-media {
   position: relative;
   width: 100%;
   aspect-ratio: 4 / 3;
-  background: var(--bg-subtle);
+  background: var(--surface-strong);
   overflow: hidden;
 }
 
@@ -252,7 +398,7 @@ img {
 }
 
 .gitti-card-body {
-  padding: 20px 22px 22px;
+  padding: 20px;
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -261,84 +407,92 @@ img {
 .gitti-card-meta {
   display: flex;
   align-items: center;
-  gap: 12px;
-  font-size: 0.9rem;
-  color: var(--text-muted);
+  gap: 10px;
+  font-size: 0.84rem;
+  color: var(--muted);
   font-variant-numeric: tabular-nums;
 }
 
 .gitti-card-title {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: 1.35rem;
-  font-weight: 600;
-  line-height: 1.25;
-  color: var(--text-primary);
+  font-size: 1.32rem;
+  font-weight: 500;
+  line-height: 1.22;
+  letter-spacing: -0.015em;
+  color: var(--ink);
 }
 
 .gitti-card-sub {
   margin: 0;
-  font-size: 0.96rem;
-  color: var(--text-secondary);
-  line-height: 1.45;
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+  line-height: 1.48;
 }
 
+/* Nested-radius favorite corner button (8px inside 12px card) */
 .gitti-fav-pill {
   position: absolute;
-  top: 14px;
-  right: 14px;
-  width: 48px;
-  height: 48px;
-  border-radius: 999px;
-  border: 1px solid var(--border);
+  top: 12px;
+  right: 12px;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--r-chip);
+  border: 1px solid var(--line);
   background: rgba(255, 255, 255, 0.94);
-  color: var(--text-secondary);
+  color: var(--ink-secondary);
   display: grid;
   place-items: center;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
-  transition: background-color 150ms ease, color 150ms ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.gitti-fav-pill:hover {
+  background: #ffffff;
+  color: var(--ink);
 }
 
 .gitti-fav-pill.is-fav {
   background: var(--accent);
-  border-color: var(--accent);
+  border-color: transparent;
   color: #ffffff;
+  animation: gittiPop 240ms var(--ease-out);
 }
 
 /* A–Z Register */
 .gitti-az-bar {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
-  padding: 16px;
+  gap: 4px;
+  padding: 12px;
   background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-card);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  box-shadow: var(--card-bevel), var(--shadow-sm);
   margin-bottom: 24px;
 }
 
 .gitti-az-letter {
-  width: 44px;
-  height: 44px;
-  border-radius: 10px;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--r-chip);
   border: 1px solid transparent;
-  background: var(--bg-subtle);
-  color: var(--text-primary);
+  background: var(--surface-strong);
+  color: var(--ink);
   font-family: var(--font-serif);
-  font-size: 1.05rem;
-  font-weight: 600;
+  font-size: 1rem;
+  font-weight: 500;
 }
 
 .gitti-az-letter:disabled {
   background: transparent;
-  color: var(--text-muted);
-  opacity: 0.4;
+  color: var(--muted);
+  opacity: 0.36;
   cursor: default;
 }
 
 .gitti-az-letter:not(:disabled):hover {
-  background: var(--accent);
-  color: #ffffff;
+  background: var(--primary-bg);
+  color: var(--primary-fg);
 }
 
 .gitti-az-group {
@@ -348,17 +502,17 @@ img {
 .gitti-az-heading {
   margin: 0 0 12px;
   padding-bottom: 6px;
-  border-bottom: 2px solid var(--border);
+  border-bottom: 1px solid var(--line-strong);
   font-family: var(--font-serif);
-  font-size: 1.6rem;
-  font-weight: 600;
-  color: var(--accent);
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--accent-strong);
 }
 
 .gitti-az-list {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 8px;
 }
 
 .gitti-az-row {
@@ -366,62 +520,63 @@ img {
   align-items: center;
   gap: 16px;
   width: 100%;
-  padding: 12px 16px;
+  padding: 12px;
   text-align: left;
   background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-control);
-  transition: border-color 140ms ease, background-color 140ms ease;
+  border: 1px solid var(--line);
+  border-radius: var(--r-control);
+  box-shadow: var(--card-bevel), var(--shadow-sm);
 }
 
 .gitti-az-row:hover {
-  border-color: var(--border-strong);
-  background: var(--surface-warm);
+  border-color: var(--line-strong);
+  background: var(--surface-strong);
 }
 
 .gitti-az-thumb {
   width: 72px;
   height: 54px;
-  border-radius: 8px;
+  border-radius: 6px;
   object-fit: cover;
   flex-shrink: 0;
-  background: var(--bg-subtle);
+  background: var(--surface-strong);
 }
 
 .gitti-az-title {
   font-family: var(--font-serif);
   font-size: 1.15rem;
-  font-weight: 600;
-  color: var(--text-primary);
+  font-weight: 500;
+  color: var(--ink);
 }
 
 .gitti-az-meta {
-  font-size: 0.9rem;
-  color: var(--text-muted);
+  font-size: 0.86rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
 }
 
-/* Empty state */
+/* Empty State */
 .gitti-empty {
-  padding: 48px 24px;
+  padding: 40px 24px;
   text-align: center;
   background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-card);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  box-shadow: var(--card-bevel), var(--shadow-sm);
 }
 
 .gitti-empty h2 {
   margin: 0 0 8px;
   font-family: var(--font-serif);
   font-size: 1.35rem;
-  font-weight: 600;
 }
 
 .gitti-empty p {
   margin: 0 0 20px;
-  color: var(--text-secondary);
+  color: var(--ink-secondary);
 }
 
-/* Detail View */
+/* Sticky Detail Topbar */
 .gitti-topbar {
   position: sticky;
   top: 0;
@@ -430,12 +585,13 @@ img {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  padding: 14px 0;
+  gap: 8px 12px;
+  padding: 12px 0;
   margin-bottom: 20px;
-  background: rgba(250, 246, 240, 0.96);
-  backdrop-filter: blur(8px);
-  border-bottom: 1px solid var(--border);
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
 }
 
 .gitti-btn {
@@ -443,42 +599,72 @@ img {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  min-height: 48px;
-  padding: 10px 18px;
-  border-radius: var(--radius-control);
-  border: 1.5px solid var(--border-strong);
+  min-height: 46px;
+  padding: 8px 16px;
+  border-radius: var(--r-control);
+  border: 1px solid var(--line-strong);
   background: var(--surface);
-  color: var(--text-primary);
-  font-size: 0.98rem;
+  color: var(--ink);
+  font-size: 0.92rem;
   font-weight: 500;
-  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+  box-shadow: var(--card-bevel), var(--shadow-sm);
 }
 
-.gitti-btn:hover {
-  background: var(--surface-warm);
+.gitti-btn svg {
+  color: var(--muted);
+  flex-shrink: 0;
+}
+
+.gitti-btn:hover:not(:disabled) {
+  background: var(--surface-control);
+}
+
+.gitti-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
 }
 
 .gitti-btn-primary {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #ffffff;
+  background: var(--primary-bg);
+  border-color: transparent;
+  color: var(--primary-fg);
+  box-shadow: var(--primary-bevel), var(--shadow-sm);
 }
 
-.gitti-btn-primary:hover {
-  background: var(--accent-hover);
-  border-color: var(--accent-hover);
+.gitti-btn-primary svg {
+  color: var(--primary-fg);
+}
+
+.gitti-btn-primary:hover:not(:disabled) {
+  background: var(--primary-hover);
+  box-shadow: var(--primary-bevel), var(--shadow);
+}
+
+.gitti-btn-fav {
+  background: var(--accent);
+  border-color: transparent;
+  color: #ffffff;
+  animation: gittiPop 240ms var(--ease-out);
+}
+
+.gitti-btn-fav svg {
+  color: #ffffff;
 }
 
 .gitti-btn-sage {
   background: var(--sage);
-  border-color: var(--sage);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.gitti-btn-sage svg {
   color: #ffffff;
 }
 
 .gitti-detail-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 8px;
 }
 
 .gitti-detail-hero {
@@ -500,55 +686,50 @@ img {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  border-radius: var(--radius-panel);
-  border: 1px solid var(--border);
-  background: var(--bg-subtle);
-}
-
-.gitti-detail-cat {
-  display: inline-block;
-  margin-bottom: 10px;
-  padding: 4px 12px;
-  border-radius: 8px;
-  background: var(--bg-subtle);
-  color: var(--text-secondary);
-  font-size: 0.9rem;
-  font-weight: 500;
+  border-radius: var(--r-panel);
+  border: 1px solid var(--line);
+  background: var(--surface-strong);
+  box-shadow: var(--shadow);
 }
 
 .gitti-detail-title {
-  margin: 0 0 10px;
+  margin: 6px 0 10px;
   font-family: var(--font-serif);
-  font-size: 2.05rem;
-  font-weight: 600;
-  line-height: 1.18;
+  font-size: clamp(1.85rem, 3.6vw, 2.25rem);
+  font-weight: 500;
+  line-height: 1.14;
+  letter-spacing: -0.02em;
 }
 
 .gitti-detail-sub {
   margin: 0 0 20px;
-  font-size: 1.08rem;
-  color: var(--text-secondary);
+  font-size: 1rem;
+  color: var(--ink-secondary);
   line-height: 1.5;
 }
 
 .gitti-meta-strip {
   display: flex;
   flex-wrap: wrap;
-  gap: 16px 24px;
+  gap: 12px 24px;
   padding-top: 16px;
-  border-top: 1px solid var(--border);
+  border-top: 1px solid var(--line);
   font-variant-numeric: tabular-nums;
 }
 
 .gitti-meta-item {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: var(--text-secondary);
-  font-size: 0.98rem;
+  color: var(--ink-secondary);
+  font-size: 0.92rem;
 }
 
-/* Two-column Recipe Body */
+.gitti-meta-item svg {
+  color: var(--muted);
+}
+
+/* Recipe Body */
 .gitti-recipe-layout {
   display: grid;
   grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
@@ -565,9 +746,10 @@ img {
 
 .gitti-panel {
   background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-panel);
-  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-panel);
+  padding: 20px;
+  box-shadow: var(--card-bevel), var(--shadow);
 }
 
 .gitti-section-head {
@@ -575,14 +757,14 @@ img {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
 .gitti-section-title {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: 1.45rem;
-  font-weight: 600;
+  font-size: 1.4rem;
+  font-weight: 500;
 }
 
 /* Portion Scaler */
@@ -591,68 +773,67 @@ img {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 12px 14px;
-  margin-bottom: 20px;
-  background: var(--surface-warm);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-control);
+  padding: 12px;
+  margin-bottom: 16px;
+  background: var(--surface-strong);
+  border: 1px solid var(--line);
+  border-radius: var(--r-control);
 }
 
 .gitti-scaler-controls {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
 }
 
 .gitti-scaler-btn {
-  width: 48px;
-  height: 48px;
-  border-radius: 10px;
-  border: 1.5px solid var(--border-strong);
+  width: 44px;
+  height: 44px;
+  border-radius: var(--r-chip);
+  border: 1px solid var(--line-strong);
   background: var(--surface);
-  color: var(--text-primary);
+  color: var(--ink);
   display: grid;
   place-items: center;
-  font-size: 1.3rem;
-  font-weight: 600;
+  box-shadow: var(--card-bevel), var(--shadow-sm);
 }
 
 .gitti-scaler-btn:hover:not(:disabled) {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #ffffff;
+  background: var(--primary-bg);
+  border-color: transparent;
+  color: var(--primary-fg);
 }
 
 .gitti-scaler-btn:disabled {
-  opacity: 0.4;
+  opacity: 0.36;
   cursor: default;
 }
 
 .gitti-scaler-value {
-  min-width: 42px;
+  min-width: 36px;
   text-align: center;
-  font-size: 1.25rem;
-  font-weight: 600;
+  font-size: 1.2rem;
+  font-weight: 500;
   font-variant-numeric: tabular-nums;
 }
 
 .gitti-reset-link {
   border: 0;
   background: transparent;
-  color: var(--accent);
-  font-size: 0.9rem;
+  color: var(--accent-strong);
+  font-size: 0.86rem;
   font-weight: 500;
   text-decoration: underline;
-  padding: 4px;
+  padding: 4px 0;
 }
 
 /* Ingredients */
 .gitti-ing-group-title {
-  margin: 18px 0 8px;
+  margin: 16px 0 8px;
   font-family: var(--font-serif);
-  font-size: 1.05rem;
-  font-weight: 600;
-  color: var(--text-secondary);
+  font-size: 1.02rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
 }
 
 .gitti-ing-list {
@@ -662,7 +843,7 @@ img {
 }
 
 .gitti-ing-row {
-  border-bottom: 1px solid var(--border);
+  border-bottom: 1px solid var(--line);
 }
 
 .gitti-ing-row:last-child {
@@ -671,29 +852,32 @@ img {
 
 .gitti-ing-btn {
   width: 100%;
-  min-height: 52px;
-  padding: 12px 6px;
+  min-height: 48px;
+  padding: 12px 4px;
   border: 0;
   background: transparent;
   display: flex;
   align-items: flex-start;
-  gap: 14px;
+  gap: 12px;
   text-align: left;
-  transition: opacity 150ms ease;
+}
+
+.gitti-ing-btn:active {
+  transform: none;
 }
 
 .gitti-ing-check {
-  width: 26px;
-  height: 26px;
+  width: 24px;
+  height: 24px;
   margin-top: 2px;
-  border-radius: 7px;
-  border: 2px solid var(--border-strong);
+  border-radius: 6px;
+  border: 1.5px solid var(--line-strong);
   background: var(--surface);
   flex-shrink: 0;
   display: grid;
   place-items: center;
   color: #ffffff;
-  transition: background-color 140ms ease, border-color 140ms ease;
+  transition: background-color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
 }
 
 .gitti-ing-btn.is-checked .gitti-ing-check {
@@ -703,12 +887,12 @@ img {
 
 .gitti-ing-btn.is-checked .gitti-ing-text {
   text-decoration: line-through;
-  color: var(--text-muted);
+  color: var(--muted);
 }
 
 .gitti-ing-text {
   flex: 1;
-  font-size: 1rem;
+  font-size: 0.98rem;
   line-height: 1.45;
 }
 
@@ -719,8 +903,8 @@ img {
 }
 
 .gitti-ing-note {
-  color: var(--text-muted);
-  font-size: 0.92rem;
+  color: var(--muted);
+  font-size: 0.9rem;
 }
 
 /* Steps */
@@ -730,7 +914,7 @@ img {
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 12px;
 }
 
 .gitti-step-item {
@@ -738,27 +922,29 @@ img {
   gap: 16px;
   align-items: flex-start;
   padding: 18px 20px;
-  border-radius: var(--radius-card);
+  border-radius: var(--r-card);
   background: var(--surface);
-  border: 1.5px solid var(--border);
+  border: 1px solid var(--line);
+  box-shadow: var(--card-bevel), var(--shadow-sm);
   cursor: pointer;
-  transition: border-color 150ms ease, background-color 150ms ease;
+  transition: border-color var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out);
 }
 
 .gitti-step-item.is-active {
-  border-color: var(--accent);
+  border-color: var(--accent-line);
   background: var(--accent-soft);
 }
 
 .gitti-step-num {
-  width: 36px;
-  height: 36px;
-  border-radius: 999px;
-  background: var(--bg-subtle);
-  color: var(--text-primary);
+  width: 34px;
+  height: 34px;
+  border-radius: var(--r-chip);
+  background: var(--surface-strong);
+  border: 1px solid var(--line);
+  color: var(--ink);
   font-family: var(--font-serif);
-  font-weight: 600;
-  font-size: 1.05rem;
+  font-weight: 500;
+  font-size: 1rem;
   display: grid;
   place-items: center;
   flex-shrink: 0;
@@ -767,71 +953,77 @@ img {
 
 .gitti-step-item.is-active .gitti-step-num {
   background: var(--accent);
+  border-color: transparent;
   color: #ffffff;
 }
 
 .gitti-step-text {
   margin: 2px 0 0;
-  font-size: 1.06rem;
+  font-size: 1.04rem;
   line-height: 1.65;
-  color: var(--text-primary);
+  color: var(--ink);
 }
 
 /* Tip Box */
 .gitti-tip {
-  margin-top: 24px;
-  padding: 20px 22px;
+  margin-top: 20px;
+  padding: 18px 20px;
   background: var(--sage-soft);
-  border-left: 4px solid var(--sage);
-  border-radius: var(--radius-control);
+  border: 1px solid var(--sage-line);
+  border-radius: var(--r-card);
 }
 
 .gitti-tip-label {
   font-family: var(--font-serif);
-  font-weight: 600;
+  font-weight: 500;
   color: var(--sage);
-  margin: 0 0 6px;
+  margin: 0 0 4px;
 }
 
 .gitti-tip p {
   margin: 0;
-  color: var(--text-primary);
+  color: var(--ink);
 }
 
 /* Collapsible Original Recipe Card */
 .gitti-original {
-  margin-top: 28px;
+  margin-top: 24px;
   background: var(--surface);
-  border: 1.5px solid var(--border);
-  border-radius: var(--radius-card);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
   overflow: hidden;
+  box-shadow: var(--card-bevel), var(--shadow-sm);
 }
 
 .gitti-original-toggle {
   width: 100%;
-  min-height: 58px;
-  padding: 16px 22px;
+  min-height: 54px;
+  padding: 14px 20px;
   border: 0;
-  background: var(--surface-warm);
+  background: var(--surface-strong);
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
   font-family: var(--font-serif);
-  font-size: 1.12rem;
-  font-weight: 600;
-  color: var(--text-primary);
+  font-size: 1.08rem;
+  font-weight: 500;
+  color: var(--ink);
   text-align: left;
 }
 
+.gitti-original-toggle:active {
+  transform: none;
+}
+
 .gitti-original-body {
-  padding: 20px 22px;
-  border-top: 1px solid var(--border);
+  padding: 20px;
+  border-top: 1px solid var(--line);
 }
 
 .gitti-original-note {
   margin: 0 0 16px;
-  color: var(--text-secondary);
+  color: var(--ink-secondary);
 }
 
 .gitti-original-gallery {
@@ -842,11 +1034,12 @@ img {
 
 .gitti-original-img-btn {
   padding: 0;
-  border: 1px solid var(--border-strong);
-  border-radius: var(--radius-control);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-control);
   overflow: hidden;
-  background: var(--bg-subtle);
+  background: var(--surface-strong);
   text-align: left;
+  box-shadow: var(--shadow-sm);
 }
 
 .gitti-original-img-btn img {
@@ -857,10 +1050,10 @@ img {
 .gitti-original-zoom-hint {
   display: flex;
   align-items: center;
-  gap: 6px;
-  padding: 10px 14px;
-  font-size: 0.9rem;
-  color: var(--text-secondary);
+  gap: 8px;
+  padding: 10px 12px;
+  font-size: 0.86rem;
+  color: var(--ink-secondary);
   background: var(--surface);
 }
 
@@ -869,7 +1062,9 @@ img {
   position: fixed;
   inset: 0;
   z-index: 100;
-  background: rgba(24, 19, 15, 0.92);
+  background: var(--scrim);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
   display: flex;
   flex-direction: column;
   padding: 20px;
@@ -890,7 +1085,9 @@ img {
 
 .gitti-lightbox-stage img {
   max-height: 85vh;
-  border-radius: 10px;
+  border-radius: var(--r-card);
+  box-shadow: var(--shadow-float);
+  animation: gittiPopoverIn 170ms var(--ease-out);
 }
 
 /* Cook Mode */
@@ -901,6 +1098,7 @@ img {
   background: var(--bg);
   display: flex;
   flex-direction: column;
+  animation: gittiFadeIn 150ms var(--ease-out);
 }
 
 .gitti-cook-header {
@@ -909,16 +1107,16 @@ img {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 16px 24px;
+  padding: 14px 20px;
   background: var(--surface);
-  border-bottom: 1.5px solid var(--border);
+  border-bottom: 1px solid var(--line);
 }
 
 .gitti-cook-title {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: 1.25rem;
-  font-weight: 600;
+  font-size: 1.2rem;
+  font-weight: 500;
 }
 
 .gitti-wake-badge {
@@ -926,18 +1124,19 @@ img {
   align-items: center;
   gap: 6px;
   padding: 6px 12px;
-  border-radius: 8px;
+  border-radius: var(--r-chip);
+  border: 1px solid var(--sage-line);
   background: var(--sage-soft);
   color: var(--sage);
-  font-size: 0.9rem;
-  font-weight: 600;
+  font-size: 0.86rem;
+  font-weight: 500;
 }
 
 .gitti-cook-main {
   flex: 1;
   overflow-y: auto;
   padding: 32px 24px;
-  max-width: 860px;
+  max-width: 840px;
   width: 100%;
   margin: 0 auto;
   display: flex;
@@ -946,10 +1145,10 @@ img {
 }
 
 .gitti-cook-step-meta {
-  font-size: 1.1rem;
-  font-weight: 600;
-  color: var(--accent);
-  margin-bottom: 14px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--accent-strong);
+  margin-bottom: 12px;
   font-variant-numeric: tabular-nums;
 }
 
@@ -957,33 +1156,34 @@ img {
   margin: 0;
   font-family: var(--font-serif);
   font-size: clamp(1.45rem, 3.2vw, 2rem);
-  line-height: 1.55;
-  color: var(--text-primary);
+  line-height: 1.52;
+  color: var(--ink);
 }
 
 .gitti-cook-footer {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  padding: 16px 24px calc(16px + env(safe-area-inset-bottom));
+  gap: 12px;
+  padding: 14px 20px calc(14px + env(safe-area-inset-bottom));
   background: var(--surface);
-  border-top: 1.5px solid var(--border);
+  border-top: 1px solid var(--line);
 }
 
 .gitti-cook-nav-btn {
   flex: 1;
-  max-width: 300px;
-  min-height: 60px;
-  font-size: 1.12rem;
-  font-weight: 600;
+  max-width: 280px;
+  min-height: 56px;
+  font-size: 1.05rem;
 }
 
 .gitti-cook-drawer {
   position: fixed;
   inset: 0;
   z-index: 90;
-  background: rgba(24, 19, 15, 0.5);
+  background: var(--scrim);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
   display: flex;
   justify-content: flex-end;
 }
@@ -992,9 +1192,11 @@ img {
   width: min(440px, 100%);
   height: 100%;
   background: var(--bg);
-  padding: 24px;
+  padding: 20px;
   overflow-y: auto;
-  border-left: 1px solid var(--border);
+  border-left: 1px solid var(--line-strong);
+  box-shadow: var(--shadow-float);
+  animation: gittiPopoverIn 170ms var(--ease-out);
 }
 
 /* Print Layout */

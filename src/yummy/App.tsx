@@ -3,8 +3,10 @@ import {
   BookHeart,
   CalendarDays,
   CalendarPlus,
+  Check,
   Clock,
   Dices,
+  Monitor,
   Moon,
   Refrigerator,
   Search,
@@ -34,7 +36,9 @@ import {
   type YummyTab,
 } from './types';
 
-const THEME_KEY = 'yummy-theme-v1';
+type ModePref = 'light' | 'dark' | 'system';
+
+const MODE_KEY = 'yummy-mode-pref-v2';
 const PLAN_KEY = 'yummy-week-plan-v1';
 const SHOP_CHECKED_KEY = 'yummy-shop-checked-v1';
 const SHOP_CUSTOM_KEY = 'yummy-shop-custom-v1';
@@ -50,14 +54,21 @@ const YUMMY_FILTERS: ('Alle' | 'Schnell' | 'Veggie' | YummyCategory)[] = [
   'Backen & Süßes',
 ];
 
-function loadInitialTheme(): 'light' | 'dark' {
+function readModePref(): ModePref {
   try {
-    const saved = localStorage.getItem(THEME_KEY);
-    if (saved === 'light' || saved === 'dark') return saved;
+    const saved = localStorage.getItem(MODE_KEY);
+    if (saved === 'light' || saved === 'dark' || saved === 'system') return saved;
   } catch {
     // ignore
   }
-  return window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  return 'system';
+}
+
+function getSystemMode(): 'light' | 'dark' {
+  if (typeof window !== 'undefined' && window.matchMedia) {
+    return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  return 'light';
 }
 
 function loadInitialPlan(): PlannedMeal[] {
@@ -67,7 +78,6 @@ function loadInitialPlan(): PlannedMeal[] {
   } catch {
     // ignore
   }
-  // Tasteful starter week so planner & aggregated shopping list work out of the box
   return [
     {
       entryId: 'starter-1',
@@ -113,7 +123,10 @@ export default function App() {
   );
   const drinks = useMemo(() => loadDrinks(), []);
 
-  const [theme, setTheme] = useState<'light' | 'dark'>(() => loadInitialTheme());
+  const [modePref, setModePref] = useState<ModePref>(() => readModePref());
+  const [systemMode, setSystemMode] = useState<'light' | 'dark'>(() => getSystemMode());
+  const resolvedMode = modePref === 'system' ? systemMode : modePref;
+
   const [tab, setTab] = useState<YummyTab>('rezepte');
   const [selectedRecipeId, setSelectedRecipeId] = useState<string | null>(() => {
     const hash = window.location.hash.replace(/^#\/?/, '');
@@ -134,13 +147,28 @@ export default function App() {
   const [quickPlannedId, setQuickPlannedId] = useState<string | null>(null);
 
   useEffect(() => {
-    document.documentElement.setAttribute('data-theme', theme);
+    if (!window.matchMedia) return;
+    const media = window.matchMedia('(prefers-color-scheme: dark)');
+    const onChange = (e: MediaQueryListEvent) => setSystemMode(e.matches ? 'dark' : 'light');
+    media.addEventListener('change', onChange);
+    return () => media.removeEventListener('change', onChange);
+  }, []);
+
+  useEffect(() => {
+    const root = document.documentElement;
+    root.dataset.mode = resolvedMode;
+    root.dataset.modePref = modePref;
+    root.style.colorScheme = resolvedMode;
+    const meta = document.getElementById('yummy-theme-color');
+    if (meta) {
+      meta.setAttribute('content', resolvedMode === 'dark' ? '#151412' : '#f8f6f1');
+    }
     try {
-      localStorage.setItem(THEME_KEY, theme);
+      localStorage.setItem(MODE_KEY, modePref);
     } catch {
       // ignore
     }
-  }, [theme]);
+  }, [modePref, resolvedMode]);
 
   useEffect(() => {
     try {
@@ -175,7 +203,6 @@ export default function App() {
     return () => window.removeEventListener('hashchange', onHash);
   }, []);
 
-  // Live timer countdown loop
   const hasRunningTimers = timers.some((t) => t.running && !t.done);
   useEffect(() => {
     if (!hasRunningTimers) return;
@@ -246,7 +273,10 @@ export default function App() {
 
   const autoFillWeek = () => {
     const pool = [...yummyRecipes, ...gittiRecipes].filter(
-      (r) => r.category !== 'Kuchen & Gebäck' && r.category !== 'Desserts & Süßes' && r.category !== 'Backen & Süßes'
+      (r) =>
+        r.category !== 'Kuchen & Gebäck' &&
+        r.category !== 'Desserts & Süßes' &&
+        r.category !== 'Backen & Süßes'
     );
     const shuffled = [...pool].sort(() => Math.random() - 0.5);
     const picks: PlannedMeal[] = WEEK_DAYS.slice(0, 5).map((day, idx) => {
@@ -320,12 +350,12 @@ export default function App() {
     );
   }, [gittiRecipes, gittiQuery]);
 
-  const navItems: { id: YummyTab; label: string; icon: typeof UtensilsCrossed; badge?: number }[] = [
-    { id: 'rezepte', label: 'Rezepte', icon: UtensilsCrossed },
-    { id: 'planer', label: 'Planer', icon: CalendarDays, badge: plan.length || undefined },
-    { id: 'einkauf', label: 'Einkauf', icon: ShoppingBag, badge: openShoppingCount || undefined },
-    { id: 'drinks', label: 'Drinks', icon: Wine },
-    { id: 'gitti', label: 'Gittis Klassiker', icon: BookHeart },
+  const navItems: { id: YummyTab; label: string; mobileLabel: string; icon: typeof UtensilsCrossed; badge?: number }[] = [
+    { id: 'rezepte', label: 'Rezepte', mobileLabel: 'Rezepte', icon: UtensilsCrossed },
+    { id: 'planer', label: 'Planer', mobileLabel: 'Planer', icon: CalendarDays, badge: plan.length || undefined },
+    { id: 'einkauf', label: 'Einkauf', mobileLabel: 'Einkauf', icon: ShoppingBag, badge: openShoppingCount || undefined },
+    { id: 'drinks', label: 'Drinks', mobileLabel: 'Drinks', icon: Wine },
+    { id: 'gitti', label: 'Gittis Klassiker', mobileLabel: 'Gitti', icon: BookHeart },
   ];
 
   const renderRecipeCards = (list: Recipe[], featured = false) => (
@@ -343,8 +373,8 @@ export default function App() {
                 <span>{recipe.category}</span>
                 <span>·</span>
                 <span className="y-mono" style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
-                  <Clock size={13} strokeWidth={1.75} />
-                  {mins} Min.
+                  <Clock size={14} strokeWidth={1.6} />
+                  {mins} Min
                 </span>
                 {recipe.veggie && <span>· Veggie</span>}
               </div>
@@ -361,15 +391,19 @@ export default function App() {
 
               <div className="y-card-foot">
                 <span className="y-tag-quiet">
-                  {recipe.servings} {recipe.servingsLabel ?? 'Port.'}
+                  {recipe.servings} {recipe.servingsLabel ?? 'Port'}
                   {recipe.bakingPan ? ' · Backform' : ''}
                 </span>
                 <button
                   type="button"
-                  className={`y-btn y-btn-sm ${justAdded ? 'y-btn-olive' : ''}`}
+                  className={`y-btn y-btn-sm ${justAdded ? 'y-btn-confirm' : ''}`}
                   onClick={() => quickAddToNextFreeDay(recipe)}
                 >
-                  <CalendarPlus size={14} strokeWidth={1.75} />
+                  {justAdded ? (
+                    <Check size={14} strokeWidth={2} />
+                  ) : (
+                    <CalendarPlus size={14} strokeWidth={1.6} />
+                  )}
                   {justAdded ? 'Eingeplant' : 'Planen'}
                 </button>
               </div>
@@ -392,8 +426,8 @@ export default function App() {
               setTab('rezepte');
             }}
           >
+            <span className="y-brand-mark" aria-hidden="true">Y</span>
             <span className="y-brand-word">Yummy</span>
-            <span className="y-brand-dot" aria-hidden="true" />
           </button>
 
           <nav className="y-desktop-nav" aria-label="Hauptnavigation">
@@ -410,29 +444,46 @@ export default function App() {
                     setTab(item.id);
                   }}
                 >
-                  <Icon size={16} strokeWidth={1.65} />
+                  <Icon size={16} strokeWidth={1.6} />
                   <span>{item.label}</span>
                   {item.badge !== undefined && (
-                    <span className="y-badge-count">{item.badge}</span>
+                    <span className="y-count-quiet">{item.badge}</span>
                   )}
                 </button>
               );
             })}
           </nav>
 
-          <div className="y-header-tools">
+          <div className="y-mode-switch" role="group" aria-label="Farbmodus">
             <button
               type="button"
-              className="y-icon-btn"
-              title={theme === 'dark' ? 'Helles Design' : 'Dunkles Design'}
-              aria-label={theme === 'dark' ? 'Helles Design aktivieren' : 'Dunkles Design aktivieren'}
-              onClick={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
+              className={`y-mode-btn ${modePref === 'light' ? 'is-active' : ''}`}
+              aria-pressed={modePref === 'light'}
+              title="Hell"
+              aria-label="Heller Modus"
+              onClick={() => setModePref('light')}
             >
-              {theme === 'dark' ? (
-                <Sun size={17} strokeWidth={1.75} />
-              ) : (
-                <Moon size={17} strokeWidth={1.75} />
-              )}
+              <Sun size={14} strokeWidth={1.6} />
+            </button>
+            <button
+              type="button"
+              className={`y-mode-btn ${modePref === 'dark' ? 'is-active' : ''}`}
+              aria-pressed={modePref === 'dark'}
+              title="Dunkel"
+              aria-label="Dunkler Modus"
+              onClick={() => setModePref('dark')}
+            >
+              <Moon size={14} strokeWidth={1.6} />
+            </button>
+            <button
+              type="button"
+              className={`y-mode-btn ${modePref === 'system' ? 'is-active' : ''}`}
+              aria-pressed={modePref === 'system'}
+              title="System"
+              aria-label="Systemmodus"
+              onClick={() => setModePref('system')}
+            >
+              <Monitor size={14} strokeWidth={1.6} />
             </button>
           </div>
         </div>
@@ -440,36 +491,35 @@ export default function App() {
 
       <main className="y-main">
         {selectedRecipe ? (
-          <YummyRecipeDetail
-            recipe={selectedRecipe}
-            onBack={closeRecipe}
-            onStartTimer={startTimer}
-            onAddToPlan={addToPlan}
-          />
+          <div className="y-view-fade" key={`recipe-${selectedRecipe.id}`}>
+            <YummyRecipeDetail
+              recipe={selectedRecipe}
+              onBack={closeRecipe}
+              onStartTimer={startTimer}
+              onAddToPlan={addToPlan}
+            />
+          </div>
         ) : tab === 'rezepte' ? (
-          <section>
+          <section className="y-view-fade" key="tab-rezepte">
             <div className="y-page-head">
               <div>
+                <p className="y-eyebrow">Küchenbuch · {yummyRecipes.length} Rezepte</p>
                 <h1 className="y-page-title">Heute auf dem Tisch</h1>
                 <p className="y-page-sub">
-                  Schnelle Feierabendküche, Ofengerichte und Lieblingsrezepte.
+                  Feierabendküche, Ofengerichte und Lieblingsrezepte
                 </p>
               </div>
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-                <button
-                  type="button"
-                  className="y-btn"
-                  onClick={() => setPantryOpen(true)}
-                >
-                  <Refrigerator size={16} strokeWidth={1.75} />
-                  Was hab ich noch da
+              <div className="y-actions-row">
+                <button type="button" className="y-btn" onClick={() => setPantryOpen(true)}>
+                  <Refrigerator size={16} strokeWidth={1.6} />
+                  Zutaten-Finder
                 </button>
                 <button
                   type="button"
                   className="y-btn y-btn-primary"
                   onClick={() => setDiceOpen(true)}
                 >
-                  <Dices size={16} strokeWidth={1.75} />
+                  <Dices size={16} strokeWidth={1.6} />
                   Zufalls-Würfel
                 </button>
               </div>
@@ -477,18 +527,18 @@ export default function App() {
 
             <div className="y-toolbar">
               <div className="y-search-box">
-                <Search className="y-search-icon" size={16} strokeWidth={1.75} />
+                <Search className="y-search-icon" size={16} strokeWidth={1.6} />
                 <input
                   type="search"
                   className="y-input"
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
-                  placeholder="Rezept, Zutat oder Tag suchen"
+                  placeholder="Suche nach Gericht oder Zutat"
                 />
               </div>
             </div>
 
-            <div className="y-chips">
+            <div className="y-chips is-scroll-rail">
               {YUMMY_FILTERS.map((f) => (
                 <button
                   key={f}
@@ -496,15 +546,15 @@ export default function App() {
                   className={`y-chip ${activeFilter === f ? 'is-active' : ''}`}
                   onClick={() => setActiveFilter(f)}
                 >
-                  {f === 'Schnell' ? 'Schnell (≤ 25 Min.)' : f}
+                  {f === 'Schnell' ? 'Unter 25 Min' : f}
                 </button>
               ))}
             </div>
 
             {filteredYummy.length === 0 ? (
-              <div className="y-panel" style={{ textAlign: 'center', padding: 36 }}>
-                <p style={{ margin: '0 0 14px', color: 'var(--text-secondary)' }}>
-                  Keine Treffer für diese Auswahl.
+              <div className="y-panel y-empty-panel">
+                <p style={{ margin: '0 0 16px', color: 'var(--ink-secondary)' }}>
+                  Keine Treffer für diese Auswahl
                 </p>
                 <button
                   type="button"
@@ -522,80 +572,87 @@ export default function App() {
             )}
           </section>
         ) : tab === 'planer' ? (
-          <PlannerView
-            plan={plan}
-            allRecipes={allRecipes}
-            onAdd={addToPlan}
-            onRemove={(entryId) => setPlan((prev) => prev.filter((p) => p.entryId !== entryId))}
-            onUpdateServings={(entryId, servings) =>
-              setPlan((prev) =>
-                prev.map((p) => (p.entryId === entryId ? { ...p, servings } : p))
-              )
-            }
-            onClearAll={() => {
-              setPlan([]);
-              setCheckedShop(new Set());
-            }}
-            onAutoFillWeek={autoFillWeek}
-            onOpenRecipe={openRecipe}
-            onGoToShopping={() => setTab('einkauf')}
-          />
+          <div className="y-view-fade" key="tab-planer">
+            <PlannerView
+              plan={plan}
+              allRecipes={allRecipes}
+              onAdd={addToPlan}
+              onRemove={(entryId) => setPlan((prev) => prev.filter((p) => p.entryId !== entryId))}
+              onUpdateServings={(entryId, servings) =>
+                setPlan((prev) =>
+                  prev.map((p) => (p.entryId === entryId ? { ...p, servings } : p))
+                )
+              }
+              onClearAll={() => {
+                setPlan([]);
+                setCheckedShop(new Set());
+              }}
+              onAutoFillWeek={autoFillWeek}
+              onOpenRecipe={openRecipe}
+              onGoToShopping={() => setTab('einkauf')}
+            />
+          </div>
         ) : tab === 'einkauf' ? (
-          <ShoppingListView
-            plan={plan}
-            allRecipes={allRecipes}
-            checkedKeys={checkedShop}
-            customItems={customShop}
-            onToggleKey={(key) =>
-              setCheckedShop((prev) => {
-                const next = new Set(prev);
-                if (next.has(key)) next.delete(key);
-                else next.add(key);
-                return next;
-              })
-            }
-            onAddCustom={(name) =>
-              setCustomShop((prev) => [
-                ...prev,
-                { id: `c-${Date.now()}`, name, checked: false },
-              ])
-            }
-            onToggleCustom={(id) =>
-              setCustomShop((prev) =>
-                prev.map((c) => (c.id === id ? { ...c, checked: !c.checked } : c))
-              )
-            }
-            onRemoveCustom={(id) =>
-              setCustomShop((prev) => prev.filter((c) => c.id !== id))
-            }
-            onClearChecked={() => {
-              setCheckedShop(new Set());
-              setCustomShop((prev) => prev.map((c) => ({ ...c, checked: false })));
-            }}
-            onGoToPlanner={() => setTab('planer')}
-          />
+          <div className="y-view-fade" key="tab-einkauf">
+            <ShoppingListView
+              plan={plan}
+              allRecipes={allRecipes}
+              checkedKeys={checkedShop}
+              customItems={customShop}
+              onToggleKey={(key) =>
+                setCheckedShop((prev) => {
+                  const next = new Set(prev);
+                  if (next.has(key)) next.delete(key);
+                  else next.add(key);
+                  return next;
+                })
+              }
+              onAddCustom={(name) =>
+                setCustomShop((prev) => [
+                  ...prev,
+                  { id: `c-${Date.now()}`, name, checked: false },
+                ])
+              }
+              onToggleCustom={(id) =>
+                setCustomShop((prev) =>
+                  prev.map((c) => (c.id === id ? { ...c, checked: !c.checked } : c))
+                )
+              }
+              onRemoveCustom={(id) =>
+                setCustomShop((prev) => prev.filter((c) => c.id !== id))
+              }
+              onClearChecked={() => {
+                setCheckedShop(new Set());
+                setCustomShop((prev) => prev.map((c) => ({ ...c, checked: false })));
+              }}
+              onGoToPlanner={() => setTab('planer')}
+            />
+          </div>
         ) : tab === 'drinks' ? (
-          <DrinksView drinks={drinks} />
+          <div className="y-view-fade" key="tab-drinks">
+            <DrinksView drinks={drinks} />
+          </div>
         ) : (
-          <section>
+          <section className="y-view-fade" key="tab-gitti">
             <div className="y-page-head">
               <div>
+                <p className="y-eyebrow">Familien-Kochbuch · {gittiRecipes.length} Klassiker</p>
                 <h1 className="y-page-title">Gittis Klassiker</h1>
                 <p className="y-page-sub">
-                  Alle Familienrezepte aus Gittis Kochbuch – direkt einplanbar für Wochenplaner & Einkaufsliste.
+                  Direkt übernehmbar für Wochenplaner, Einkaufsliste und Kochmodus
                 </p>
               </div>
             </div>
 
-            <div className="y-toolbar" style={{ marginBottom: 22 }}>
+            <div className="y-toolbar" style={{ marginBottom: 24 }}>
               <div className="y-search-box">
-                <Search className="y-search-icon" size={16} strokeWidth={1.75} />
+                <Search className="y-search-icon" size={16} strokeWidth={1.6} />
                 <input
                   type="search"
                   className="y-input"
                   value={gittiQuery}
                   onChange={(e) => setGittiQuery(e.target.value)}
-                  placeholder="In Gittis Klassikern suchen"
+                  placeholder="Suche in Gittis Klassikern"
                 />
               </div>
             </div>
@@ -619,8 +676,10 @@ export default function App() {
                 setTab(item.id);
               }}
             >
-              <Icon size={20} strokeWidth={1.75} />
-              <span>{item.id === 'gitti' ? 'Gitti' : item.label}</span>
+              <span className="y-bottom-icon">
+                <Icon size={18} strokeWidth={1.6} />
+              </span>
+              <span>{item.mobileLabel}</span>
               {item.badge !== undefined && (
                 <span className="y-bottom-dot">{item.badge}</span>
               )}
