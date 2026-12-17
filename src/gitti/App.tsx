@@ -144,7 +144,6 @@ export default function App() {
     <div className="gitti-shell gitti-fade" key="gitti-home">
       <header className="gitti-header">
         <div>
-          <p className="gitti-eyebrow">Familien-Kochbuch</p>
           <h1 className="gitti-brand">Gittis Rezepte</h1>
         </div>
         <div className="gitti-count">

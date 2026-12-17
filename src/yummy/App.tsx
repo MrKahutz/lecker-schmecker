@@ -663,7 +663,7 @@ export default function App() {
           <section className="y-view-fade" key="tab-gitti">
             <div className="y-page-head">
               <div>
-                <p className="y-eyebrow">Familien-Kochbuch · {gittiRecipes.length} Klassiker</p>
+                <p className="y-eyebrow">{gittiRecipes.length} Klassiker</p>
                 <h1 className="y-page-title">Gittis Klassiker</h1>
                 <p className="y-page-sub">
                   Direkt übernehmbar für Wochenplaner, Einkaufsliste und Kochmodus
