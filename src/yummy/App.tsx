@@ -389,6 +389,19 @@ export default function App() {
 
               {recipe.subtitle && <p className="y-card-sub">{recipe.subtitle}</p>}
 
+              {recipe.tags && recipe.tags.length > 0 && (
+                <div className="y-featured-tags">
+                  {recipe.tags.map((tag) => (
+                    <span key={tag} className="y-featured-tag">
+                      {tag}
+                    </span>
+                  ))}
+                  <span className="y-featured-tag y-mono">
+                    {recipe.ingredients.length} Zutaten
+                  </span>
+                </div>
+              )}
+
               <div className="y-card-foot">
                 <span className="y-tag-quiet">
                   {recipe.servings} {recipe.servingsLabel ?? 'Port'}
@@ -445,7 +458,8 @@ export default function App() {
                   }}
                 >
                   <Icon size={16} strokeWidth={1.6} />
-                  <span>{item.label}</span>
+                  <span className="y-nav-label-full">{item.label}</span>
+                  <span className="y-nav-label-short">{item.mobileLabel}</span>
                   {item.badge !== undefined && (
                     <span className="y-count-quiet">{item.badge}</span>
                   )}
@@ -453,6 +467,19 @@ export default function App() {
               );
             })}
           </nav>
+
+          <button
+            type="button"
+            className="y-icon-btn y-mode-compact-btn"
+            title={resolvedMode === 'dark' ? 'Heller Modus' : 'Dunkler Modus'}
+            aria-label={resolvedMode === 'dark' ? 'Zu hellem Modus wechseln' : 'Zu dunklem Modus wechseln'}
+            onClick={() => setModePref(resolvedMode === 'dark' ? 'light' : 'dark')}
+          >
+            <span className="icon-morph-stack" aria-hidden="true">
+              <Sun size={16} strokeWidth={1.6} className={resolvedMode === 'light' ? 'is-visible' : 'is-hidden'} />
+              <Moon size={16} strokeWidth={1.6} className={resolvedMode === 'dark' ? 'is-visible' : 'is-hidden'} />
+            </span>
+          </button>
 
           <div className="y-mode-switch" role="group" aria-label="Farbmodus">
             <button

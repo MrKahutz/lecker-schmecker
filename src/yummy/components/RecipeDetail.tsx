@@ -97,7 +97,7 @@ export function YummyRecipeDetail({
               ) : (
                 <CalendarPlus size={16} strokeWidth={1.6} />
               )}
-              {addedDay ? `Geplant: ${addedDay}` : 'Wochenplaner'}
+              {addedDay ? `Geplant: ${addedDay}` : 'Planen'}
             </button>
 
             {planOpen && (

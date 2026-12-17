@@ -103,10 +103,11 @@ export function GittiRecipeDetail({
           <button
             type="button"
             className="gitti-btn"
+            aria-label="Rezept drucken"
             onClick={() => window.print()}
           >
             <Printer size={18} strokeWidth={1.6} />
-            Drucken
+            <span className="gitti-print-btn-label">Drucken</span>
           </button>
         </div>
       </div>
@@ -129,9 +130,10 @@ export function GittiRecipeDetail({
               Gesamt {totalMinutes} Min
             </span>
             {recipe.cookMinutes ? (
-              <span className="gitti-meta-item">
-                Vorbereitung {recipe.prepMinutes} Min · Kochen {recipe.cookMinutes} Min
-              </span>
+              <>
+                <span className="gitti-meta-item">Vorbereitung {recipe.prepMinutes} Min</span>
+                <span className="gitti-meta-item">Kochen {recipe.cookMinutes} Min</span>
+              </>
             ) : null}
             <span className="gitti-meta-item">
               <Users size={18} strokeWidth={1.6} />
