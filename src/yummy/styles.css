@@ -1804,12 +1804,6 @@ img {
   position: relative;
 }
 
-.y-ai-caption {
-  margin: 8px 0 0;
-  font-size: 0.78rem;
-  color: var(--muted);
-}
-
 /* Clean Editorial Fallback when an entry has no photo */
 .y-media-fallback {
   width: 100%;

@@ -149,30 +149,25 @@ export function YummyRecipeDetail({
       </div>
 
       <header className="y-detail-hero">
-        <div>
-          <div className="y-detail-photo-wrap">
-            {recipe.image ? (
-              <>
-                <img
-                  className="y-detail-photo"
-                  src={resolveAsset(recipe.image)}
-                  alt={recipe.title}
-                />
-                {recipe.aiGeneratedImage && (
-                  <span className="y-ai-badge" title="KI-generiertes Symbolbild">
-                    KI-Bild
-                  </span>
-                )}
-              </>
-            ) : (
-              <div className="y-detail-photo y-media-fallback">
-                <UtensilsCrossed size={28} strokeWidth={1.5} />
-                <span className="y-media-fallback-title">{recipe.title}</span>
-              </div>
-            )}
-          </div>
-          {recipe.image && recipe.aiGeneratedImage && (
-            <p className="y-ai-caption">Symbolbild · KI-generiert</p>
+        <div className="y-detail-photo-wrap">
+          {recipe.image ? (
+            <>
+              <img
+                className="y-detail-photo"
+                src={resolveAsset(recipe.image)}
+                alt={recipe.title}
+              />
+              {recipe.aiGeneratedImage && (
+                <span className="y-ai-badge" title="KI-generiertes Symbolbild">
+                  KI-Bild
+                </span>
+              )}
+            </>
+          ) : (
+            <div className="y-detail-photo y-media-fallback">
+              <UtensilsCrossed size={28} strokeWidth={1.5} />
+              <span className="y-media-fallback-title">{recipe.title}</span>
+            </div>
           )}
         </div>
 

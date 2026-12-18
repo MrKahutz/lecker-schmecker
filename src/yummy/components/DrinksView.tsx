@@ -229,27 +229,22 @@ export function DrinksView({ drinks }: DrinksViewProps) {
             </div>
 
             {selected.image && (
-              <div style={{ marginBottom: 16 }}>
-                <div className="y-detail-photo-wrap">
-                  <img
-                    src={resolveAsset(selected.image)}
-                    alt={selected.title}
-                    style={{
-                      display: 'block',
-                      width: '100%',
-                      aspectRatio: '16 / 10',
-                      objectFit: 'cover',
-                      borderRadius: 'var(--r-control)',
-                    }}
-                  />
-                  {selected.aiGeneratedImage && (
-                    <span className="y-ai-badge" title="KI-generiertes Symbolbild">
-                      KI-Bild
-                    </span>
-                  )}
-                </div>
+              <div className="y-detail-photo-wrap" style={{ marginBottom: 16 }}>
+                <img
+                  src={resolveAsset(selected.image)}
+                  alt={selected.title}
+                  style={{
+                    display: 'block',
+                    width: '100%',
+                    aspectRatio: '16 / 10',
+                    objectFit: 'cover',
+                    borderRadius: 'var(--r-control)',
+                  }}
+                />
                 {selected.aiGeneratedImage && (
-                  <p className="y-ai-caption">Symbolbild · KI-generiert</p>
+                  <span className="y-ai-badge" title="KI-generiertes Symbolbild">
+                    KI-Bild
+                  </span>
                 )}
               </div>
             )}
