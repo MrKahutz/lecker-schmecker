@@ -1,0 +1,88 @@
+{
+  "id": "bananenbrot",
+  "world": "yummy",
+  "title": "Bananenbrot",
+  "subtitle": "Saftiges Bananenbrot mit Ahornsirup, Zimt und gehackter Zartbitterschokolade",
+  "category": "Backen",
+  "prepMinutes": 15,
+  "cookMinutes": 60,
+  "servings": 10,
+  "servingsLabel": "Scheiben",
+  "bakingPan": {
+    "type": "loaf",
+    "sizeA": 25,
+    "label": "Kastenform 25 cm"
+  },
+  "tags": [
+    "Bananen"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Bananen",
+      "amount": 3,
+      "unit": "Stück",
+      "note": "groß, reif (2–3 Stück)"
+    },
+    {
+      "name": "Eier",
+      "amount": 2,
+      "unit": "Stück"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "name": "Vanilleextrakt",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Ahornsirup",
+      "amount": 180,
+      "unit": "ml"
+    },
+    {
+      "name": "Mehl",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "Backpulver",
+      "amount": 1.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Natron",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "name": "Zimt",
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "name": "Zartbitterschokolade",
+      "amount": 1,
+      "unit": "Tafel",
+      "note": "mit Kokosblütenzucker, grob gehackt"
+    }
+  ],
+  "steps": [
+    "Backofen auf 175 °C (Ober-/Unterhitze) vorheizen.",
+    "Bananen zerdrücken und mit Eiern, Ahornsirup, Vanilleextrakt und Olivenöl vermischen.",
+    "In einer separaten Schüssel Mehl, Backpulver, Natron, Salz und Zimt vermengen.",
+    "Bananenmasse zur Mehlmischung geben und verrühren. Schokolade unterheben.",
+    "In eine Kastenform füllen und 55-60 Minuten backen."
+  ],
+  "image": "images/yummy/bananenbrot.jpg",
+  "aiGeneratedImage": true
+}

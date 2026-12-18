@@ -1,0 +1,91 @@
+{
+  "id": "muffin-berliner",
+  "world": "yummy",
+  "title": "Muffin-Berliner",
+  "subtitle": "Fluffige Muffins mit Marmeladenkern und Zuckermantel",
+  "category": "Backen",
+  "prepMinutes": 20,
+  "cookMinutes": 18,
+  "servings": 12,
+  "image": "images/yummy/muffin-berliner.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://knusperstuebchen.net/2016/01/28/muffin-berliner/",
+  "tags": [
+    "Marmelade"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Mehl",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "Backpulver",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Natron",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "name": "Zucker",
+      "amount": 130,
+      "unit": "g"
+    },
+    {
+      "name": "Vanillezucker",
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "name": "Eier",
+      "amount": 2
+    },
+    {
+      "name": "Naturjoghurt",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Butter",
+      "amount": 140,
+      "unit": "g",
+      "note": "weich"
+    },
+    {
+      "name": "Butter",
+      "amount": 50,
+      "unit": "g",
+      "note": "flüssig"
+    },
+    {
+      "name": "Zucker",
+      "amount": 70,
+      "unit": "g",
+      "note": "zum Wälzen"
+    },
+    {
+      "name": "Marmelade",
+      "note": "nach Belieben"
+    },
+    {
+      "name": "Butter",
+      "note": "zum Einfetten der Form"
+    }
+  ],
+  "steps": [
+    "Eier und Zucker schaumig schlagen, Joghurt einrühren. Butter schmelzen. Mehl, Natron, Backpulver und Salz mischen, in die Ei-Mischung rühren. Zum Schluss die geschmolzene Butter einrühren.",
+    "Backofen auf 170 °C Ober- und Unterhitze vorheizen.",
+    "Teig in eine gefettete Muffinform geben und 15–18 Minuten backen (kleine Muffins kürzer backen). Stäbchenprobe machen und auskühlen lassen.",
+    "Butter schmelzen, Zucker auf einen Teller geben. Muffins etwas abkühlen lassen. Marmelade in einen Spritzbeutel mit dünner Lochtülle geben und Marmelade von unten in die Muffins spritzen.",
+    "Muffins von allen Seiten leicht mit Butter bepinseln und anschließend im Zucker rundum wälzen."
+  ]
+}

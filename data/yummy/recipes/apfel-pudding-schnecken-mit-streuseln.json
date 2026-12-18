@@ -1,0 +1,206 @@
+{
+  "id": "apfel-pudding-schnecken-mit-streuseln",
+  "world": "yummy",
+  "title": "Apfel-Pudding-Schnecken mit Streuseln",
+  "subtitle": "Fluffige Hefeschnecken mit selbstgemachtem Apfel-Vanillepudding, Zimtäpfeln und Streuseln",
+  "category": "Backen",
+  "prepMinutes": 40,
+  "cookMinutes": 30,
+  "servings": 12,
+  "servingsLabel": "Schnecken",
+  "bakingPan": {
+    "type": "rect",
+    "sizeA": 30,
+    "sizeB": 40,
+    "label": "Backblech 30 × 40 cm"
+  },
+  "image": "images/yummy/apfel-pudding-schnecken-mit-streuseln.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://knusperstuebchen.net/2021/10/17/apfel-pudding-schnecken-mit-streuseln/",
+  "tags": [
+    "Äpfel",
+    "Pudding",
+    "Weihnachten"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Milch",
+      "amount": 200,
+      "unit": "ml",
+      "note": "lauwarm",
+      "group": "Teig"
+    },
+    {
+      "name": "Zucker",
+      "amount": 50,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Trockenhefe",
+      "amount": 7,
+      "unit": "g",
+      "note": "oder 20 g frische Hefe",
+      "group": "Teig"
+    },
+    {
+      "name": "Vanillezucker",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Teig"
+    },
+    {
+      "name": "Weizenmehl",
+      "amount": 480,
+      "unit": "g",
+      "note": "Type 550",
+      "group": "Teig"
+    },
+    {
+      "name": "Butter",
+      "amount": 60,
+      "unit": "g",
+      "note": "weich, zzgl. 1 TL für die Schüssel",
+      "group": "Teig"
+    },
+    {
+      "name": "Ei",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "klein",
+      "group": "Teig"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Msp.",
+      "group": "Teig"
+    },
+    {
+      "name": "Milch",
+      "amount": 200,
+      "unit": "ml",
+      "group": "Pudding"
+    },
+    {
+      "name": "Apfelsaft",
+      "amount": 100,
+      "unit": "ml",
+      "group": "Pudding"
+    },
+    {
+      "name": "Vanillezucker",
+      "amount": 2,
+      "unit": "EL",
+      "group": "Pudding"
+    },
+    {
+      "name": "Zucker",
+      "amount": 90,
+      "unit": "g",
+      "group": "Pudding"
+    },
+    {
+      "name": "Speisestärke",
+      "amount": 30,
+      "unit": "g",
+      "group": "Pudding"
+    },
+    {
+      "name": "Mehl",
+      "amount": 20,
+      "unit": "g",
+      "group": "Pudding"
+    },
+    {
+      "name": "Eigelb",
+      "amount": 4,
+      "unit": "Stück",
+      "group": "Pudding"
+    },
+    {
+      "name": "Butter",
+      "amount": 50,
+      "unit": "g",
+      "group": "Pudding"
+    },
+    {
+      "name": "Mehl",
+      "amount": 120,
+      "unit": "g",
+      "group": "Streusel"
+    },
+    {
+      "name": "Haferflocken",
+      "amount": 2,
+      "unit": "EL",
+      "note": "oder Mandelblätter",
+      "group": "Streusel"
+    },
+    {
+      "name": "Butter",
+      "amount": 60,
+      "unit": "g",
+      "note": "weich",
+      "group": "Streusel"
+    },
+    {
+      "name": "Zucker",
+      "amount": 50,
+      "unit": "g",
+      "group": "Streusel"
+    },
+    {
+      "name": "Zimt",
+      "amount": 0.5,
+      "unit": "TL",
+      "group": "Streusel"
+    },
+    {
+      "name": "Vanillezucker",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Streusel"
+    },
+    {
+      "name": "Äpfel",
+      "amount": 3,
+      "unit": "Stück",
+      "note": "2–3 Stück",
+      "group": "Außerdem"
+    },
+    {
+      "name": "Butter",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Außerdem"
+    },
+    {
+      "name": "Zucker",
+      "amount": 30,
+      "unit": "g",
+      "group": "Außerdem"
+    },
+    {
+      "name": "Zimt",
+      "amount": 1,
+      "unit": "TL",
+      "group": "Außerdem"
+    },
+    {
+      "name": "Mehl",
+      "amount": 20,
+      "unit": "g",
+      "group": "Außerdem"
+    }
+  ],
+  "steps": [
+    "Zunächst den Hefeteig vorbereiten: Hierfür lauwarme Milch, Zucker und Hefe in eine große Schüssel geben und verrühren, bis die Hefe aufgelöst ist. Vanillezucker, Mehl, weiche Butter, Ei und Salz hinzugeben und alles zu einem homogenen Teig kneten. Mit etwas Butter einreiben, in die Schüssel geben und abgedeckt an einem warmen Ort 90 Minuten ruhen lassen.",
+    "Derweil den Pudding vorbereiten: Milch, Apfelsaft, Vanillezucker, Zucker, Speisestärke und Mehl in eine Schüssel geben und verrühren. Eigelb verquirlen, etwa 2 EL Eigelbmasse in eine kleine Schüssel geben, abdecken und kühl stellen. Die restliche Eigelbmasse in die Milchmischung rühren. Alles in einen Topf geben und unter Rühren erhitzen, bis die Masse eindickt. Weiter rühren, die Butter hinzugeben und rühren, bis sie geschmolzen ist. Masse abdecken und abkühlen lassen.",
+    "Äpfel schälen und in kleine Stücke schneiden. Butter in einen Topf geben und die Äpfel anschwitzen. Zucker, Zimt und Mehl dazugeben, kurz mit den Äpfeln erhitzen und beiseite stellen.",
+    "Für die Streusel Mehl, Haferflocken oder Mandeln, Butter, Zucker, Zimt und Vanillezucker sowie 1 Msp. Salz in eine Schüssel geben, krümelig vermengen und kühl stellen.",
+    "Den Hefeteig zu einem Rechteck (ca. 30 x 40 cm) gleichmäßig ausrollen. Mit Pudding einstreichen, dabei zum Rand etwa 1 cm Platz lassen. Die Äpfel darauf verteilen und den Teig locker der Länge nach einrollen. Den eingerollten Teig bestenfalls mit einem Bindfaden oder einem scharfen Messer in 12–14 Schnecken teilen und auf ein mit Backpapier belegtes Blech geben. Nochmal 30 Minuten ruhen lassen. Das übrige Eigelb mit 1 EL Milch verquirlen und die Schnecken damit einpinseln. Die Streusel darauf verteilen und die Schnecken 25-30 Minuten bei 170 °C Umluft goldbraun backen."
+  ],
+  "tips": "Die Teigrolle lässt sich mit einem Stück Küchengarn oder Bindfaden sauber in Scheiben teilen, ohne die Schnecken plattzudrücken."
+}

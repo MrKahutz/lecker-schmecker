@@ -1,0 +1,160 @@
+{
+  "id": "erdbeer-quark-rolle",
+  "world": "yummy",
+  "title": "Erdbeer-Quark-Rolle",
+  "subtitle": "Luftige Biskuitrolle mit frischer Erdbeer-Quark-Füllung, Sahnetupfen und weißer Schokolade",
+  "category": "Backen",
+  "prepMinutes": 35,
+  "cookMinutes": 15,
+  "servings": 1,
+  "servingsLabel": "Rolle",
+  "bakingPan": {
+    "type": "rect",
+    "sizeA": 30,
+    "sizeB": 40,
+    "label": "Backblech 30 × 40 cm"
+  },
+  "image": "images/yummy/erdbeer-quark-rolle.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://knusperstuebchen.net/2016/05/26/erdbeer-quark-biskuitrolle-so-einfach-gehts/",
+  "tags": [
+    "Erdbeeren"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Eier",
+      "amount": 4,
+      "unit": "Stück",
+      "note": "Zimmertemperatur",
+      "group": "Teig"
+    },
+    {
+      "name": "feiner Zucker",
+      "amount": 150,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Vanillezucker",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Teig"
+    },
+    {
+      "name": "Butter",
+      "amount": 30,
+      "unit": "g",
+      "note": "zerlassen",
+      "group": "Teig"
+    },
+    {
+      "name": "Buttermilch",
+      "amount": 30,
+      "unit": "ml",
+      "group": "Teig"
+    },
+    {
+      "name": "Mehl",
+      "amount": 140,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Backpulver",
+      "amount": 1,
+      "unit": "TL",
+      "group": "Teig"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise",
+      "group": "Teig"
+    },
+    {
+      "name": "Puderzucker",
+      "note": "außerdem zum Bestreuen",
+      "group": "Teig"
+    },
+    {
+      "name": "Erdbeeren",
+      "amount": 250,
+      "unit": "g",
+      "group": "Füllung"
+    },
+    {
+      "name": "Quark",
+      "amount": 250,
+      "unit": "g",
+      "group": "Füllung"
+    },
+    {
+      "name": "Sahne",
+      "amount": 150,
+      "unit": "ml",
+      "group": "Füllung"
+    },
+    {
+      "name": "Sahnesteif",
+      "amount": 1,
+      "unit": "Pck.",
+      "group": "Füllung"
+    },
+    {
+      "name": "Puderzucker",
+      "amount": 50,
+      "unit": "g",
+      "group": "Füllung"
+    },
+    {
+      "name": "Vanillezucker",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Füllung"
+    },
+    {
+      "name": "Sahne",
+      "amount": 150,
+      "unit": "ml",
+      "group": "Außerdem"
+    },
+    {
+      "name": "Puderzucker",
+      "amount": 2,
+      "unit": "EL",
+      "group": "Außerdem"
+    },
+    {
+      "name": "Erdbeeren",
+      "amount": 100,
+      "unit": "g",
+      "group": "Außerdem"
+    },
+    {
+      "name": "Zitronensaft",
+      "amount": 1,
+      "unit": "Spritzer",
+      "group": "Außerdem"
+    },
+    {
+      "name": "weiße Schokolade",
+      "note": "etwas, geraspelt, zur Dekoration",
+      "group": "Außerdem"
+    }
+  ],
+  "steps": [
+    "Für den Teig: Ofen auf 180 °C Umluft vorheizen. Mehl, Backpulver und Salz mischen und sieben. Ein Backblech mit Backpapier auslegen.",
+    "Eier in eine Metallschüssel geben und sehr schaumig aufschlagen, Zucker und Vanillezucker einrieseln lassen. Weiter schaumig schlagen, bis die Masse sehr hell und etwa verdreifacht ist.",
+    "Nun die zerlassene Butter und Buttermilch einrühren, zum Schluss das Mehlgemisch unterheben.",
+    "Masse auf das Backpapier geben, gleichmäßig verteilen und 10-15 Minuten backen. Stäbchenprobe machen.",
+    "Während des Backens ein Geschirrtuch auf eine ebene Oberfläche legen und das Tuch gleichmäßig mit Puderzucker bestreuen.",
+    "Sobald der Teig gebacken ist, auf das Tuch stürzen, Backpapier ablösen und den Teig der Länge nach in das Tuch einrollen. So zusammengerollt abkühlen lassen.",
+    "Derweil Sahne mit Puderzucker, Vanillezucker und Sahnesteif steif schlagen, Quark unter Rühren hinzugeben.",
+    "Erdbeeren in Stücke schneiden und zum Schluss unter die Masse heben.",
+    "Teigrolle ausrollen und Masse auf das Rechteck geben, zum Rand etwas Platz lassen. Rolle mit der Füllung wieder einrollen.",
+    "Auf einen Teller legen und 1 Stunde kalt stellen. Derweil Sahne mit 1 EL Puderzucker steif schlagen. Erdbeeren klein schneiden und mit 1 EL Puderzucker und Zitronensaft marinieren.",
+    "Ränder von der Rolle abschneiden. Sahne in einen Spritzbeutel mit Sterntülle geben und in 3 Tupfen auf die Rolle spritzen.",
+    "Mit einem Löffel die mittleren Tupfen lang ziehen, sodass eine Kuhle für die Erdbeeren entsteht. Erdbeeren auf die Sahne geben, mit weißer Schokolade dekorieren und kalt servieren."
+  ]
+}

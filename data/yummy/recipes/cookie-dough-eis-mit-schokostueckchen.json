@@ -1,0 +1,103 @@
+{
+  "id": "cookie-dough-eis-mit-schokostueckchen",
+  "world": "yummy",
+  "title": "Cookie-Dough-Eis mit Schokostückchen",
+  "subtitle": "Samtiges Vanilleeis mit gefrorenen Keksteigstücken und Schokosauce",
+  "category": "Eis",
+  "prepMinutes": 30,
+  "cookMinutes": 180,
+  "servings": 6,
+  "sourceUrl": "https://www.springlane.de/magazin/rezeptideen/cookie-dough-eis-mit-schokostueckchen",
+  "tags": [
+    "Cookies",
+    "Schokolade",
+    "Vanille",
+    "Eismaschine"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Vanilleschote",
+      "amount": 1,
+      "group": "Eis"
+    },
+    {
+      "name": "Vollmilch",
+      "amount": 250,
+      "unit": "ml",
+      "group": "Eis"
+    },
+    {
+      "name": "Sahne",
+      "amount": 500,
+      "unit": "g",
+      "group": "Eis"
+    },
+    {
+      "name": "Eigelb",
+      "amount": 9,
+      "group": "Eis"
+    },
+    {
+      "name": "Zucker",
+      "amount": 150,
+      "unit": "g",
+      "group": "Eis"
+    },
+    {
+      "name": "Schokosauce",
+      "amount": 2,
+      "unit": "EL",
+      "group": "Eis"
+    },
+    {
+      "name": "Zartbitterschokolade",
+      "amount": 50,
+      "unit": "g",
+      "group": "Cookie Dough"
+    },
+    {
+      "name": "Butter",
+      "amount": 125,
+      "unit": "g",
+      "group": "Cookie Dough"
+    },
+    {
+      "name": "Mehl",
+      "amount": 140,
+      "unit": "g",
+      "group": "Cookie Dough"
+    },
+    {
+      "name": "Zucker",
+      "amount": 50,
+      "unit": "g",
+      "group": "Cookie Dough"
+    },
+    {
+      "name": "Brauner Zucker",
+      "amount": 90,
+      "unit": "g",
+      "group": "Cookie Dough"
+    },
+    {
+      "name": "Salz",
+      "amount": 0.5,
+      "unit": "TL",
+      "group": "Cookie Dough"
+    },
+    {
+      "name": "Ei",
+      "amount": 1,
+      "group": "Cookie Dough"
+    }
+  ],
+  "steps": [
+    "Cookie Dough: Zartbitterschokolade hacken und mit den restlichen Teigzutaten zu einem glatten Teig verkneten.",
+    "Den Teig zu einer ca. 2 cm dicken Rolle formen und mit einem Messer ca. 2 cm dicke Scheiben abschneiden. Auf einen Teller legen und bis zur späteren Verwendung einfrieren.",
+    "Eis: Vanilleschote auskratzen. Mark und ausgekratzte Schote in Milch und Sahne erhitzen. Kurz bevor die Mischung kocht vom Herd nehmen und Schote entfernen.",
+    "Eigelbe und Zucker in einer Metallschüssel hellgelb aufschlagen. Unter Rühren Vanillesahne in dünnem Strahl dazugießen.",
+    "Eiersahne in der Schüssel über einem warmen Wasserbad auf 75-85 °C erhitzen. Große Schüssel mit kaltem Wasser und Eiswürfeln bereitstellen und Eiersahne darin abkühlen lassen. Masse in die Eismaschine füllen, einschalten und ca. 1 Stunde gefrieren lassen.",
+    "Vanilleeis in eine Schüssel geben und mit Cookie Dough Stückchen verrühren. Schokosauce grob darunter mischen und Eis mindestens 2 Stunden einfrieren."
+  ]
+}

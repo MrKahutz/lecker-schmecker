@@ -1,0 +1,68 @@
+{
+  "id": "malagaeis",
+  "world": "yummy",
+  "title": "Malagaeis",
+  "subtitle": "Cremiger Eisklassiker mit 24 Stunden in Malagawein oder Rum eingelegten Rosinen",
+  "category": "Eis",
+  "prepMinutes": 25,
+  "cookMinutes": 60,
+  "servings": 8,
+  "sourceUrl": "https://www.springlane.de/magazin/rezeptideen/malagaeis/",
+  "tags": [
+    "Rosinen",
+    "Eismaschine"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Rosinen",
+      "amount": 120,
+      "unit": "g",
+      "group": "Für die Rosinen"
+    },
+    {
+      "name": "Malagawein oder Rum",
+      "amount": 200,
+      "unit": "ml",
+      "group": "Für die Rosinen"
+    },
+    {
+      "name": "Vollmilch",
+      "amount": 600,
+      "unit": "g",
+      "group": "Für das Eis"
+    },
+    {
+      "name": "Sahne",
+      "amount": 200,
+      "unit": "g",
+      "group": "Für das Eis"
+    },
+    {
+      "name": "Eigelb",
+      "amount": 4,
+      "group": "Für das Eis"
+    },
+    {
+      "name": "Zucker",
+      "amount": 185,
+      "unit": "g",
+      "group": "Für das Eis"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise",
+      "group": "Für das Eis"
+    }
+  ],
+  "steps": [
+    "Rosinen im Wein einlegen und abgedeckt im Kühlschrank 24 Stunden durchziehen lassen.",
+    "Milch und Sahne erhitzen, aber nicht kochen.",
+    "Eigelb, Zucker und Salz schaumig schlagen. Ei-Zucker-Mischung nach und nach unter die Milch-Mischung rühren.",
+    "Unter ständigem Rühren auf 75 °C erhitzen. Vom Herd nehmen und auf Kühlschranktemperatur abkühlen lassen.",
+    "Rosinen abgießen und Wein auffangen.",
+    "Eismasse ca. 60 Minuten in der Eismaschine gefrieren lassen.",
+    "10 Minuten vor Ende des Programms die Rosinen über die Nachfüllklappe sowie 2 EL des Weins hinzugeben."
+  ]
+}

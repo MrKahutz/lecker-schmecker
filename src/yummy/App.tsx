@@ -39,19 +39,21 @@ import {
 type ModePref = 'light' | 'dark' | 'system';
 
 const MODE_KEY = 'yummy-mode-pref-v2';
-const PLAN_KEY = 'yummy-week-plan-v1';
-const SHOP_CHECKED_KEY = 'yummy-shop-checked-v1';
-const SHOP_CUSTOM_KEY = 'yummy-shop-custom-v1';
+const PLAN_KEY = 'yummy-week-plan-v2';
+const SHOP_CHECKED_KEY = 'yummy-shop-checked-v2';
+const SHOP_CUSTOM_KEY = 'yummy-shop-custom-v2';
 
-const YUMMY_FILTERS: ('Alle' | 'Schnell' | 'Veggie' | YummyCategory)[] = [
-  'Alle',
-  'Schnell',
-  'Veggie',
-  'Schnelle Küche',
-  'Pasta & Bowls',
-  'Ofen & Pfanne',
-  'Salate & Leichtes',
-  'Backen & Süßes',
+const CATEGORY_ORDER: YummyCategory[] = [
+  'Hauptgericht',
+  'Suppe',
+  'Salat',
+  'Beilage',
+  'Frühstück',
+  'Backen',
+  'Plätzchen',
+  'Eis',
+  'Dessert',
+  'Sonstiges',
 ];
 
 function readModePref(): ModePref {
@@ -71,27 +73,17 @@ function getSystemMode(): 'light' | 'dark' {
   return 'light';
 }
 
-function loadInitialPlan(): PlannedMeal[] {
+function loadInitialPlan(validIds: Set<string>): PlannedMeal[] {
   try {
     const raw = localStorage.getItem(PLAN_KEY);
-    if (raw) return JSON.parse(raw) as PlannedMeal[];
+    if (raw) {
+      const parsed = JSON.parse(raw) as PlannedMeal[];
+      return parsed.filter((p) => validIds.has(p.recipeId));
+    }
   } catch {
     // ignore
   }
-  return [
-    {
-      entryId: 'starter-1',
-      day: 'Dienstag',
-      recipeId: 'miso-butter-pasta',
-      servings: 2,
-    },
-    {
-      entryId: 'starter-2',
-      day: 'Donnerstag',
-      recipeId: 'ofen-blumenkohl-tahini',
-      servings: 2,
-    },
-  ];
+  return [];
 }
 
 function loadInitialChecked(): Set<string> {
@@ -121,6 +113,7 @@ export default function App() {
     () => [...yummyRecipes, ...gittiRecipes],
     [yummyRecipes, gittiRecipes]
   );
+  const validRecipeIds = useMemo(() => new Set(allRecipes.map((r) => r.id)), [allRecipes]);
   const drinks = useMemo(() => loadDrinks(), []);
 
   const [modePref, setModePref] = useState<ModePref>(() => readModePref());
@@ -140,7 +133,7 @@ export default function App() {
   const [pantryOpen, setPantryOpen] = useState(false);
   const [diceOpen, setDiceOpen] = useState(false);
 
-  const [plan, setPlan] = useState<PlannedMeal[]>(() => loadInitialPlan());
+  const [plan, setPlan] = useState<PlannedMeal[]>(() => loadInitialPlan(validRecipeIds));
   const [checkedShop, setCheckedShop] = useState<Set<string>>(() => loadInitialChecked());
   const [customShop, setCustomShop] = useState<CustomShoppingItem[]>(() => loadInitialCustom());
   const [timers, setTimers] = useState<LiveTimer[]>([]);
@@ -272,12 +265,9 @@ export default function App() {
   };
 
   const autoFillWeek = () => {
-    const pool = [...yummyRecipes, ...gittiRecipes].filter(
-      (r) =>
-        r.category !== 'Kuchen & Gebäck' &&
-        r.category !== 'Desserts & Süßes' &&
-        r.category !== 'Backen & Süßes'
-    );
+    const mealCats = new Set(['Hauptgericht', 'Suppe', 'Salat', 'Hauptgerichte', 'Suppen & Eintöpfe']);
+    const pool = allRecipes.filter((r) => mealCats.has(r.category));
+    if (pool.length === 0) return;
     const shuffled = [...pool].sort(() => Math.random() - 0.5);
     const picks: PlannedMeal[] = WEEK_DAYS.slice(0, 5).map((day, idx) => {
       const r = shuffled[idx % shuffled.length];
@@ -315,11 +305,20 @@ export default function App() {
     );
   }, [allRecipes, plan, checkedShop, customShop]);
 
+  const availableFilters = useMemo(() => {
+    const presentCats = new Set(yummyRecipes.map((r) => r.category));
+    const list: string[] = ['Alle', 'Schnell', 'Veggie'];
+    for (const c of CATEGORY_ORDER) {
+      if (presentCats.has(c)) list.push(c);
+    }
+    return list;
+  }, [yummyRecipes]);
+
   const filteredYummy = useMemo(() => {
     const q = query.trim().toLowerCase();
     return yummyRecipes.filter((r) => {
       const mins = r.prepMinutes + (r.cookMinutes ?? 0);
-      if (activeFilter === 'Schnell' && mins > 25) return false;
+      if (activeFilter === 'Schnell' && mins > 30) return false;
       if (activeFilter === 'Veggie' && !r.veggie) return false;
       if (
         activeFilter !== 'Alle' &&
@@ -333,6 +332,8 @@ export default function App() {
       return (
         r.title.toLowerCase().includes(q) ||
         (r.subtitle ?? '').toLowerCase().includes(q) ||
+        r.category.toLowerCase().includes(q) ||
+        (r.sourceNote ?? '').toLowerCase().includes(q) ||
         r.ingredients.some((i) => i.name.toLowerCase().includes(q)) ||
         (r.tags ?? []).some((t) => t.toLowerCase().includes(q))
       );
@@ -350,7 +351,13 @@ export default function App() {
     );
   }, [gittiRecipes, gittiQuery]);
 
-  const navItems: { id: YummyTab; label: string; mobileLabel: string; icon: typeof UtensilsCrossed; badge?: number }[] = [
+  const navItems: {
+    id: YummyTab;
+    label: string;
+    mobileLabel: string;
+    icon: typeof UtensilsCrossed;
+    badge?: number;
+  }[] = [
     { id: 'rezepte', label: 'Rezepte', mobileLabel: 'Rezepte', icon: UtensilsCrossed },
     { id: 'planer', label: 'Planer', mobileLabel: 'Planer', icon: CalendarDays, badge: plan.length || undefined },
     { id: 'einkauf', label: 'Einkauf', mobileLabel: 'Einkauf', icon: ShoppingBag, badge: openShoppingCount || undefined },
@@ -366,16 +373,32 @@ export default function App() {
         return (
           <article key={recipe.id} className="y-card">
             <div className="y-card-media" onClick={() => openRecipe(recipe.id)}>
-              <img src={resolveAsset(recipe.image)} alt={recipe.title} loading="lazy" />
+              {recipe.image ? (
+                <img src={resolveAsset(recipe.image)} alt={recipe.title} loading="lazy" />
+              ) : (
+                <div className="y-media-fallback">
+                  <UtensilsCrossed size={22} strokeWidth={1.5} />
+                  <span className="y-media-fallback-title">{recipe.title}</span>
+                </div>
+              )}
+              {recipe.image && recipe.aiGeneratedImage && (
+                <span className="y-ai-badge" title="KI-generiertes Symbolbild">
+                  KI-Bild
+                </span>
+              )}
             </div>
             <div className="y-card-body">
               <div className="y-card-meta">
                 <span>{recipe.category}</span>
-                <span>·</span>
-                <span className="y-mono" style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
-                  <Clock size={14} strokeWidth={1.6} />
-                  {mins} Min
-                </span>
+                {mins > 0 && (
+                  <>
+                    <span>·</span>
+                    <span className="y-mono" style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                      <Clock size={14} strokeWidth={1.6} />
+                      {mins} Min
+                    </span>
+                  </>
+                )}
                 {recipe.veggie && <span>· Veggie</span>}
               </div>
 
@@ -391,7 +414,7 @@ export default function App() {
 
               {recipe.tags && recipe.tags.length > 0 && (
                 <div className="y-featured-tags">
-                  {recipe.tags.map((tag) => (
+                  {recipe.tags.slice(0, 4).map((tag) => (
                     <span key={tag} className="y-featured-tag">
                       {tag}
                     </span>
@@ -535,10 +558,12 @@ export default function App() {
           <section className="y-view-fade" key="tab-rezepte">
             <div className="y-page-head">
               <div>
-                <p className="y-eyebrow">Küchenbuch · {yummyRecipes.length} Rezepte</p>
+                <p className="y-eyebrow">
+                  {filteredYummy.length} von {yummyRecipes.length} Rezepten
+                </p>
                 <h1 className="y-page-title">Heute auf dem Tisch</h1>
                 <p className="y-page-sub">
-                  Feierabendküche, Ofengerichte und Lieblingsrezepte
+                  Hauptgerichte, Backen, Eis und Lieblingsrezepte
                 </p>
               </div>
               <div className="y-actions-row">
@@ -565,20 +590,20 @@ export default function App() {
                   className="y-input"
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
-                  placeholder="Suche nach Gericht oder Zutat"
+                  placeholder="Suche nach Gericht, Zutat, Quelle oder Tag"
                 />
               </div>
             </div>
 
             <div className="y-chips is-scroll-rail">
-              {YUMMY_FILTERS.map((f) => (
+              {availableFilters.map((f) => (
                 <button
                   key={f}
                   type="button"
                   className={`y-chip ${activeFilter === f ? 'is-active' : ''}`}
                   onClick={() => setActiveFilter(f)}
                 >
-                  {f === 'Schnell' ? 'Unter 25 Min' : f}
+                  {f === 'Schnell' ? 'Unter 30 Min' : f}
                 </button>
               ))}
             </div>
@@ -676,20 +701,29 @@ export default function App() {
               </div>
             </div>
 
-            <div className="y-toolbar" style={{ marginBottom: 24 }}>
-              <div className="y-search-box">
-                <Search className="y-search-icon" size={16} strokeWidth={1.6} />
-                <input
-                  type="search"
-                  className="y-input"
-                  value={gittiQuery}
-                  onChange={(e) => setGittiQuery(e.target.value)}
-                  placeholder="Suche in Gittis Klassikern"
-                />
+            {gittiRecipes.length === 0 ? (
+              <div className="y-panel y-empty-panel">
+                <p style={{ margin: 0, color: 'var(--ink-secondary)' }}>
+                  Noch keine Rezepte in Gittis Bereich – sobald die ersten Zettel eingepflegt sind, erscheinen sie automatisch auch hier
+                </p>
               </div>
-            </div>
-
-            {renderRecipeCards(filteredGitti, false)}
+            ) : (
+              <>
+                <div className="y-toolbar" style={{ marginBottom: 24 }}>
+                  <div className="y-search-box">
+                    <Search className="y-search-icon" size={16} strokeWidth={1.6} />
+                    <input
+                      type="search"
+                      className="y-input"
+                      value={gittiQuery}
+                      onChange={(e) => setGittiQuery(e.target.value)}
+                      placeholder="Suche in Gittis Klassikern"
+                    />
+                  </div>
+                </div>
+                {renderRecipeCards(filteredGitti, false)}
+              </>
+            )}
           </section>
         )}
       </main>

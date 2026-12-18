@@ -1,0 +1,120 @@
+{
+  "id": "asiatisches-rindfleisch-mit-pilzen-pak-choi-und-limettenreis",
+  "world": "yummy",
+  "title": "Asiatisches Rindfleisch mit Pilzen, Pak Choi und Limettenreis",
+  "subtitle": "Würziges Rinderhack mit Champignons, Pak Choi und Spitzpaprika auf aromatischem Limettenreis",
+  "category": "Hauptgericht",
+  "prepMinutes": 15,
+  "cookMinutes": 25,
+  "servings": 2,
+  "image": "images/yummy/asiatisches-rindfleisch-mit-pilzen-pak-choi-und-limettenreis.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://www.hellofresh.de/recipes/asiatisches-rindfleisch-mit-pilzen-thermomix-5e5689446572a777485fee7d",
+  "tags": [
+    "Hackfleisch",
+    "Pilze",
+    "Reis",
+    "Pak Choi",
+    "Thermomix",
+    "Asiatisch"
+  ],
+  "veggie": false,
+  "ingredients": [
+    {
+      "name": "Jasminreis",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "Limette",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "gewachst"
+    },
+    {
+      "name": "Rote Spitzpaprika",
+      "amount": 1,
+      "unit": "Stück"
+    },
+    {
+      "name": "Rote Chilischote",
+      "amount": 1,
+      "unit": "Stück"
+    },
+    {
+      "name": "Rinderhackfleisch",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "Champignons",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "Baby-Pak-Choi",
+      "amount": 2,
+      "unit": "Stück"
+    },
+    {
+      "name": "Hoisinsoße",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "name": "Sojasoße",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "name": "Rinderbrühe",
+      "amount": 4,
+      "unit": "g"
+    },
+    {
+      "name": "Maisstärke",
+      "amount": 6,
+      "unit": "g"
+    },
+    {
+      "name": "Knoblauchzehe",
+      "amount": 1,
+      "unit": "Stück"
+    },
+    {
+      "name": "Ingwer",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "name": "Wasser",
+      "amount": 1350,
+      "unit": "g",
+      "note": "150 g für die Sauce + 1200 g für den Reis"
+    },
+    {
+      "name": "Öl",
+      "amount": 1,
+      "unit": "EL",
+      "note": "plus 1 TL für den Reis"
+    },
+    {
+      "name": "Salz",
+      "amount": 1.5,
+      "unit": "TL",
+      "note": "plus etwas zum Abschmecken"
+    },
+    {
+      "name": "Pfeffer",
+      "note": "zum Abschmecken"
+    }
+  ],
+  "steps": [
+    "Knoblauchzehe abziehen. Ingwer schälen, in dünne, runde Scheiben schneiden und mit dem Knoblauch in den Mixtopf geben. 3 Sek./Stufe 8 zerkleinern, mit dem Spatel nach unten schieben, noch mal 3 Sek./Stufe 8 zerkleinern und in eine kleine Schüssel umfüllen.",
+    "150 g Wasser, Hoisin-Soße, Sojasoße, Rinderbrühe und Maisstärke in den Mixtopf geben, 10 Sek./Stufe 7 mischen und in eine weitere kleine Schüssel umfüllen. Champignons vierteln. Schale der Limette abreiben und Limette danach vierteln. Chili halbieren, Kerne entfernen und Chilihälften in Streifen schneiden (Achtung: scharf!).",
+    "Jasminreis in den Gareinsatz geben und mit kaltem Wasser spülen. Gareinsatz in den Mixtopf einsetzen, 1.200 g Wasser, 1 ½ TL Salz und 1 TL Öl über den Reis in den Mixtopf zugeben und 17 Min./Varoma/Stufe 1 garen. Währenddessen Spitzpaprika halbieren, entkernen und in 1 cm breite Streifen schneiden. Ca. 1–2 cm Strunk vom Pak Choi abschneiden, sodass dieser auseinanderfällt, und mit dem Rezept fortfahren.",
+    "1 EL Öl in einer großen Pfanne erhitzen. Hackfleisch und Knoblauch-Ingwer-Mix darin 2–3 Min. scharf anbraten, dann die Pilze zugeben, kurz mitbraten, Hitze etwas reduzieren und Pfanneninhalt mit der vorbereiteten Flüssigkeit ablöschen. Alles unter Rühren für 1 Min. aufkochen lassen.",
+    "Pak Choi und Paprika zum Hackfleisch in die Pfanne geben und weitere 2 Min. kochen. Mit Salz, Pfeffer und Saft von 1–2 Limettenvierteln abschmecken.",
+    "Limettenreis (mit Limettenabrieb verfeinert) auf tiefen Tellern oder Schüsseln verteilen, Rindfleischpfanne daneben anrichten und mit Chilistreifen toppen (Achtung: scharf!). Restliche Limettenspalten dazureichen."
+  ]
+}

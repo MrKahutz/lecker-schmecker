@@ -1,0 +1,68 @@
+{
+  "id": "schoko-haselnuss-eis",
+  "world": "yummy",
+  "title": "Schoko-Haselnuss-Eis",
+  "subtitle": "Schokoladiges Eis mit Nutella, Zartbitterschokolade und knackigen Haselnüssen",
+  "category": "Eis",
+  "prepMinutes": 20,
+  "cookMinutes": 180,
+  "servings": 6,
+  "sourceNote": "Springlane Rezeptbuch",
+  "tags": [
+    "Haselnüsse",
+    "Schokolade",
+    "Eismaschine"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Vollmilch",
+      "amount": 280,
+      "unit": "ml"
+    },
+    {
+      "name": "Sahne",
+      "amount": 140,
+      "unit": "ml"
+    },
+    {
+      "name": "Kakao",
+      "amount": 1.75,
+      "unit": "EL"
+    },
+    {
+      "name": "Zartbitterschokolade",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "name": "Eigelb",
+      "amount": 3
+    },
+    {
+      "name": "Zucker",
+      "amount": 140,
+      "unit": "g"
+    },
+    {
+      "name": "Salz",
+      "amount": 0.5,
+      "unit": "Prise"
+    },
+    {
+      "name": "Haselnüsse",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "name": "Nutella",
+      "amount": 100,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Schokolade grob hacken. Milch, Sahne und Nutella bei mittlerer Temperatur erhitzen, bis die Masse kleine Blasen wirft. Schokolade und Kakao dazugeben und solange rühren bis die Schokolade geschmolzen ist. Hitze herunterschalten.",
+    "Eigelbe mit Zucker, Vanilleextrakt und Salz schaumig schlagen und 2 EL der Schoko-Sahne-Mischung unterrühren. Masse nach und nach unter die heiße Sahne-Milch-Mischung rühren. Unter Rühren auf ca. 75 °C erhitzen, ca. 2 Stunden kaltstellen.",
+    "Eismasse in die Eismaschine geben und ca. 60 Minuten gefrieren lassen. Haselnüsse hacken und nach 25 Minuten dazugeben."
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "apfel-zimt-eis-mit-geroesteten-haselnuessen",
+  "title": "Apfel-Zimt-Eis mit gerösteten Haselnüssen",
+  "world": "yummy",
+  "subtitle": "Cremiges Gewürzeis mit gekochten Äpfeln, Kokosmilch und knackigen Haselnüssen",
+  "category": "Eis",
+  "prepMinutes": 20,
+  "cookMinutes": 70,
+  "servings": 6,
+  "sourceUrl": "https://www.springlane.de/magazin/rezeptideen/apfel-zimt-eis/",
+  "tags": [
+    "Äpfel",
+    "Haselnüsse",
+    "Zimt",
+    "Eismaschine",
+    "Asiatisch"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Äpfel",
+      "amount": 650,
+      "unit": "g"
+    },
+    {
+      "name": "Kokosöl",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Zimt, gemahlen",
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "name": "Kardamom, gemahlen",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Ingwer, gemahlen",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Sternanis, gemahlen",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Muskat, gemahlen",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Ahornsirup",
+      "amount": 100,
+      "unit": "ml",
+      "note": "plus etwas mehr zum Servieren"
+    },
+    {
+      "name": "Salz",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Vanilleschote",
+      "amount": 1
+    },
+    {
+      "name": "Kokosmilch",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "name": "Sahne",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "name": "Haselnüsse, ganz",
+      "amount": 50,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Äpfel schälen und würfeln. Vanilleschote halbieren und Vanillemark mit einem spitzen Messer auskratzen, Vanilleschoten beiseitelegen.",
+    "Kokosöl auf mittlerer Stufe schmelzen. Äpfel, alle Gewürze, 2 EL Ahornsirup und Vanilleschote dazugeben und ca. 10 Minuten köcheln lassen, bis die Äpfel weich sind. Auskühlen lassen.",
+    "Vanilleschote aus dem Topf nehmen. Kokosmilch, Sahne und restlichen Ahornsirup zu den Äpfeln geben und mit einem Stabmixer fein pürieren.",
+    "Eismasse in die Eismaschine geben und 30-40 Minuten gefrieren lassen.",
+    "Backofen auf 150 °C vorheizen. Backblech mit Backpapier auslegen.",
+    "Haselnüsse auf das Backblech geben und im heißen Ofen 20-25 Minuten goldbraun rösten. Nach 10 Minuten wenden, auskühlen lassen.",
+    "Haselnüsse schälen, fein hacken und kurz vor Ende der Gefrierzeit unter die Eismasse rühren. Vor dem Servieren mit Ahornsirup beträufeln."
+  ]
+}

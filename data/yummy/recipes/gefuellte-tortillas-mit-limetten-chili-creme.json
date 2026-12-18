@@ -1,0 +1,172 @@
+{
+  "id": "gefuellte-tortillas-mit-limetten-chili-creme",
+  "world": "yummy",
+  "title": "Gefüllte Tortillas mit Limetten-Chili-Creme",
+  "subtitle": "Gegrillte Tortillas mit geschmorter Paprika, selbstgemachtem Hummus, Halloumi und Limetten-Chili-Joghurt",
+  "category": "Hauptgericht",
+  "prepMinutes": 25,
+  "cookMinutes": 15,
+  "servings": 4,
+  "sourceNote": "SWR3 Grillparty (Johann Lafer)",
+  "tags": [
+    "Kichererbsen",
+    "Knoblauch",
+    "Paprika",
+    "Tortillas",
+    "Tex-Mex",
+    "Grillen"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Paprikaschoten",
+      "amount": 2,
+      "unit": "Stück",
+      "group": "Paprikaschoten"
+    },
+    {
+      "name": "Schalotten",
+      "amount": 2,
+      "unit": "Stück",
+      "note": "mittelgroß",
+      "group": "Paprikaschoten"
+    },
+    {
+      "name": "Knoblauch",
+      "amount": 3,
+      "unit": "Zehen",
+      "group": "Paprikaschoten"
+    },
+    {
+      "name": "Limette",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "Schale und Saft",
+      "group": "Paprikaschoten"
+    },
+    {
+      "name": "Honig",
+      "amount": 1,
+      "unit": "TL",
+      "group": "Paprikaschoten"
+    },
+    {
+      "name": "Salz",
+      "group": "Paprikaschoten"
+    },
+    {
+      "name": "Pfeffer",
+      "group": "Paprikaschoten"
+    },
+    {
+      "name": "Kichererbsen",
+      "amount": 300,
+      "unit": "g",
+      "note": "aus der Dose",
+      "group": "Hummus"
+    },
+    {
+      "name": "Knoblauch",
+      "amount": 3,
+      "unit": "Zehen",
+      "group": "Hummus"
+    },
+    {
+      "name": "Rote Chilischote",
+      "amount": 1,
+      "unit": "Stück",
+      "group": "Hummus"
+    },
+    {
+      "name": "Sesampaste",
+      "amount": 50,
+      "unit": "g",
+      "group": "Hummus"
+    },
+    {
+      "name": "Zitrone",
+      "amount": 0.5,
+      "unit": "Stück",
+      "note": "Saft",
+      "group": "Hummus"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 5,
+      "unit": "EL",
+      "group": "Hummus"
+    },
+    {
+      "name": "Salz",
+      "group": "Hummus"
+    },
+    {
+      "name": "Pfeffer",
+      "group": "Hummus"
+    },
+    {
+      "name": "Glatte Petersilie",
+      "amount": 3,
+      "unit": "Stängel",
+      "group": "Hummus"
+    },
+    {
+      "name": "Halloumikäse",
+      "amount": 250,
+      "unit": "g",
+      "note": "1 Würfel",
+      "group": "Halloumi & Tortillas"
+    },
+    {
+      "name": "Tortillas",
+      "amount": 4,
+      "unit": "Stück",
+      "note": "mit Leinsamen",
+      "group": "Halloumi & Tortillas"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 4,
+      "unit": "EL",
+      "group": "Halloumi & Tortillas"
+    },
+    {
+      "name": "Joghurt (1,5 %)",
+      "amount": 250,
+      "unit": "g",
+      "group": "Joghurtsauce"
+    },
+    {
+      "name": "Limette",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "Saft und Schale",
+      "group": "Joghurtsauce"
+    },
+    {
+      "name": "Grüne Chilischote",
+      "amount": 1,
+      "unit": "Stück",
+      "group": "Joghurtsauce"
+    },
+    {
+      "name": "Salz",
+      "group": "Joghurtsauce"
+    },
+    {
+      "name": "Pfeffer",
+      "group": "Joghurtsauce"
+    }
+  ],
+  "steps": [
+    "Paprikaschoten gewaschen auf den Grillrost direkt über die Glut legen. Des Öfteren wenden, die Schale kann außen schön dunkel sein. Dann vom Grill nehmen, die Haut abziehen, Kerngehäuse entfernen und das Paprikafleisch in grobe Stücke schneiden.",
+    "Schalotten und Knoblauchzehen schälen, fein hacken und mit dem Limettensaft und der fein abgeriebenen Schale, dem Honig sowie Salz und Pfeffer zu den Paprikastücken geben, gut verrühren und abschmecken.",
+    "Kichererbsen aus der Dose gießen und kurz abspülen. Knoblauchzehen schälen. Rote Chilischote halbieren, Kerne entfernen und in Würfel schneiden. Kichererbsen, Knoblauchzehen, rote Chiliwürfel, Sesampaste, Zitronensaft, Olivenöl, Salz und Pfeffer in einen Multi-Zerkleinerer geben (zur Not mit einem Stabmixer) und alles fein pürieren. Die Blätter von der gewaschenen Blattpetersilie abzupfen, fein hacken, zum Hummus geben und abschmecken.",
+    "Den Halloumikäse in 8 gleiche Streifen schneiden und auf den Grill legen. Von allen Seiten kross angrillen.",
+    "Joghurt mit Limettenschale und Limettensaft verrühren. Grüne Chilischote halbieren, Kerne entfernen, in kleine Würfel schneiden, dazugeben und mit Salz und Pfeffer würzen.",
+    "Tortillas mit Hummus bestreichen, dann Paprikawürfel darauf verteilen. Halloumikäse auf das erste Drittel der Tortillas (je 2 Stück nebeneinander) legen und alles fest einrollen.",
+    "Die Tortillarollen auf den Grill (indirekte Hitze) legen, sodass die Nahtseite unten liegt. Wenn die Unterseite schon angegrillt ist, umdrehen (insgesamt 4–7 Minuten). Nun halbieren, mit Olivenöl beträufeln und mit der Joghurtsauce servieren."
+  ],
+  "image": "images/yummy/gefuellte-tortillas-mit-limetten-chili-creme.jpg",
+  "aiGeneratedImage": true
+}

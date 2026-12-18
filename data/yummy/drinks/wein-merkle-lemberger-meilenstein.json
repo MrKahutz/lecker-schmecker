@@ -1,0 +1,14 @@
+{
+  "id": "wein-merkle-lemberger-meilenstein",
+  "title": "Lemberger Meilenstein",
+  "category": "Wein",
+  "winery": "Merkle",
+  "wineType": "Rotwein",
+  "subtitle": "Bestes P/L-Verhältnis",
+  "vintageOrOrigin": "Weingut Merkle",
+  "tasteProfile": [
+    "Rotwein",
+    "Merkle"
+  ],
+  "tastingNotes": "Bestes P/L-Verhältnis"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "apple-crumble-cocktail",
+  "title": "Apple Crumble Cocktail",
+  "category": "Cocktails",
+  "subtitle": "Winterlicher Wodka-Cocktail mit Apfelsaft, Karamell und Zimtrand",
+  "sourceUrl": "https://www.instyle.de/lifestyle/rezepte-cocktails-fuer-weihnachten",
+  "tags": [
+    "Zimt",
+    "Karamell",
+    "Vodka",
+    "Winter & Weihnachten"
+  ],
+  "tasteProfile": [
+    "Fruchtig",
+    "Süß",
+    "Würzig"
+  ],
+  "ingredients": [
+    {
+      "name": "Eiswürfel"
+    },
+    {
+      "name": "Wodka",
+      "amount": "5 cl"
+    },
+    {
+      "name": "Karamellsirup",
+      "amount": "2 cl"
+    },
+    {
+      "name": "Zimt",
+      "amount": "1 g"
+    },
+    {
+      "name": "Unbehandelte Zitrone",
+      "amount": "1"
+    },
+    {
+      "name": "Apfelsaft",
+      "amount": "10 cl"
+    },
+    {
+      "name": "Zitronensaft",
+      "amount": "1 cl (plus für den Glasrand)"
+    },
+    {
+      "name": "Zimt",
+      "amount": "zum Bestäuben"
+    }
+  ],
+  "steps": [
+    "Von der Zitrone etwas Schale abreiben. Anschließend die Zitrusfrucht auspressen und 1 cl davon in den Shaker geben. Den Rest Zitronensaft in ein kleines Tellerchen gießen.",
+    "Wodka, Karamellsirup, Zimt und Apfelsaft zum Zitronensaft in den Shaker füllen, Eiswürfel dazugeben, verschließen und gut schütteln.",
+    "Das Tumbler-Glas am Rand erst in den Zitronensaft tunken und anschließend mit Zimt bestreuen, sodass ein hübscher Zimtrand entsteht. Cocktail hineingießen und servieren."
+  ],
+  "tastingNotes": "Fruchtig-süßer Weihnachtscocktail mit Apfelsaft, Karamellsirup, frischer Zitrone und feinem Zimtrand."
+}

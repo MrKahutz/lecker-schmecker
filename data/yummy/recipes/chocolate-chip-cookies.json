@@ -1,0 +1,90 @@
+{
+  "id": "chocolate-chip-cookies",
+  "world": "yummy",
+  "title": "Chocolate Chip Cookies",
+  "subtitle": "Außen leicht knusprige, innen herrlich weiche Cookies mit Vollmilch- und Zartbitterkuvertüre",
+  "category": "Backen",
+  "prepMinutes": 20,
+  "cookMinutes": 15,
+  "servings": 25,
+  "servingsLabel": "Cookies",
+  "sourceUrl": "https://knusperstuebchen.net/2016/07/22/chocolate-chip-cookies/",
+  "tags": [
+    "Schokolade"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Butter",
+      "amount": 130,
+      "unit": "g",
+      "note": "Zimmertemperatur"
+    },
+    {
+      "name": "brauner Zucker",
+      "amount": 130,
+      "unit": "g"
+    },
+    {
+      "name": "weißer Zucker",
+      "amount": 130,
+      "unit": "g"
+    },
+    {
+      "name": "Vanillezucker",
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "name": "Ei",
+      "amount": 1,
+      "unit": "Stück"
+    },
+    {
+      "name": "Mehl",
+      "amount": 190,
+      "unit": "g"
+    },
+    {
+      "name": "Speisestärke",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "name": "Natron",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Backpulver",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Salz",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Vollmilchkuvertüre",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Zartbitterkuvertüre",
+      "amount": 100,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Den Backofen auf 170 °C Umluft vorheizen.",
+    "Beide Zuckersorten, Vanillezucker und weiche Butter in eine Schüssel geben und verrühren, bis Zucker und Butter eine homogene Masse ergeben. Ei hinzugeben und schaumig schlagen.",
+    "Mehl, Speisestärke, Natron, Backpulver und Salz hinzugeben und zu einem homogenen Teig verrühren.",
+    "Beide Kuvertüresorten grob hacken und jeweils bis auf 2–3 Esslöffel in den Teig geben und untermengen.",
+    "Auf ein mit Backpapier ausgelegtes Blech kleine (ca. 1–2 Teelöffel groß) Häufchen setzen. Es sollten etwa zwei Bleche mit je 12 Cookies werden. Bitte nicht zu groß machen!",
+    "Im Backofen 13-15 Minuten auf mittlerer Stufe backen. Die Ränder sollten leicht gebräunt sein. Vorsicht: Die Cookies sind noch komplett weich, sie erhärten, sobald sie etwas abgekühlt sind."
+  ],
+  "tips": "Die Cookies direkt nach dem Backen nicht vom Blech heben, da sie noch sehr weich sind und erst beim Abkühlen fest werden. Die restlichen 2–3 EL gehackte Kuvertüre können vor dem Backen als Topping auf die Teighäufchen gedrückt werden.",
+  "image": "images/yummy/chocolate-chip-cookies.jpg",
+  "aiGeneratedImage": false
+}

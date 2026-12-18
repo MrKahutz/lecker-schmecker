@@ -1,0 +1,67 @@
+{
+  "id": "zimteis",
+  "world": "yummy",
+  "title": "Zimteis",
+  "subtitle": "Aromatisches Eis mit Zimtstangen, Vanilleschote und gemahlenem Zimt",
+  "category": "Eis",
+  "prepMinutes": 20,
+  "cookMinutes": 45,
+  "servings": 6,
+  "image": "images/yummy/zimteis.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://zuckerbaeckerei.com/2014/05/zimteis/",
+  "tags": [
+    "Zimt",
+    "Eismaschine"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Sahne",
+      "amount": 180,
+      "unit": "ml",
+      "note": "zum Erhitzen"
+    },
+    {
+      "name": "Milch",
+      "amount": 180,
+      "unit": "ml"
+    },
+    {
+      "name": "Zucker",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "name": "Zimtstangen",
+      "amount": 2
+    },
+    {
+      "name": "Vanilleschote",
+      "amount": 0.5
+    },
+    {
+      "name": "Eigelb",
+      "amount": 4
+    },
+    {
+      "name": "Sahne",
+      "amount": 360,
+      "unit": "ml",
+      "note": "restliche Sahne"
+    },
+    {
+      "name": "gemahlener Zimt",
+      "amount": 4,
+      "unit": "TL",
+      "note": "mindestens"
+    }
+  ],
+  "steps": [
+    "Sahne mit Milch und Zucker in einem kleinen Topf erhitzen.",
+    "Die Zimtstangen in der Mitte zerbrechen und das Mark aus der Vanilleschote kratzen. Zimtstangen, Vanillemark und -schote zur Sahne-Milch-Mischung geben und etwas köcheln lassen.",
+    "Währenddessen die Eigelbe weißcremig rühren. Zwei große Schöpflöffel der Sahne-Milch-Mischung unter beständigem Rühren unter die Eigelb-Masse rühren, sodass sich die Temperatur ein bisschen angleicht. Dann die Eimasse in den Topf mit der Sahne-Milch-Mischung geben und unter weiterem Rühren ein bisschen eindicken lassen.",
+    "Die Masse durch ein grobes Sieb in eine möglichst kalte Schüssel (damit sie schneller abkühlt) schütten, um Zimtstangen und Vanilleschote herauszuseihen. Die restliche Sahne zur Masse geben und zuletzt etwas gemahlenen Zimt einrühren.",
+    "Vollständig abkühlen lassen und anschließend in der Eismaschine gefrieren lassen."
+  ]
+}

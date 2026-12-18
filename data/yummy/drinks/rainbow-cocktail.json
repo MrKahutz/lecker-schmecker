@@ -1,0 +1,41 @@
+{
+  "id": "rainbow-cocktail",
+  "title": "Rainbow Cocktail",
+  "category": "Cocktails",
+  "subtitle": "Bunter Schichtcocktail in allen Regenbogenfarben",
+  "image": "images/yummy/rainbow-cocktail.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://www.chefkoch.de/rezepte/3127131465974625/Rainbow-Cocktail.html",
+  "tags": [
+    "Orangensaft",
+    "Blue Curaçao",
+    "Grenadine",
+    "Aperitif"
+  ],
+  "tasteProfile": [
+    "Fruchtig",
+    "Süß",
+    "Spritzig"
+  ],
+  "ingredients": [
+    {
+      "name": "Orangensaft (am besten aus Orangensaftkonzentrat, ohne Fruchtstückchen)"
+    },
+    {
+      "name": "Mineralwasser oder Sekt"
+    },
+    {
+      "name": "Blaue Lebensmittelfarbe oder Blue Curaçao"
+    },
+    {
+      "name": "Grenadine bzw. Granatapfelsirup"
+    }
+  ],
+  "steps": [
+    "Zuerst das Mineralwasser mit der blauen Lebensmittelfarbe (oder Blue Curaçao) einfärben. Dabei so wenig wie möglich durchrühren, damit die Kohlensäure erhalten bleibt.",
+    "Den Orangensaft in ein Glas füllen. Dabei nach oben unbedingt noch Platz lassen, weil noch weitere Flüssigkeiten dazukommen.",
+    "Mit Hilfe eines Löffels vorsichtig den Granatapfelsirup in das Glas laufen lassen. Dafür die Löffelspitze knapp unterhalb der Orangensaftoberfläche gegen den Glasrand halten und den Sirup vorsichtig auf den Löffel laufen lassen – da der Sirup schwerer ist als der Saft, sinkt er am Glasrand nach unten und bildet die rote, orangefarbene und gelbe Schicht.",
+    "Für die grüne und blaue Schicht das blaue Mineralwasser ganz vorsichtig über den Löffel einlaufen lassen: erst mit der Löffelspitze minimal unterhalb des Orangensafts am Glasrand, danach den Löffel mit der Spitze am Glasrand über die Oberfläche führen, damit kein starker Schwung entsteht. Das Wasser bildet die grüne Schicht und mit der Kohlensäure einen blauen Abschluss."
+  ],
+  "tastingNotes": "Bunter Schichtcocktail aus Grenadine, Orangensaft und blau gefärbtem Mineralwasser oder Sekt."
+}

@@ -1,0 +1,63 @@
+{
+  "id": "skyr-eis-mit-kirsch-swirl",
+  "world": "yummy",
+  "title": "Skyr-Eis mit Kirsch-Swirl",
+  "subtitle": "Erfrischendes Skyr-Eis mit fruchtig-süßer Kirschsauce",
+  "category": "Eis",
+  "prepMinutes": 15,
+  "cookMinutes": 165,
+  "servings": 10,
+  "sourceUrl": "https://www.springlane.de/magazin/rezeptideen/skyr-eis-mit-kirsch-swirl/",
+  "tags": [
+    "Skyr",
+    "Kirschen",
+    "Eismaschine"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Skyr",
+      "amount": 500,
+      "unit": "g",
+      "group": "Für das Eis"
+    },
+    {
+      "name": "Vollmilch",
+      "amount": 100,
+      "unit": "ml",
+      "group": "Für das Eis"
+    },
+    {
+      "name": "Sahne",
+      "amount": 200,
+      "unit": "ml",
+      "group": "Für das Eis"
+    },
+    {
+      "name": "Puderzucker oder Puder-Erythrit",
+      "amount": 120,
+      "unit": "g",
+      "group": "Für das Eis"
+    },
+    {
+      "name": "Kirschen",
+      "amount": 250,
+      "unit": "g",
+      "note": "frisch, TK oder Glas",
+      "group": "Für den Swirl und die Sauce"
+    },
+    {
+      "name": "brauner Zucker",
+      "amount": 30,
+      "unit": "g",
+      "group": "Für den Swirl und die Sauce"
+    }
+  ],
+  "steps": [
+    "Für den Kirsch-Swirl: Kirschen entkernen und in einen Topf geben. Braunen Zucker hinzugeben und Kirschen unter stetigem Rühren bei mittlerer Hitze erwärmen. Leicht köcheln lassen.",
+    "Kirschen im Mixer pürieren und vollständig auskühlen lassen. 4 Esslöffel des Pürees beiseitestellen.",
+    "Für das Eis: Alle Zutaten in einer Schüssel cremig rühren. Masse für 45 Minuten in der Eismaschine gefrieren lassen.",
+    "Die Hälfte des Skyr-Eis in einen Aufbewahrungsbehälter füllen. Die Hälfte des abgekühlten Kirsch-Pürees darüber verteilen. Mit restlicher Eiscreme bedecken. Restliches Püree über dem Eis verteilen und mit einem Löffelstiel einige Male durch die Eismasse ziehen, sodass ein Swirl entsteht. Eis im Behälter für mindestens 2 Stunden einfrieren.",
+    "Eiscreme mit beiseitegestelltem Kirsch-Püree toppen."
+  ]
+}

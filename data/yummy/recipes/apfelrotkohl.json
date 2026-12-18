@@ -1,0 +1,102 @@
+{
+  "id": "apfelrotkohl",
+  "world": "yummy",
+  "title": "Apfelrotkohl",
+  "subtitle": "Aromatischer Apfelrotkohl mit Rotwein, Wacholder und Johannisbeergelee",
+  "category": "Beilage",
+  "prepMinutes": 10,
+  "cookMinutes": 68,
+  "servings": 4,
+  "sourceNote": "Cookidoo",
+  "tags": [
+    "Cookidoo",
+    "Kohl",
+    "Thermomix",
+    "Weihnachten"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Äpfel",
+      "amount": 200,
+      "unit": "g",
+      "note": "z. B. Boskop, in Stücken"
+    },
+    {
+      "name": "Rotkohl",
+      "amount": 500,
+      "unit": "g",
+      "note": "in Stücken"
+    },
+    {
+      "name": "Zwiebel",
+      "amount": 1,
+      "note": "ca. 60 g, halbiert"
+    },
+    {
+      "name": "Schmalz",
+      "amount": 40,
+      "unit": "g",
+      "note": "oder Butter"
+    },
+    {
+      "name": "Lorbeerblatt",
+      "amount": 1,
+      "note": "getrocknet oder frisch"
+    },
+    {
+      "name": "Rotweinessig",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "name": "Zucker",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Piment",
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "name": "Wasser",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "Gewürzpaste für Gemüsebrühe",
+      "amount": 1,
+      "unit": "TL",
+      "note": "gehäuft (oder 1 Brühwürfel für 0,5 l)"
+    },
+    {
+      "name": "Rotwein",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Wacholderbeeren",
+      "amount": 2
+    },
+    {
+      "name": "Rotes Johannisbeergelee",
+      "amount": 50,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Äpfel in den Mixtopf geben, 4 Sek./Stufe 5 zerkleinern und umfüllen.",
+    "Rotkohl in den Mixtopf geben, 5 Sek./Stufe 5 zerkleinern und umfüllen.",
+    "Zwiebel in den Mixtopf geben, 4 Sek./Stufe 5 zerkleinern und mit dem Spatel nach unten schieben.",
+    "Schmalz zugeben und 3 Min./120 °C/Stufe 2 dünsten.",
+    "Zerkleinerten Rotkohl zugeben und weitere 5 Min./120 °C/Linkslauf/Stufe 2 dünsten.",
+    "Zerkleinerte Äpfel, Lorbeerblatt, Rotweinessig, Zucker, Salz, Piment, Wasser, Gewürzpaste, Rotwein und Wacholderbeeren zugeben und 60 Min./100 °C/Linkslauf/Stufe 1 dünsten.",
+    "Johannisbeergelee zugeben und 5 Sek./Linkslauf/Stufe 2 unterrühren. Rotkohl umfüllen, Lorbeerblatt sowie Wacholderbeeren entfernen und servieren."
+  ]
+}

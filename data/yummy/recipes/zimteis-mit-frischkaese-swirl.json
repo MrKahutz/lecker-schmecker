@@ -1,0 +1,93 @@
+{
+  "id": "zimteis-mit-frischkaese-swirl",
+  "world": "yummy",
+  "title": "Zimteis mit Frischkäse Swirl",
+  "subtitle": "Cinnamon-Roll-Eis mit würzigem Zimt und cremigem Frischkäse-Swirl",
+  "category": "Eis",
+  "prepMinutes": 15,
+  "cookMinutes": 60,
+  "servings": 12,
+  "sourceUrl": "https://www.springlane.de/magazin/zimteis-mit-frischkaese-swirl/",
+  "tags": [
+    "Zimt",
+    "Frischkäse",
+    "Eismaschine"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Schlagsahne",
+      "amount": 500,
+      "unit": "ml",
+      "group": "Für die Eiscreme"
+    },
+    {
+      "name": "Milch",
+      "amount": 250,
+      "unit": "ml",
+      "group": "Für die Eiscreme"
+    },
+    {
+      "name": "Mandelmilch",
+      "amount": 200,
+      "unit": "ml",
+      "group": "Für die Eiscreme"
+    },
+    {
+      "name": "Eigelb",
+      "amount": 3,
+      "unit": "Stück",
+      "group": "Für die Eiscreme"
+    },
+    {
+      "name": "Zimt",
+      "amount": 5,
+      "unit": "TL",
+      "group": "Für die Eiscreme"
+    },
+    {
+      "name": "Zucker",
+      "amount": 200,
+      "unit": "g",
+      "group": "Für die Eiscreme"
+    },
+    {
+      "name": "Vanilleextrakt",
+      "amount": 0.5,
+      "unit": "TL",
+      "group": "Für die Eiscreme"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise",
+      "group": "Für die Eiscreme"
+    },
+    {
+      "name": "Frischkäse",
+      "amount": 250,
+      "unit": "g",
+      "note": "Doppelrahmstufe",
+      "group": "Für den Swirl"
+    },
+    {
+      "name": "Schlagsahne",
+      "amount": 3,
+      "unit": "EL",
+      "group": "Für den Swirl"
+    },
+    {
+      "name": "Zucker",
+      "amount": 125,
+      "unit": "g",
+      "group": "Für den Swirl"
+    }
+  ],
+  "steps": [
+    "Alle Zutaten für die Eiscreme-Masse in eine Rührschüssel geben und mit einem Handrührgerät oder einer Küchenmaschine verrühren, bis sich der Zucker aufgelöst hat.",
+    "Masse in die Eismaschine geben und das 1-stündige Programm starten.",
+    "Etwa 10 Minuten bevor die Eismaschine fertig ist, mit der Zubereitung für die Swirl-Masse beginnen. Hierzu Frischkäse, Schlagsahne und Zucker verrühren, bis der Zucker sich aufgelöst hat.",
+    "Den Eisbehälter etwa zur Hälfte mit Eiscreme-Masse füllen. Einen großzügigen Klecks Frischkäse-Masse auf die Schicht geben und dann eine weitere Schicht Eiscreme-Masse hinzufügen, bis der Behälter zu etwa 3/4 gefüllt ist. Erneut einen Klecks Frischkäse über der Masse verteilen. Mit einer abschließenden Schicht Eiscreme-Masse bedecken. Nun mit einem Brotmesser nach Belieben Swirls durch den Eisbehälter ziehen, damit die unterschiedlichen Schichten sich vermengen.",
+    "Behälter in die Tiefkühltruhe stellen, bis das Eis fest geworden ist."
+  ]
+}

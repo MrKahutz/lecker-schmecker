@@ -1,0 +1,72 @@
+{
+  "id": "lemon-curd-mohn-plaetzchen",
+  "world": "yummy",
+  "title": "Lemon Curd Mohn-Plätzchen",
+  "subtitle": "Zarte Mohn-Butterplätzchen ohne Ei mit frischem Zitronenabrieb und Lemon-Curd-Füllung",
+  "category": "Plätzchen",
+  "prepMinutes": 25,
+  "cookMinutes": 10,
+  "servings": 2,
+  "image": "images/yummy/lemon-curd-mohn-plaetzchen.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://knusperstuebchen.net/2019/11/23/lemon-curd-mohn-plaetzchen-ohne-ei-hurray-plaetzchensause/",
+  "tags": [
+    "Mohn",
+    "Zitronen",
+    "Weihnachten"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Mehl",
+      "amount": 140,
+      "unit": "g"
+    },
+    {
+      "name": "Speisestärke",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "name": "Puderzucker",
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "name": "Weiche Butter",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Zitronensaft",
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "name": "Zitronenabrieb",
+      "amount": 1,
+      "unit": "Zitrone",
+      "note": "Abrieb einer Zitrone"
+    },
+    {
+      "name": "Mohn",
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "name": "Lemon Curd",
+      "note": "zum Füllen"
+    }
+  ],
+  "steps": [
+    "Die kalte Butter mit dem Puderzucker gut verrühren, die restlichen Zutaten hinzugeben und zu einem homogenen Teig verkneten. Masse 20 Minuten kalt stellen.",
+    "Teig leicht bemehlen und ausrollen. Je ein Plätzchen mit Loch (Stern, Herz etc.) und ein geschlossenes ausstechen und auf ein mit Backpapier ausgelegtes Blech legen.",
+    "Backofen auf 160 °C Ober- und Unterhitze vorheizen und 8-12 Minuten backen.",
+    "Komplett auskühlen lassen. In die Mitte des geschlossenen Plätzchens etwas Lemon Curd geben und mit der Oberseite bedecken."
+  ]
+}

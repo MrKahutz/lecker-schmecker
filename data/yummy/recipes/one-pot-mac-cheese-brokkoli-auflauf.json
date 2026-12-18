@@ -1,0 +1,150 @@
+{
+  "id": "one-pot-mac-cheese-brokkoli-auflauf",
+  "world": "yummy",
+  "title": "One Pot Mac & Cheese Brokkoli Auflauf",
+  "subtitle": "Cremiger One-Pot-Pasta-Auflauf mit Brokkoli, viel Käse und knuspriger Pankokruste",
+  "category": "Hauptgericht",
+  "prepMinutes": 15,
+  "cookMinutes": 40,
+  "servings": 5,
+  "image": "images/yummy/one-pot-mac-cheese-brokkoli-auflauf.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://knusperstuebchen.net/2021/02/04/one-pot-mac-cheese-mit-brokkoli-aus-dem-ofen-halleluja-ist-das-gut/",
+  "tags": [
+    "Brokkoli",
+    "Käse",
+    "Pasta",
+    "Ofengericht",
+    "One-Pot",
+    "Italienisch"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "amount": 50,
+      "unit": "g",
+      "name": "Butter"
+    },
+    {
+      "amount": 1,
+      "name": "rote Zwiebel"
+    },
+    {
+      "amount": 1,
+      "name": "Knoblauchzehe"
+    },
+    {
+      "amount": 1,
+      "unit": "EL",
+      "name": "Paprikapulver",
+      "note": "edelsüß"
+    },
+    {
+      "amount": 1,
+      "unit": "TL",
+      "name": "Pfeffer"
+    },
+    {
+      "amount": 1,
+      "unit": "TL",
+      "name": "Cayennepfeffer"
+    },
+    {
+      "amount": 1,
+      "unit": "Msp.",
+      "name": "Muskatnuss"
+    },
+    {
+      "amount": 500,
+      "unit": "g",
+      "name": "Brokkoli",
+      "note": "ca. 1 Kopf oder TK"
+    },
+    {
+      "amount": 700,
+      "unit": "ml",
+      "name": "Gemüsebrühe"
+    },
+    {
+      "amount": 250,
+      "unit": "g",
+      "name": "Pasta",
+      "note": "klein, z.B. Mezzi Rigatoni"
+    },
+    {
+      "amount": 1.5,
+      "unit": "EL",
+      "name": "frische Petersilie",
+      "note": "1-2 EL"
+    },
+    {
+      "amount": 200,
+      "unit": "g",
+      "name": "Frischkäse"
+    },
+    {
+      "amount": 150,
+      "unit": "ml",
+      "name": "Sahne"
+    },
+    {
+      "amount": 150,
+      "unit": "g",
+      "name": "geriebener Cheddar"
+    },
+    {
+      "amount": 100,
+      "unit": "g",
+      "name": "geriebener Gouda oder Mozzarella"
+    },
+    {
+      "amount": 30,
+      "unit": "g",
+      "name": "Pankomehl",
+      "note": "oder Paniermehl",
+      "group": "Für die Knusperkruste"
+    },
+    {
+      "amount": 2,
+      "unit": "EL",
+      "name": "Olivenöl",
+      "group": "Für die Knusperkruste"
+    },
+    {
+      "amount": 2,
+      "unit": "EL",
+      "name": "geriebener Cheddar",
+      "group": "Für die Knusperkruste"
+    },
+    {
+      "amount": 2,
+      "unit": "EL",
+      "name": "geriebener Parmesan",
+      "group": "Für die Knusperkruste"
+    },
+    {
+      "amount": 1,
+      "unit": "EL",
+      "name": "Petersilie",
+      "group": "Für die Knusperkruste"
+    },
+    {
+      "amount": 1,
+      "unit": "TL",
+      "name": "Paprikapulver",
+      "group": "Für die Knusperkruste"
+    }
+  ],
+  "steps": [
+    "Den Backofen auf 200 °C Umluft vorheizen.",
+    "Die Zwiebeln und den Knoblauch hacken und in der Butter anbraten. Gewürze mischen und hinzugeben.",
+    "Brokkoli in kleine Röschen schneiden und hinzugeben (wer den Brokkoli bissfest mag, gibt ihn erst mit der Sahne hinzu!).",
+    "Kurz mit anbraten und mit der Brühe ablöschen.",
+    "Die Pasta hinzugeben und alles gut vermengen, die Pasta sollte komplett mit Flüssigkeit bedeckt sein.",
+    "Wenn die Pfanne nicht für den Ofen geeignet ist, die Pasta in eine Ofenform geben.",
+    "Ca. 25 Minuten im Ofen backen bis die Pasta al dente ist.",
+    "Die Pfanne kurz aus dem Ofen nehmen und die restlichen Zutaten (ggf. hier den Brokkoli hinzugeben) in die Pasta geben und alles gut verrühren.",
+    "Für die Knusperkruste alle Zutaten vermengen und über die Pasta streuen.",
+    "Weitere 10-15 Minuten goldbraun backen."
+  ]
+}

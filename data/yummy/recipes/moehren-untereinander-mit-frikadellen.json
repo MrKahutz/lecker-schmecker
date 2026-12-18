@@ -1,0 +1,159 @@
+{
+  "id": "moehren-untereinander-mit-frikadellen",
+  "world": "yummy",
+  "title": "Möhren-Untereinander mit Frikadellen",
+  "subtitle": "Herzhafter Möhren-Kartoffel-Stampf mit dampfgegarten Mini-Frikadellen",
+  "category": "Hauptgericht",
+  "prepMinutes": 20,
+  "cookMinutes": 27,
+  "servings": 4,
+  "sourceNote": "Cookidoo",
+  "tags": [
+    "Cookidoo",
+    "Hackfleisch",
+    "Karotten",
+    "Kartoffeln",
+    "Thermomix"
+  ],
+  "veggie": false,
+  "ingredients": [
+    {
+      "amount": 0.5,
+      "unit": "Bund",
+      "name": "Petersilie",
+      "note": "ohne Stiele",
+      "group": "Frikadellen"
+    },
+    {
+      "amount": 1,
+      "name": "Zwiebel",
+      "note": "halbiert",
+      "group": "Frikadellen"
+    },
+    {
+      "amount": 1,
+      "name": "Knoblauchzehe",
+      "group": "Frikadellen"
+    },
+    {
+      "amount": 400,
+      "unit": "g",
+      "name": "Hackfleisch",
+      "note": "gemischt",
+      "group": "Frikadellen"
+    },
+    {
+      "amount": 1,
+      "name": "Ei",
+      "group": "Frikadellen"
+    },
+    {
+      "amount": 1,
+      "name": "Brötchen",
+      "note": "ca. 60 g, in Wasser eingeweicht und gut ausgedrückt (ca. 180 g)",
+      "group": "Frikadellen"
+    },
+    {
+      "amount": 1,
+      "unit": "TL",
+      "name": "Senf",
+      "group": "Frikadellen"
+    },
+    {
+      "amount": 0.5,
+      "unit": "TL",
+      "name": "Pfeffer",
+      "group": "Frikadellen"
+    },
+    {
+      "amount": 0.5,
+      "unit": "TL",
+      "name": "Paprikapulver edelsüß",
+      "group": "Frikadellen"
+    },
+    {
+      "amount": 0.5,
+      "unit": "TL",
+      "name": "Salz",
+      "group": "Frikadellen"
+    },
+    {
+      "name": "Öl",
+      "note": "etwas zum Einfetten",
+      "group": "Frikadellen"
+    },
+    {
+      "amount": 2,
+      "name": "Zwiebeln",
+      "note": "halbiert",
+      "group": "Möhren-Untereinander"
+    },
+    {
+      "amount": 30,
+      "unit": "g",
+      "name": "Öl",
+      "group": "Möhren-Untereinander"
+    },
+    {
+      "amount": 600,
+      "unit": "g",
+      "name": "Möhren",
+      "note": "in Stücken (3 cm)",
+      "group": "Möhren-Untereinander"
+    },
+    {
+      "amount": 600,
+      "unit": "g",
+      "name": "Kartoffeln",
+      "note": "in Stücken (3 cm)",
+      "group": "Möhren-Untereinander"
+    },
+    {
+      "amount": 400,
+      "unit": "g",
+      "name": "Wasser",
+      "group": "Möhren-Untereinander"
+    },
+    {
+      "amount": 1,
+      "unit": "gehäufter TL",
+      "name": "Gewürzpaste für Gemüsebrühe",
+      "note": "oder 1 Brühwürfel für 0,5 l",
+      "group": "Möhren-Untereinander"
+    },
+    {
+      "amount": 1,
+      "unit": "EL",
+      "name": "getrockneter Majoran",
+      "group": "Möhren-Untereinander"
+    },
+    {
+      "amount": 1,
+      "unit": "Prise",
+      "name": "Zucker",
+      "group": "Möhren-Untereinander"
+    },
+    {
+      "amount": 1.5,
+      "unit": "TL",
+      "name": "Salz",
+      "group": "Möhren-Untereinander"
+    },
+    {
+      "amount": 0.25,
+      "unit": "TL",
+      "name": "Pfeffer",
+      "group": "Möhren-Untereinander"
+    }
+  ],
+  "steps": [
+    "Petersilie, 1 Zwiebel und Knoblauch in den Mixtopf geben, 5 Sek./Stufe 7 zerkleinern und mit dem Spatel nach unten schieben.",
+    "Hackfleisch, Ei, ausgedrücktes Brötchen, Senf, ½ TL Salz, ½ TL Pfeffer und Paprikapulver zugeben und 10 Sek./Linkslauf/Stufe 5 vermischen.",
+    "Varoma-Behälter und Varoma-Einlegeboden mit etwas Öl einfetten. Mit geölten Händen 16 kleine Fleischbällchen (ca. Ø 4 cm) formen, auf Behälter und Einlegeboden verteilen und zur Seite stellen. Mixtopf spülen.",
+    "2 Zwiebeln in den Mixtopf geben, 3 Sek./Stufe 5 zerkleinern und mit dem Spatel nach unten schieben.",
+    "30 g Öl zugeben und 3 Min./120 °C/Stufe 1 dünsten.",
+    "Möhren zugeben, 4 Sek./Stufe 4,5 zerkleinern und mit dem Spatel nach unten schieben.",
+    "Kartoffeln, Wasser, Gewürzpaste, Majoran, Zucker, 1 ½ TL Salz und ¼ TL Pfeffer in den Mixtopf geben. Varoma mit den Frikadellen aufsetzen und 24 Min./Varoma/Linkslauf/Stufe 1 garen.",
+    "Varoma zur Seite stellen, Möhren untereinander auf 4 Teller verteilen und mit den Frikadellen servieren."
+  ]
+}

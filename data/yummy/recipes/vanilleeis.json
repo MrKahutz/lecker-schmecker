@@ -1,0 +1,52 @@
+{
+  "id": "vanilleeis",
+  "world": "yummy",
+  "title": "Vanilleeis",
+  "subtitle": "Klassisches Vanilleeis mit echter Vanilleschote und cremiger Eiermilch",
+  "category": "Eis",
+  "prepMinutes": 15,
+  "cookMinutes": 60,
+  "servings": 6,
+  "sourceUrl": "https://www.springlane.de/magazin/rezeptideen/grundrezept-vanilleeis/",
+  "tags": [
+    "Vanille",
+    "Eismaschine"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Eigelb",
+      "amount": 6
+    },
+    {
+      "name": "Zucker",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Vanilleschoten",
+      "amount": 2
+    },
+    {
+      "name": "Vollmilch",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "name": "Sahne",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise"
+    }
+  ],
+  "steps": [
+    "Eigelbe mit Zucker und Salz hellgelb aufschlagen.",
+    "Vanilleschoten halbieren und Vanillemark auskratzen. In Milch und Sahne erhitzen, aber nicht kochen.",
+    "Ei-Zucker-Mischung nach und nach unter die Milch-Mischung rühren. Ausgekratzte Vanilleschoten dazugeben und unter ständigem Rühren auf 75 °C erhitzen. Vom Herd nehmen, Vanilleschoten entfernen und auf Kühlschranktemperatur abkühlen lassen.",
+    "Eismasse in die Eismaschine geben und ca. 60 Minuten gefrieren lassen."
+  ]
+}

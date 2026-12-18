@@ -1,0 +1,92 @@
+{
+  "id": "schoko-zimt-busserl",
+  "world": "yummy",
+  "title": "Schoko-Zimt-Busserl",
+  "subtitle": "Saftige Zartbitter-Schokoladenplätzchen aus dem Thermomix im knusprigen Zimt-Zucker-Mantel",
+  "category": "Plätzchen",
+  "prepMinutes": 20,
+  "cookMinutes": 15,
+  "servings": 25,
+  "servingsLabel": "Stück",
+  "sourceNote": "Cookidoo",
+  "tags": [
+    "Schokolade",
+    "Cookidoo",
+    "Thermomix",
+    "Weihnachten"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Zartbitter-Schokolade",
+      "amount": 125,
+      "unit": "g",
+      "note": "in Stücken"
+    },
+    {
+      "name": "Butter",
+      "amount": 50,
+      "unit": "g",
+      "note": "in Stücken"
+    },
+    {
+      "name": "Brauner Zucker",
+      "amount": 75,
+      "unit": "g",
+      "note": "z. B. von Diamant"
+    },
+    {
+      "name": "Vanillezucker",
+      "amount": 1,
+      "unit": "EL",
+      "note": "selbst gemacht"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "name": "Ei",
+      "amount": 1
+    },
+    {
+      "name": "Mehl",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "Kakao",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "name": "Backpulver",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Milch",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "name": "Zucker",
+      "amount": 2,
+      "unit": "EL",
+      "note": "gestrichen"
+    },
+    {
+      "name": "Zimt",
+      "amount": 1,
+      "unit": "TL",
+      "note": "gestrichen"
+    }
+  ],
+  "steps": [
+    "Schokolade in den Mixtopf geben, 5 Sek./Stufe 8 zerkleinern und mit dem Spatel nach unten schieben.",
+    "Butter, Zucker, Vanillezucker und Salz zugeben, 5 Min./50°C/Stufe 2 schmelzen und auf 37°C Ist-Temperaturanzeige abkühlen lassen (dauert ca. 10 Minuten).",
+    "Ei, Mehl, Kakao, Backpulver und Milch zugeben, 10 Sek./Stufe 4 verrühren, Teig in eine Schüssel umfüllen, mit Frischhaltefolie abdecken und mindestens 1 Stunde in den Kühlschrank stellen. Am Ende dieser Zeit Backofen auf 200°C vorheizen, ein Backblech mit Backpapier belegen und Zucker mit Zimt in einem Schüsselchen vermischen.",
+    "Vom Teig je 2 TL abstechen, zu 25 Kugeln formen und diese leicht flach drücken. Busserl im Zimt-Zucker wälzen, auf das vorbereitete Backblech setzen, 8-10 Minuten (200°C) backen und auf dem Backblech abkühlen lassen. Schoko-Zimt-Busserl servieren oder in einer Keksdose aufbewahren."
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "kuerbis-cannelloni",
+  "world": "yummy",
+  "title": "Kürbis-Cannelloni",
+  "subtitle": "Mit cremiger Muskatkürbis-Ricotta-Füllung auf Porree-Sahnesauce und Mozzarella überbacken",
+  "category": "Hauptgericht",
+  "prepMinutes": 25,
+  "cookMinutes": 80,
+  "servings": 4,
+  "bakingPan": {
+    "type": "rect",
+    "sizeA": 25,
+    "sizeB": 30,
+    "label": "Auflaufform 25 × 30 cm"
+  },
+  "sourceNote": "Cookidoo",
+  "tags": [
+    "Pasta",
+    "Kürbis",
+    "Cookidoo",
+    "Thermomix",
+    "Ofengericht",
+    "Italienisch"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Muskat-Kürbis",
+      "amount": 750,
+      "unit": "g",
+      "note": "geschält, entkernt, in 2 cm Würfeln"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 40,
+      "unit": "g",
+      "note": "aufgeteilt in 20 g + 20 g"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "TL",
+      "note": "und etwas mehr zum Abschmecken"
+    },
+    {
+      "name": "Pfeffer",
+      "amount": 6,
+      "unit": "Prisen",
+      "note": "und etwas mehr zum Abschmecken"
+    },
+    {
+      "name": "Hartkäse",
+      "amount": 150,
+      "unit": "g",
+      "note": "z. B. Grana Padano, in Stücken"
+    },
+    {
+      "name": "Getrocknete Tomaten in Öl",
+      "amount": 40,
+      "unit": "g",
+      "note": "abgetropft"
+    },
+    {
+      "name": "Knoblauch",
+      "amount": 1,
+      "unit": "Zehe"
+    },
+    {
+      "name": "Porree",
+      "amount": 450,
+      "unit": "g",
+      "note": "weißes und hellgrünes, in feinen Ringen"
+    },
+    {
+      "name": "Zucker",
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "name": "Weißwein",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "name": "Sahne",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "Thymian",
+      "amount": 4,
+      "unit": "Zweige",
+      "note": "abgezupft"
+    },
+    {
+      "name": "Ricotta",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "Cannelloni",
+      "amount": 16,
+      "unit": "Stück"
+    },
+    {
+      "name": "Mozzarella",
+      "amount": 125,
+      "unit": "g",
+      "note": "in Scheiben"
+    }
+  ],
+  "steps": [
+    "Kürbis rösten: Backofen auf 220 °C vorheizen. Kürbiswürfel in eine ofenfeste Form geben, mit 20 g Olivenöl vermengen, mit ½ TL Salz und 3 Prisen Pfeffer würzen. Auf mittlerer Schiene für 25–30 Minuten bei 220 °C garen.",
+    "Käse reiben: Hartkäse in den Mixtopf geben, 8 Sek./Stufe 10 zerkleinern und umfüllen.",
+    "Basis anbraten: Getrocknete Tomaten und Knoblauchzehe in den Mixtopf geben, 5 Sek./Stufe 6 zerkleinern und mit dem Spatel nach unten schieben.",
+    "20 g Olivenöl zugeben und 2 Min./120 °C/Stufe 1 dünsten.",
+    "Sauce ansetzen: Porree, 1 Prise Zucker, ½ TL Salz und 3 Prisen Pfeffer zugeben und 5 Min./120 °C/Linkslauf/Stufe 1 dünsten.",
+    "Weißwein zugeben und 5 Min./120 °C/Linkslauf/Stufe 1 kochen.",
+    "Sahne zugeben und 10 Min./90 °C/Linkslauf/Stufe 1 kochen. Sahnesauce abschmecken, in eine Auflaufform (ca. 30 × 25 cm) füllen und den Mixtopf kurz ausspülen.",
+    "Ofen vorbereiten: Backofentemperatur auf 200 °C reduzieren.",
+    "Füllung pürieren: Gegarten Kürbis und abgezupften Thymian in den Mixtopf geben und 15 Sek./Stufe 6–8 schrittweise ansteigend pürieren.",
+    "Füllung vollenden: Ricotta und 90 g des zerkleinerten Hartkäses zugeben, 20 Sek./Stufe 4 vermengen und abschmecken.",
+    "Füllen & Backen: Kürbismasse in einen Spritzbeutel mit großer Lochtülle füllen und gleichmäßig in die 16 Cannelloni spritzen. Die gefüllten Cannelloni auf die Sahnesauce in die Auflaufform legen, mit Mozzarella-Scheiben belegen und mit den restlichen 60 g Hartkäse bestreuen. Auf der 2. Schiene von unten für ca. 30 Minuten bei 200 °C backen."
+  ]
+}

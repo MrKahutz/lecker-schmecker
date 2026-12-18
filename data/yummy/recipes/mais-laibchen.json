@@ -1,0 +1,76 @@
+{
+  "id": "mais-laibchen",
+  "world": "yummy",
+  "title": "Mais-Laibchen",
+  "subtitle": "Goldbraune Pfannen-Laibchen mit süßem Mais, mittelaltem Gouda und geräuchertem Paprikapulver",
+  "category": "Hauptgericht",
+  "prepMinutes": 10,
+  "cookMinutes": 10,
+  "servings": 10,
+  "servingsLabel": "Stück",
+  "sourceNote": "Cookidoo",
+  "tags": [
+    "Mais",
+    "Cookidoo",
+    "Thermomix",
+    "Schnell",
+    "Veggie"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Gouda",
+      "amount": 150,
+      "unit": "g",
+      "note": "mittelalt, in Stücken"
+    },
+    {
+      "name": "Mehl",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "Eier",
+      "amount": 2,
+      "unit": "Stück"
+    },
+    {
+      "name": "Pfeffer",
+      "amount": 0.25,
+      "unit": "TL"
+    },
+    {
+      "name": "Salz",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Pimentón de la Vera",
+      "amount": 2,
+      "unit": "Prisen",
+      "note": "geräuchertes Paprikapulver"
+    },
+    {
+      "name": "Zucker",
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "name": "Mais",
+      "amount": 285,
+      "unit": "g",
+      "note": "1 Dose, abgetropft"
+    },
+    {
+      "name": "Butterschmalz",
+      "note": "zum Braten"
+    }
+  ],
+  "steps": [
+    "Gouda in den Mixtopf geben, 5 Sek./Stufe 7 zerkleinern und umfüllen.",
+    "Mehl, Eier, Pfeffer, Salz, Pimentón de la Vera, Zucker und die Hälfte des zerkleinerten Goudas in den Mixtopf geben und 15 Sek./Stufe 3,5 verrühren.",
+    "Mais zugeben und mit dem Spatel unterheben.",
+    "Butterschmalz in einer Pfanne auf mittlerer Stufe erhitzen. Portionsweise je einen gehäuften Esslöffel Teig hineingeben, etwas flach drücken und mit dem restlichen Gouda bestreuen.",
+    "Die Mais-Laibchen bei geschlossenem Deckel ca. 5 Minuten bei mittlerer Hitze ausbacken (nach Bedarf wenden) und warm servieren."
+  ]
+}

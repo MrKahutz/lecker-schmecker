@@ -1,0 +1,97 @@
+{
+  "id": "reisnudeln-in-cremiger-erdnusssauce-mit-planted-chicken",
+  "world": "yummy",
+  "title": "Reisnudeln in cremiger Erdnusssauce mit Planted Chicken",
+  "subtitle": "Dicke Reisbandnudeln mit knackigem Gemüse in samtiger Kokos-Erdnuss-Limetten-Sauce",
+  "category": "Hauptgericht",
+  "prepMinutes": 15,
+  "cookMinutes": 15,
+  "servings": 3,
+  "sourceUrl": "https://www.marrykotter.de/essen-trinken/reisnudeln-in-cremiger-erdnusssauce-mit-sesamtofu",
+  "tags": [
+    "Erdnuss",
+    "Pasta",
+    "Asiatisch",
+    "Schnell",
+    "Vegan"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "amount": 250,
+      "unit": "g",
+      "name": "dicke Reisbandnudeln"
+    },
+    {
+      "amount": 400,
+      "unit": "g",
+      "name": "Gemüse",
+      "note": "Karotten, Sprossen, Pak Choi, Paprika, Edamame etc."
+    },
+    {
+      "amount": 250,
+      "unit": "ml",
+      "name": "Kokosmilch"
+    },
+    {
+      "amount": 3,
+      "unit": "gehäufte EL",
+      "name": "Erdnussbutter"
+    },
+    {
+      "amount": 1,
+      "name": "Limette",
+      "note": "Saft"
+    },
+    {
+      "amount": 1,
+      "name": "Knoblauchzehe"
+    },
+    {
+      "amount": 1,
+      "unit": "daumengroßes Stück",
+      "name": "Ingwer"
+    },
+    {
+      "amount": 3,
+      "unit": "EL",
+      "name": "Sojasauce"
+    },
+    {
+      "amount": 1,
+      "unit": "TL",
+      "name": "Crispy Chilli"
+    },
+    {
+      "amount": 75,
+      "unit": "ml",
+      "name": "Nudelwasser",
+      "note": "50-100 ml"
+    },
+    {
+      "name": "Frühlingszwiebeln",
+      "group": "Optional"
+    },
+    {
+      "name": "Koriander",
+      "group": "Optional"
+    },
+    {
+      "name": "gehackte Erdnüsse",
+      "group": "Optional"
+    },
+    {
+      "name": "Crispy Chilli Öl",
+      "group": "Optional"
+    }
+  ],
+  "steps": [
+    "Wascht und schneidet das Gemüse in feine Streifen.",
+    "Schneidet den Tofu in 3-4 cm große Dreiecke und bratet diese in etwas Öl von allen Seiten an, bis sie goldbraun sind. Vermengt Wasser, Sojasauce und Stärke und löscht den Tofu damit ab. Gebt den Sesam darüber und lasst alles kurz braten, bis der Tofu glänzt und die Flüssigkeit verdampft ist. Stellt ihn beiseite.",
+    "Kocht die Nudeln nach Anleitung und fangt etwas vom Nudelwasser auf. Spült die Nudeln gründlich ab.",
+    "Gebt Kokosmilch, Erdnussbutter, Sojasauce, Knoblauch, Ingwer, Limettensaft und Crispy Chilli Öl in ein hohes Gefäß und püriert alles mit einem Pürierstab zu einer Sauce. Sollte die Sauce eher dickflüssig sein (Sie dickt in der Pfanne noch ordentlich ein!), gebt ihr 50-100ml Nudelwasser hinzu.",
+    "Gebt nun die Nudeln und das Gemüse in die Pfanne, gießt die Sauce hinein und lasst alles für einige Minuten kochen bis die Sauce sämig ist. Serviert die Nudeln mit Tofu, gehackten Erdnüssen, Crispy Chilli Öl und Frühlingszwiebeln oder Koriander."
+  ],
+  "image": "images/yummy/reisnudeln-in-cremiger-erdnusssauce-mit-planted-chicken.jpg",
+  "aiGeneratedImage": false
+}

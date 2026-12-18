@@ -1,0 +1,80 @@
+{
+  "id": "cremiges-erdnuss-haehnchen-mit-reis",
+  "world": "yummy",
+  "title": "Cremiges Erdnuss-Hähnchen mit Reis",
+  "subtitle": "Zarte Hähnchenstreifen in süß-würziger Erdnuss-Honig-Sojasauce mit Limette auf Basmati-Reis",
+  "category": "Hauptgericht",
+  "prepMinutes": 15,
+  "cookMinutes": 15,
+  "servings": 4,
+  "image": "images/yummy/cremiges-erdnuss-haehnchen-mit-reis.jpg",
+  "aiGeneratedImage": false,
+  "sourceNote": "Weight Watchers",
+  "tags": [
+    "Curry",
+    "Erdnuss",
+    "Hähnchen",
+    "Reis",
+    "Asiatisch",
+    "Tex-Mex"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Basmati-Langkornreis",
+      "amount": 200,
+      "unit": "g",
+      "note": "trocken"
+    },
+    {
+      "name": "Limetten",
+      "amount": 2,
+      "unit": "Stück",
+      "note": "unbehandelt"
+    },
+    {
+      "name": "Frühlingszwiebeln / Lauchzwiebeln",
+      "amount": 4,
+      "unit": "Stück"
+    },
+    {
+      "name": "Hähnchenbrustfilet",
+      "amount": 600,
+      "unit": "g"
+    },
+    {
+      "name": "Curry",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Chilipulver / Chiliflocken",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Erdnussbutter / -creme",
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "name": "Honig",
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "name": "Sojasauce",
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "name": "Salz & Pfeffer",
+      "note": "zum Würzen"
+    }
+  ],
+  "steps": [
+    "Reis nach Packungsanweisung in Salzwasser garen. Schale einer Limette abreiben und Limette auspressen. Restliche Limette in Spalten schneiden. Frühlingszwiebeln waschen und in Ringe schneiden. Hähnchenbrustfilet abspülen, trocken tupfen, in Streifen schneiden und mit Currypulver und Chiliflocken bestreuen.",
+    "Für die Sauce Erdnussbutter mit Honig, Sojasauce und 2 EL Wasser verrühren. Eine Pfanne auf mittlerer Stufe erhitzen und die Hähnchenbruststreifen darin 8–10 Minuten rundherum braten. Mit Erdnusssauce ablöschen, verrühren und ca. 2 Minuten köcheln lassen.",
+    "Limettenschale, -saft und die Hälfte der Frühlingszwiebelringe zu den Hähnchenbruststreifen geben, verrühren und mit Salz und Pfeffer würzen. Erdnuss-Hähnchen mit Reis, restlichen Frühlingszwiebelringen, Limettenspalten und nach Wunsch mit Koriander garniert servieren."
+  ]
+}

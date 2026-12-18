@@ -1,0 +1,58 @@
+{
+  "id": "strawberry-cheesecake-eis",
+  "world": "yummy",
+  "title": "Strawberry-Cheesecake-Eis",
+  "subtitle": "Cremiges Frischkäse-Eis mit frischen Erdbeeren und knusprigen Vollkornkeksen",
+  "category": "Eis",
+  "prepMinutes": 15,
+  "cookMinutes": 60,
+  "servings": 6,
+  "sourceUrl": "https://www.springlane.de/magazin/rezeptideen/strawberry-cheesecake-eis/",
+  "tags": [
+    "Erdbeeren",
+    "Cheesecake",
+    "Eismaschine"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Frischkäse",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "Sahne",
+      "amount": 80,
+      "unit": "ml"
+    },
+    {
+      "name": "gezuckerte Kondensmilch",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "name": "Bio-Zitrone",
+      "amount": 1
+    },
+    {
+      "name": "Vollkornkekse",
+      "amount": 6,
+      "note": "z.B. Hobbits"
+    },
+    {
+      "name": "Erdbeeren",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Zucker",
+      "amount": 1,
+      "unit": "TL"
+    }
+  ],
+  "steps": [
+    "Frischkäse mit Sahne und Kondensmilch verrühren. Schale der Zitrone abreiben und unterrühren. In die Eismaschine füllen und 60 Minuten zu Eis frieren lassen.",
+    "Erdbeeren mit Zucker pürieren. Kekse grob zerbrechen. Kekse unter die Eismasse heben. Erdbeerpüree darüberträufeln und grob vermengen. Bis zum Servieren einfrieren oder sofort genießen."
+  ],
+  "tips": "Verwende am besten frische Erdbeeren, wenn sie Saison haben. Ansonsten nimmst du lieber TK-Erdbeeren und lässt sie vor dem Pürieren antauen, so bekommst du den besten Geschmack."
+}

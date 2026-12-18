@@ -1,0 +1,47 @@
+{
+  "id": "gitti-legend",
+  "title": "Gitti Legend",
+  "category": "Cocktails",
+  "subtitle": "Prickelnder Sekt-Cocktail mit Southern Comfort, Grenadine und Limette",
+  "image": "images/yummy/gitti-legend.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://www.lecker.de/silvester-cocktail-34124.html",
+  "tags": [
+    "Grenadine",
+    "Sekt",
+    "Aperitif"
+  ],
+  "tasteProfile": [
+    "Prickelnd",
+    "Fruchtig",
+    "Würzig"
+  ],
+  "ingredients": [
+    {
+      "name": "Limette",
+      "amount": "1"
+    },
+    {
+      "name": "Brauner Zucker für den Glasrand",
+      "amount": "nach Bedarf"
+    },
+    {
+      "name": "Southern Comfort",
+      "amount": "2 cl"
+    },
+    {
+      "name": "Grenadine",
+      "amount": "2 cl"
+    },
+    {
+      "name": "Kalter Sekt (750 ml) zum Auffüllen",
+      "amount": "ca. ⅛ Flasche"
+    }
+  ],
+  "steps": [
+    "Von 1 Limette eine Scheibe abschneiden. Glasränder mit der Limettenscheibe anfeuchten und in den braunen Zucker tunken. Von der Mitte der angeschnittenen Limette mit einem Sparschäler die Schale bis auf ca. 0,5 cm rundherum abschälen.",
+    "Schale aufrollen und Limette mit der Schale in Scheiben schneiden. Übrige Limette halbieren und auspressen. Southern Comfort, Limettensaft und Grenadine mischen. Auf die Gläser verteilen und mit Sekt auffüllen.",
+    "Glasränder mit den Limettenscheiben verzieren."
+  ],
+  "tastingNotes": "Fruchtig-würziger Sekt-Cocktail mit Southern Comfort, frischem Limettensaft, Grenadine und braunem Zuckerrand."
+}

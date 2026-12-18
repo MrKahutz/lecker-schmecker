@@ -1,0 +1,103 @@
+{
+  "id": "zimtschnecken-kuchen",
+  "world": "yummy",
+  "title": "Zimtschnecken-Kuchen",
+  "subtitle": "Saftiger Rührkuchen aus der Kastenform mit Zimtswirls und Schmandglasur",
+  "category": "Backen",
+  "prepMinutes": 20,
+  "cookMinutes": 55,
+  "servings": 10,
+  "bakingPan": {
+    "type": "loaf",
+    "sizeA": 25,
+    "label": "Kastenform 25 cm"
+  },
+  "sourceUrl": "https://www.zuckerzimtundliebe.de/2023/09/zimtschnecken-kuchen-rezept-cinnamon-roll-pound-cake/",
+  "tags": [
+    "Zimt"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Mehl",
+      "amount": 375,
+      "unit": "g",
+      "note": "plus etwas mehr zum Vorbereiten der Form",
+      "group": "Teig"
+    },
+    {
+      "name": "Backpulver",
+      "amount": 2.5,
+      "unit": "TL",
+      "group": "Teig"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise",
+      "group": "Teig"
+    },
+    {
+      "name": "Butter",
+      "amount": 250,
+      "unit": "g",
+      "note": "weich, plus etwas mehr zum Vorbereiten der Form",
+      "group": "Teig"
+    },
+    {
+      "name": "Zucker",
+      "amount": 225,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Eier",
+      "amount": 4,
+      "note": "Gr. M, raumtemperiert",
+      "group": "Teig"
+    },
+    {
+      "name": "Wasser",
+      "amount": 160,
+      "unit": "ml",
+      "note": "Leitungswasser/stilles Wasser",
+      "group": "Teig"
+    },
+    {
+      "name": "Zimt",
+      "amount": 3,
+      "unit": "TL",
+      "group": "Zimtteig"
+    },
+    {
+      "name": "Brauner Zucker",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Zimtteig"
+    },
+    {
+      "name": "Schmand",
+      "amount": 1.5,
+      "unit": "EL",
+      "group": "Glasur"
+    },
+    {
+      "name": "Puderzucker",
+      "note": "Menge abhängig von gewünschter Konsistenz",
+      "group": "Glasur"
+    }
+  ],
+  "steps": [
+    "Den Backofen auf 175 °C Ober- und Unterhitze vorheizen. Eine Kastenbackform mit 25 cm Länge mit Backpapier auslegen oder fetten und leicht mit Mehl auskleiden. Überschüssiges Mehl dabei ausklopfen.",
+    "Für den Teig zunächst das Mehl abwiegen, dann mit Backpulver und Salz vermengen und beiseitestellen.",
+    "Mithilfe eines Handmixers oder der Küchenmaschine Butter und Zucker mehrere Minuten lang mixen, bis alles schön fluffig und cremig ist.",
+    "Sodann ein Ei nach dem anderen dazugeben und das nächste immer erst dann einmischen, wenn das vorherige komplett im Teig verschwunden ist.",
+    "Nun in zwei Schwüngen abwechselnd die Mehlmixtur aus Schritt 2 und das Wasser zum Teig geben.",
+    "Diesen Teig nun nur noch so lange mixen, bis er gerade so homogen vermengt ist, damit der Kuchen nicht trocken wird.",
+    "Für den Zimtteig etwa 400 g des Teiges in eine andere Rührschüssel füllen und mit Zimt sowie braunem Zucker mischen.",
+    "Ein Drittel des hellen Teiges in die Kuchenform geben und in etwa glatt streichen. Dann die Hälfte des Zimtteiges darüber geben und sachte verstreichen. Mit dem zweiten hellen Teigdrittel toppen, den Rest der Zimtmixtur darüber geben und obenauf wieder mit dem hellen Teig bedecken. Sodann mit einem Messer einmal vertikal durch den Teig ziehen.",
+    "Den Zimtschnecken-Kuchen etwa 55 Minuten lang auf mittlerer Einschubleiste backen und anschließend per Stäbchenprobe testen.",
+    "Den Kuchen auskühlen lassen, dann mit der Glasur aus Schmand und Puderzucker verzieren oder mit Puderzucker bedecken."
+  ],
+  "tips": "Die Butter rechtzeitig aus dem Kühlschrank holen und nicht in der Mikrowelle schmelzen. Wer möchte, dass der Kuchen mittig gleichmäßig aufgeht, kann nach ca. 15 Minuten Backzeit einmal mit einem scharfen, in geschmolzene Butter oder Öl getauchten Messer in einem Rutsch einen ca. 2 cm tiefen, mittigen Graben durch den Kuchen ziehen und dann weiterbacken."
+}

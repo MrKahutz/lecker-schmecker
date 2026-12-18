@@ -1,0 +1,96 @@
+{
+  "id": "hackpfanne-tex-mex-style",
+  "world": "yummy",
+  "title": "Hackpfanne Tex-Mex-Style",
+  "subtitle": "Käsige Hackfleischpfanne mit Coleslaw-Mix, Basmatireis und saurer Sahne",
+  "category": "Hauptgericht",
+  "prepMinutes": 10,
+  "cookMinutes": 15,
+  "servings": 2,
+  "sourceNote": "HelloFresh",
+  "tags": [
+    "Hackfleisch",
+    "Paprika",
+    "Tex-Mex",
+    "Schnell"
+  ],
+  "veggie": false,
+  "ingredients": [
+    {
+      "name": "Gemischte Hackfleischzubereitung",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "Basmatireis",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "Coleslaw-Mix",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "Zwiebel",
+      "amount": 1,
+      "unit": "Stück"
+    },
+    {
+      "name": "Junger Gouda",
+      "amount": 50,
+      "unit": "g",
+      "note": "gerieben"
+    },
+    {
+      "name": "Ketchup",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "name": "Saure Sahne",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Gewürzmischung „Hello Fiesta“",
+      "amount": 4,
+      "unit": "g"
+    },
+    {
+      "name": "Öl",
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "name": "Hühnerbrühe",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Butter",
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "name": "Wasser",
+      "amount": 1050,
+      "unit": "ml",
+      "note": "1000 ml für den Reis, 50 ml für die Pfanne"
+    },
+    {
+      "name": "Salz"
+    },
+    {
+      "name": "Pfeffer"
+    }
+  ],
+  "steps": [
+    "1000 ml Wasser im Wasserkocher erhitzen und in einen großen Topf füllen. Basmatireis einrühren, leicht salzen, beides zusammen zum Kochen bringen und ca. 12 Min. abgedeckt kochen, bis der Reis gar ist. Nach der Garzeit durch ein Sieb abgießen.",
+    "Zwiebel in Streifen schneiden. In einer großen Pfanne 1 EL Öl erhitzen. Hackfleisch und Zwiebelstreifen darin 4–6 Min. anbraten.",
+    "Coleslaw-Mix, Gewürzmischung „Hello Fiesta“, 0,5 TL Hühnerbrühe, Salz und Pfeffer dazugeben und weitere 2–3 Min. anbraten.",
+    "Pfanne mit Ketchup und 50 ml Wasser ablöschen. Mit geriebenem Gouda bedecken und 1–2 Min. abgedeckt kochen, bis er geschmolzen ist.",
+    "1 EL Butter, Salz und Pfeffer unter den Reis rühren. Reis auf tiefe Teller verteilen, Tex-Mex-Pfanne darauf anrichten und mit saurer Sahne toppen."
+  ],
+  "tips": "Originalangabe für 3 Personen: 375 g Hackfleisch, 225 g Reis, 300 g Coleslaw-Mix, 1 Zwiebel, 75 g Gouda, 50 g Ketchup, 200 g saure Sahne, 6 g „Hello Fiesta“. Für 4 Personen alle Basismengen verdoppeln (50 g Ketchup, 200 g saure Sahne)."
+}

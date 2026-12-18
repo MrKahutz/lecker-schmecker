@@ -1,0 +1,14 @@
+{
+  "id": "wein-merkle-riesling-steillage",
+  "title": "Riesling Steillage",
+  "category": "Wein",
+  "winery": "Merkle",
+  "wineType": "Weißwein",
+  "subtitle": "Solider Standard",
+  "vintageOrOrigin": "Weingut Merkle",
+  "tasteProfile": [
+    "Weißwein",
+    "Merkle"
+  ],
+  "tastingNotes": "Solider Standard"
+}

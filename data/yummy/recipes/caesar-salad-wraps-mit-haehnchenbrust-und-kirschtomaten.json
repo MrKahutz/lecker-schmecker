@@ -1,0 +1,89 @@
+{
+  "id": "caesar-salad-wraps-mit-haehnchenbrust-und-kirschtomaten",
+  "world": "yummy",
+  "title": "Caesar Salad Wraps mit Hähnchenbrust und Kirschtomaten",
+  "subtitle": "Knackiger Romana-Salat mit Ofenhähnchen, gerösteten Kirschtomaten und cremigem Senf-Joghurt-Dressing im Wrap",
+  "category": "Hauptgericht",
+  "prepMinutes": 15,
+  "cookMinutes": 14,
+  "servings": 2,
+  "image": "images/yummy/caesar-salad-wraps-mit-haehnchenbrust-und-kirschtomaten.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://www.hellofresh.de/recipes/caesar-salad-wraps-5f476df2c307ef72fb015642",
+  "tags": [
+    "Hähnchen",
+    "Joghurt",
+    "Salat",
+    "Tomaten",
+    "Wraps",
+    "Ofengericht"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Hähnchengeschnetzeltes",
+      "amount": 250,
+      "unit": "g",
+      "note": "mariniert"
+    },
+    {
+      "name": "Salatherzen (Romana)",
+      "amount": 2,
+      "unit": "Stück"
+    },
+    {
+      "name": "Kirschtomaten",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Hartkäse",
+      "amount": 20,
+      "unit": "g",
+      "note": "geraspelt"
+    },
+    {
+      "name": "Mittelscharfer Senf",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "name": "Mayonnaise",
+      "amount": 34,
+      "unit": "ml"
+    },
+    {
+      "name": "Joghurt",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "name": "Petersilie",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "name": "Wraps",
+      "amount": 8,
+      "unit": "Stück"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "name": "Salz & Pfeffer",
+      "note": "zum Würzen"
+    }
+  ],
+  "steps": [
+    "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor.",
+    "Backblech mit Backpapier bereitstellen.",
+    "Hähnchengeschnetzeltes und Kirschtomaten auf einem mit Backpapier belegten Backblech verteilen und mit 1 EL Öl beträufeln. Mit Salz und Pfeffer würzen und im Ofen für ca. 14 Minuten backen, bis das Hähnchen innen nicht mehr rosa und die Tomaten weich sind.",
+    "In einer großen Schüssel Mayonnaise, Senf und Joghurt miteinander verrühren und mit Salz und Pfeffer abschmecken.",
+    "Salatherzen halbieren, Strunk herausschneiden und Salatblätter quer in ca. 1 cm dicke Streifen schneiden. Petersilienblätter abzupfen und fein hacken.",
+    "Salatstreifen und Kräuter in der großen Schüssel vorsichtig mit dem Dressing marinieren.",
+    "Tortillas mit Salat, Hähnchen, Tomaten und geraspeltem Hartkäse nach Belieben füllen, zusammenrollen und genießen."
+  ]
+}

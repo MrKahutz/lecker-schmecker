@@ -1,0 +1,206 @@
+{
+  "id": "ein-blech-kartoffeln-mit-gemuese-und-feta",
+  "world": "yummy",
+  "title": "Ein-Blech-Kartoffeln mit Gemüse und Feta",
+  "subtitle": "Würziges Ofenblech mit Kartoffeln, Süßkartoffel, Paprika, Feta und Linsen- oder Hackbällchen",
+  "category": "Hauptgericht",
+  "prepMinutes": 25,
+  "cookMinutes": 45,
+  "servings": 4,
+  "image": "images/yummy/ein-blech-kartoffeln-mit-gemuese-und-feta.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://knusperstuebchen.net/2021/01/17/ein-blech-kartoffeln-mit-gemuese-und-feta-spicy-soulfood-schnell-gemacht/",
+  "tags": [
+    "Käse",
+    "Kartoffeln",
+    "Linsen",
+    "Ofengericht",
+    "Italienisch"
+  ],
+  "veggie": false,
+  "bakingPan": {
+    "type": "rect",
+    "sizeA": 30,
+    "sizeB": 40,
+    "label": "Backblech 30 × 40 cm"
+  },
+  "ingredients": [
+    {
+      "group": "Für das Blech",
+      "name": "Kartoffeln",
+      "amount": 600,
+      "unit": "g"
+    },
+    {
+      "group": "Für das Blech",
+      "name": "Süßkartoffel",
+      "amount": 1,
+      "unit": "Stück"
+    },
+    {
+      "group": "Für das Blech",
+      "name": "Rote Paprika",
+      "amount": 2,
+      "unit": "Stück"
+    },
+    {
+      "group": "Für das Blech",
+      "name": "Rote Zwiebeln",
+      "amount": 2,
+      "unit": "Stück"
+    },
+    {
+      "group": "Für das Blech",
+      "name": "Knoblauchzehen",
+      "amount": 3,
+      "unit": "Stück"
+    },
+    {
+      "group": "Für das Blech",
+      "name": "Feta",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "group": "Für das Blech",
+      "name": "Parmesan oder gemahlene Nüsse",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "group": "Für das Blech",
+      "name": "Olivenöl",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "group": "Für das Blech",
+      "name": "Kreuzkümmel",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "group": "Für das Blech",
+      "name": "Paprikapulver",
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "group": "Für das Blech",
+      "name": "Salz",
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "group": "Für das Blech",
+      "name": "Schwarzer Pfeffer",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "group": "Für das Blech",
+      "name": "Currypulver",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "group": "Für das Blech",
+      "name": "Thymian",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "group": "Für das Blech",
+      "name": "Rosmarin",
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "group": "Für das Blech",
+      "name": "Oregano",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "group": "Für das Blech",
+      "name": "Chili",
+      "amount": 1,
+      "unit": "Msp."
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Rote Linsen",
+      "amount": 100,
+      "unit": "g",
+      "note": "getrocknet"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Haferflocken",
+      "amount": 100,
+      "unit": "g",
+      "note": "oder für die Fleischversion 250 g Hackfleisch statt Linsen & Haferflocken"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Zwiebel",
+      "amount": 1,
+      "unit": "Stück"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Rote Paprika",
+      "amount": 0.5,
+      "unit": "Stück"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Senf",
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Tomatenmark",
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Getrockneter Majoran",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Getrocknete Petersilie",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Paprikapulver",
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Salz & Pfeffer",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Olivenöl",
+      "amount": 2,
+      "unit": "EL"
+    }
+  ],
+  "steps": [
+    "Kartoffeln je nach Größe in etwa 2 × 2 cm dicke Stücke, Viertel oder Achtel schneiden. Olivenöl und Gewürze mischen. Die Hälfte der Mischung über die Kartoffeln geben, gut vermengen und die Kartoffeln im Backofen 15 Minuten backen.",
+    "Derweil das restliche Gemüse in Streifen bzw. Scheiben schneiden, die Zwiebeln achteln und den Knoblauch hacken. Den Feta in vier Stücke schneiden. Das Gemüse in eine Schüssel geben und mit der restlichen Olivenöl-Gewürzmischung gut vermengen, mit Parmesan bestreuen und nochmals verrühren. Den Feta dazugeben und leicht vermengen, sodass auch der Feta mariniert wird.",
+    "Die Linsen weich kochen, Wasser absieben. Die weichen Linsen mit Haferflocken mischen und pürieren. Die Masse (oder das Fleisch) und die restlichen Zutaten in eine Schüssel geben, gut vermengen und nach eigenem Geschmack abschmecken. Aus der Masse Bällchen formen.",
+    "Die Kartoffeln aus dem Ofen nehmen.",
+    "Das Gemüse und den Feta auf das Blech geben und alles gut verteilen. Die Bällchen in Olivenöl wälzen und zum Schluss auf das Blech geben. Alles weitere 25–30 Minuten backen, bis das Gemüse gar und alles gut geröstet ist."
+  ]
+}

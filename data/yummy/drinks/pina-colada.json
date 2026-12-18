@@ -1,0 +1,50 @@
+{
+  "id": "pina-colada",
+  "title": "Pina Colada",
+  "category": "Cocktails",
+  "subtitle": "Cremiger Cocktail-Klassiker mit weißem Rum, Ananassaft, Kokosnusscreme und Sahne",
+  "sourceUrl": "https://www.lecker.de/cocktail-klassiker-pina-colada-2037.html",
+  "tags": [
+    "Ananassaft",
+    "Sahne",
+    "Rum",
+    "Kokos",
+    "Sommer"
+  ],
+  "tasteProfile": [
+    "Cremig",
+    "Tropisch",
+    "Süß"
+  ],
+  "ingredients": [
+    {
+      "name": "Weißer Rum",
+      "amount": "6 cl"
+    },
+    {
+      "name": "Ananassaft",
+      "amount": "10 cl"
+    },
+    {
+      "name": "Dickflüssige Kokosnusscreme (Cream of Coconut)",
+      "amount": "4 cl"
+    },
+    {
+      "name": "Schlagsahne",
+      "amount": "2 cl"
+    },
+    {
+      "name": "Eiswürfel",
+      "amount": "3–4"
+    },
+    {
+      "name": "Ananasscheibe & 2 Ananasblättchen zum Verzieren (plus Cocktailkirsche)",
+      "amount": "1"
+    }
+  ],
+  "steps": [
+    "Rum, Ananassaft, Kokosnusscreme, Sahne und Eiswürfel kräftig shaken und in ein Glas geben.",
+    "Mit Ananasscheibe, Cocktailkirsche und Ananasblättchen verzieren."
+  ],
+  "tastingNotes": "Zeitloser karibischer Cocktail-Klassiker für 1 Glas mit samtiger Cream of Coconut, Schlagsahne, weißem Rum und Ananassaft."
+}

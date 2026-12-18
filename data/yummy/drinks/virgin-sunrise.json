@@ -1,0 +1,64 @@
+{
+  "id": "virgin-sunrise",
+  "title": "Virgin Sunrise",
+  "category": "Alkoholfrei",
+  "subtitle": "Alkoholfreier Sonnenuntergangs-Mocktail mit Orange, Ananas und Grenadine",
+  "garnish": "Orangenscheibe & Cocktailkirsche",
+  "tags": [
+    "Virgin",
+    "Alkoholfrei",
+    "Sommer"
+  ],
+  "tasteProfile": [
+    "Fruchtig",
+    "Süß",
+    "Alkoholfrei"
+  ],
+  "ingredients": [
+    {
+      "name": "Orangensaft (Kids-Version)",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Ananassaft (Kids-Version)",
+      "amount": "40 ml"
+    },
+    {
+      "name": "Grenadinesirup (Kids-Version)",
+      "amount": "2 cl"
+    },
+    {
+      "name": "Eiswürfel"
+    },
+    {
+      "name": "Orangenscheibe & Cocktailkirsche (Deko)",
+      "amount": "1"
+    },
+    {
+      "name": "Orangensaft (Variante für Erwachsene)",
+      "amount": "80 ml"
+    },
+    {
+      "name": "Pink-Grapefruitsaft (Variante für Erwachsene)",
+      "amount": "40 ml"
+    },
+    {
+      "name": "Grenadinesirup (Variante für Erwachsene)",
+      "amount": "1 cl"
+    },
+    {
+      "name": "Tonic Water oder Soda zum Auffüllen (Variante für Erwachsene)"
+    },
+    {
+      "name": "Tequila Blanco (optional für Variante für Erwachsene)",
+      "amount": "4 cl"
+    }
+  ],
+  "steps": [
+    "Kids-Version: Orangensaft und Ananassaft zusammen mit Eiswürfeln direkt ins Glas geben und kurz verrühren.",
+    "Den Grenadinesirup langsam über die Rückseite eines Barlöffels an der Glaswand hinabgleiten lassen, sodass er auf den Boden sinkt und den Sonnenuntergangs-Farbverlauf erzeugt.",
+    "Nicht mehr umrühren und mit einer Orangenscheibe sowie Cocktailkirsche garnieren.",
+    "Variante für Erwachsene (Herb & Spritzig): Orangensaft und Pink-Grapefruitsaft mit Eis ins Glas geben, mit herbem Tonic Water oder Soda auffüllen und ganz dezent Grenadine am Boden absetzen lassen (optional mit 4 cl Tequila Blanco)."
+  ],
+  "tastingNotes": "Fruchtiger Mocktail mit Sonnenuntergangs-Farbverlauf – als süße Kids-Version mit Ananas oder als herbe, spritzige Erwachsenen-Variante mit Pink Grapefruit und Tonic Water."
+}

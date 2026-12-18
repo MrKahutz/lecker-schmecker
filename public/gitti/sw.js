@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gitti-rezepte-v5';
+const CACHE_NAME = 'gitti-rezepte-v6';
 const CORE_URLS = [
   '/lecker-schmecker/gitti/',
   '/lecker-schmecker/gitti/index.html',

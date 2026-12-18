@@ -1,0 +1,70 @@
+{
+  "id": "blumenkohl-cremesuppe",
+  "world": "yummy",
+  "title": "Blumenkohl-Cremesuppe",
+  "subtitle": "Samtige Blumenkohlsuppe mit Kartoffeln, feiner Muskatnote und Sahne aus dem Thermomix",
+  "category": "Suppe",
+  "prepMinutes": 10,
+  "cookMinutes": 20,
+  "servings": 6,
+  "sourceNote": "Cookidoo",
+  "tags": [
+    "Cookidoo",
+    "Blumenkohl",
+    "Thermomix",
+    "Schnell",
+    "Veggie"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Blumenkohl",
+      "amount": 400,
+      "unit": "g",
+      "note": "in Röschen"
+    },
+    {
+      "name": "Kartoffeln",
+      "amount": 300,
+      "unit": "g",
+      "note": "in Stücken"
+    },
+    {
+      "name": "Wasser",
+      "amount": 1000,
+      "unit": "g"
+    },
+    {
+      "name": "Gewürzpaste für Gemüsebrühe",
+      "amount": 2,
+      "unit": "gehäufte TL",
+      "note": "oder 2 Brühwürfel für je 0,5 l"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "weißer Pfeffer",
+      "amount": 0.25,
+      "unit": "TL"
+    },
+    {
+      "name": "Muskat",
+      "amount": 2,
+      "unit": "Prisen"
+    },
+    {
+      "name": "Sahne",
+      "amount": 100,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Blumenkohl und Kartoffeln in den Mixtopf geben und 3 Sek./Stufe 5 zerkleinern.",
+    "Wasser, Gewürzpaste, Salz, Pfeffer und Muskat zugeben und 18 Min./100 °C/Stufe 1 garen.",
+    "Sahne zugeben und 25 Sek./Stufe 5–10 schrittweise ansteigend pürieren.",
+    "Suppe abschmecken, in 6 Suppenteller geben und heiß servieren."
+  ]
+}

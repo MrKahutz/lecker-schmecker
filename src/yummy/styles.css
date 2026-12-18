@@ -1775,3 +1775,152 @@ img {
   text-align: center;
   padding: 40px 24px;
 }
+
+/* AI-Generated Image Disclosure Badge (quiet, unmistakable, Orbit-crafted) */
+.y-ai-badge {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  border-radius: var(--r-chip);
+  background: rgba(21, 20, 18, 0.78);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(242, 237, 228, 0.22);
+  color: #f2ede4;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+  pointer-events: none;
+}
+
+.y-detail-photo-wrap {
+  position: relative;
+}
+
+.y-ai-caption {
+  margin: 8px 0 0;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+/* Clean Editorial Fallback when an entry has no photo */
+.y-media-fallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 20px;
+  background: var(--surface-strong);
+  color: var(--muted);
+  text-align: center;
+}
+
+.y-media-fallback-title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--ink-secondary);
+}
+
+/* Ingredient Groups in Yummy Detail */
+.y-ing-group-title {
+  margin: 16px 0 6px;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+}
+
+.y-ing-group-title:first-child {
+  margin-top: 0;
+}
+
+.y-source-link {
+  color: var(--accent-strong);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Editorial Wine Cellar List */
+.y-wine-section {
+  margin-top: 32px;
+}
+
+.y-wine-group {
+  margin-bottom: 20px;
+}
+
+.y-wine-group-title {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.y-wine-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+@media (max-width: 720px) {
+  .y-wine-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+.y-wine-card {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: var(--r-card);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: var(--card-bevel), var(--shadow-sm);
+}
+
+.y-wine-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-top: 7px;
+  flex-shrink: 0;
+}
+
+.y-wine-dot.is-red {
+  background: #9f2d38;
+}
+
+.y-wine-dot.is-white {
+  background: #cfa756;
+}
+
+.y-wine-name {
+  font-weight: 500;
+  font-size: 0.94rem;
+  color: var(--ink);
+}
+
+.y-wine-note {
+  margin-top: 2px;
+  font-size: 0.84rem;
+  color: var(--ink-secondary);
+}
+
+.y-wine-winery {
+  font-size: 0.78rem;
+  color: var(--muted);
+  white-space: nowrap;
+}

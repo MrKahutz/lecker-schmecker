@@ -1,0 +1,146 @@
+{
+  "id": "gefuellte-tortillafladen-mit-haehnchen-tomate-und-koriander",
+  "world": "yummy",
+  "title": "Gefüllte Tortillafladen mit Hähnchen, Tomate und Koriander",
+  "subtitle": "Knusprige Tortillas mit würziger Tomaten-Hähnchen-Füllung, Cheddar und frischer Guacamole",
+  "category": "Hauptgericht",
+  "prepMinutes": 15,
+  "cookMinutes": 25,
+  "servings": 6,
+  "sourceNote": "Cookidoo",
+  "tags": [
+    "Cookidoo",
+    "Hähnchen",
+    "Thermomix",
+    "Tex-Mex",
+    "Vegan"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Koriander",
+      "amount": 5,
+      "unit": "Stängel",
+      "note": "abgezupft",
+      "group": "Guacamole"
+    },
+    {
+      "name": "Zwiebeln",
+      "amount": 100,
+      "unit": "g",
+      "note": "halbiert",
+      "group": "Guacamole"
+    },
+    {
+      "name": "Jalapeño-Chili",
+      "amount": 1,
+      "unit": "Stück",
+      "group": "Guacamole"
+    },
+    {
+      "name": "Knoblauch",
+      "amount": 1,
+      "unit": "Zehe",
+      "group": "Guacamole"
+    },
+    {
+      "name": "Tomate",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "halbiert",
+      "group": "Guacamole"
+    },
+    {
+      "name": "Avocado",
+      "amount": 450,
+      "unit": "g",
+      "note": "ca. 3 Avocados",
+      "group": "Guacamole"
+    },
+    {
+      "name": "Zitronensaft",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Guacamole"
+    },
+    {
+      "name": "Salz",
+      "amount": 0.5,
+      "unit": "TL",
+      "group": "Guacamole"
+    },
+    {
+      "name": "Cheddar",
+      "amount": 100,
+      "unit": "g",
+      "note": "in Stücken",
+      "group": "Tortillas & Füllung"
+    },
+    {
+      "name": "Zwiebeln",
+      "amount": 150,
+      "unit": "g",
+      "note": "halbiert",
+      "group": "Tortillas & Füllung"
+    },
+    {
+      "name": "Jalapeño-Chili",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "entstielt, entkernt",
+      "group": "Tortillas & Füllung"
+    },
+    {
+      "name": "Koriander",
+      "amount": 10,
+      "unit": "g",
+      "note": "abgezupft",
+      "group": "Tortillas & Füllung"
+    },
+    {
+      "name": "Öl",
+      "amount": 40,
+      "unit": "g",
+      "group": "Tortillas & Füllung"
+    },
+    {
+      "name": "Stückige Tomaten",
+      "amount": 400,
+      "unit": "g",
+      "note": "1 Dose",
+      "group": "Tortillas & Füllung"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "TL",
+      "group": "Tortillas & Füllung"
+    },
+    {
+      "name": "Hähnchenbrust",
+      "amount": 250,
+      "unit": "g",
+      "note": "in Würfeln (3 cm)",
+      "group": "Tortillas & Füllung"
+    },
+    {
+      "name": "Weizentortillas",
+      "amount": 6,
+      "unit": "Stück",
+      "group": "Tortillas & Füllung"
+    }
+  ],
+  "steps": [
+    "Koriander, 100 g Zwiebeln, Jalapeño, Knoblauch und halbierte Tomate in den Mixtopf geben und 5 Sek./Stufe 5 zerkleinern.",
+    "Avocado, Zitronensaft und ½ TL Salz zugeben und 5 Sek./Stufe 4 zerkleinern. Guacamole umfüllen, kühl stellen und Mixtopf spülen.",
+    "Cheddar in den Mixtopf geben, 10 Sek./Stufe 8 zerkleinern und umfüllen.",
+    "150 g Zwiebeln, entkernte Jalapeño und 10 g Koriander in den Mixtopf geben, 2 Sek./Stufe 5 zerkleinern und mit dem Spatel nach unten schieben.",
+    "40 g Öl zugeben und 3 Min./120 °C/Stufe 1 dünsten.",
+    "Stückige Tomaten und 1 TL Salz zugeben und 10 Min./120 °C/Stufe 1 einkochen.",
+    "Hähnchenbrustwürfel zugeben, 5 Min./120 °C/Stufe 1 kochen, danach 4 Sek./Linkslauf/Stufe 4 zerkleinern.",
+    "Hähnchenfüllung auf die 6 Weizentortillas verteilen, mit zerkleinertem Cheddar bestreuen und jeweils zusammenklappen.",
+    "In einer beschichteten Pfanne ohne Fett nacheinander von jeder Seite 2–3 Minuten braten, bis der Käse geschmolzen ist. In Stücke schneiden und mit der Guacamole servieren."
+  ],
+  "image": "images/yummy/gefuellte-tortillafladen-mit-haehnchen-tomate-und-koriander.jpg",
+  "aiGeneratedImage": true
+}

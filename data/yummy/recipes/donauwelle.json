@@ -1,0 +1,135 @@
+{
+  "id": "donauwelle",
+  "world": "yummy",
+  "title": "Donauwelle",
+  "subtitle": "Klassischer Blechkuchen mit zweifarbigem Rührteig, Sauerkirschen, Vanillecreme und Schokowellen",
+  "category": "Backen",
+  "prepMinutes": 45,
+  "cookMinutes": 30,
+  "servings": 24,
+  "servingsLabel": "Stücke",
+  "bakingPan": {
+    "type": "rect",
+    "sizeA": 30,
+    "sizeB": 40,
+    "label": "Backblech 30 × 40 cm"
+  },
+  "sourceNote": "Cookidoo",
+  "tags": [
+    "Cookidoo",
+    "Thermomix"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Butter",
+      "amount": 300,
+      "unit": "g",
+      "note": "weich, in Stücken",
+      "group": "Zweifarbiger Teig mit Kirschen"
+    },
+    {
+      "name": "Zucker",
+      "amount": 250,
+      "unit": "g",
+      "group": "Zweifarbiger Teig mit Kirschen"
+    },
+    {
+      "name": "Eier",
+      "amount": 7,
+      "unit": "Stück",
+      "group": "Zweifarbiger Teig mit Kirschen"
+    },
+    {
+      "name": "Mehl",
+      "amount": 380,
+      "unit": "g",
+      "group": "Zweifarbiger Teig mit Kirschen"
+    },
+    {
+      "name": "Backpulver",
+      "amount": 1,
+      "unit": "Pck.",
+      "group": "Zweifarbiger Teig mit Kirschen"
+    },
+    {
+      "name": "Kakao",
+      "amount": 30,
+      "unit": "g",
+      "group": "Zweifarbiger Teig mit Kirschen"
+    },
+    {
+      "name": "Rum",
+      "amount": 25,
+      "unit": "g",
+      "note": "oder 25 g Milch",
+      "group": "Zweifarbiger Teig mit Kirschen"
+    },
+    {
+      "name": "Sauerkirschen",
+      "amount": 2,
+      "unit": "Gläser",
+      "note": "à 680 g, abgetropft",
+      "group": "Zweifarbiger Teig mit Kirschen"
+    },
+    {
+      "name": "Milch",
+      "amount": 750,
+      "unit": "g",
+      "group": "Belag und Fertigstellung"
+    },
+    {
+      "name": "Vanillepuddingpulver",
+      "amount": 2,
+      "unit": "Pck.",
+      "group": "Belag und Fertigstellung"
+    },
+    {
+      "name": "Zucker",
+      "amount": 50,
+      "unit": "g",
+      "group": "Belag und Fertigstellung"
+    },
+    {
+      "name": "Vanillezucker",
+      "amount": 20,
+      "unit": "g",
+      "group": "Belag und Fertigstellung"
+    },
+    {
+      "name": "Butter",
+      "amount": 120,
+      "unit": "g",
+      "note": "weich, in Stücken, Zimmertemperatur",
+      "group": "Belag und Fertigstellung"
+    },
+    {
+      "name": "Zartbitter-Schokolade",
+      "amount": 300,
+      "unit": "g",
+      "note": "50 % Kakao, in Stücken",
+      "group": "Belag und Fertigstellung"
+    },
+    {
+      "name": "Rapsöl",
+      "amount": 30,
+      "unit": "g",
+      "group": "Belag und Fertigstellung"
+    }
+  ],
+  "steps": [
+    "Backofen auf 180 °C vorheizen. Ein tiefes Backblech (Fettpfanne) mit Backpapier belegen.",
+    "Butter, Zucker und Eier in den Mixtopf geben und 1 Min./Stufe 5 verrühren.",
+    "Mehl und Backpulver zugeben, 30 Sek./Stufe 6 verrühren und 2/3 des Teigs auf dem vorbereiteten Backblech verteilen.",
+    "Kakao und Rum (oder Milch) zum restlichen Teig in den Mixtopf geben und 15 Sek./Stufe 5 verrühren.",
+    "Den dunklen Teig dünn auf den hellen Teig streichen, die abgetropften Kirschen gleichmäßig darauf verteilen, leicht eindrücken und 30 Minuten bei 180 °C backen. Danach komplett abkühlen lassen. Mixtopf spülen.",
+    "Milch, Vanillepuddingpulver, Zucker und Vanillezucker in den Mixtopf geben, 3 Sek./Stufe 5 verrühren und anschließend 9 Min./100 °C/Stufe 3 aufkochen. In eine Schüssel umfüllen, hitzebeständige Frischhaltefolie direkt auf die Oberfläche legen und ca. 1,5–2 Stunden auf Zimmertemperatur abkühlen lassen.",
+    "Weiche Butter (Zimmertemperatur) in den Mixtopf geben und schaumig rühren. Den abgekühlten Pudding zugeben und 3 Min./Stufe 3 verrühren (Pudding und Butter müssen die gleiche Temperatur haben). Vanillecreme auf dem abgekühlten Kuchen verstreichen. Mixtopf spülen.",
+    "Zartbitter-Schokolade in den Mixtopf geben, 6 Sek./Stufe 8 zerkleinern und mit dem Spatel nach unten schieben.",
+    "Rapsöl zugeben, 4 Min./50 °C/Stufe 2 schmelzen und den Guss abkühlen lassen (auf 37 °C laut Anzeige).",
+    "Den Schokoladenguss vorsichtig auf der Creme verstreichen, mit einer Gabel oder einem Kammspachtel Wellenlinien hineinziehen und fest werden lassen. Vor dem Schneiden in 24 Stücke das Messer in heißes Wasser tauchen."
+  ],
+  "tips": "Pudding und Butter müssen unbedingt dieselbe Zimmertemperatur haben, damit die Vanillecreme schön glatt wird und nicht gerinnt.",
+  "image": "images/yummy/donauwelle.jpg",
+  "aiGeneratedImage": true
+}

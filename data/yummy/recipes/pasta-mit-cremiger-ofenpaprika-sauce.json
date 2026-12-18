@@ -1,0 +1,121 @@
+{
+  "id": "pasta-mit-cremiger-ofenpaprika-sauce",
+  "world": "yummy",
+  "title": "Pasta mit cremiger Ofenpaprika-Sauce",
+  "subtitle": "Aromatische Pasta mit pürierter Ofenpaprika-Sahne-Sauce, Burrata und Rucola",
+  "category": "Hauptgericht",
+  "prepMinutes": 15,
+  "cookMinutes": 30,
+  "servings": 4,
+  "sourceUrl": "https://knusperstuebchen.net/2021/02/11/pasta-mit-cremiger-paprikasauce-aus-dem-ofen-wuerziges-seelenfutter/",
+  "tags": [
+    "Paprika",
+    "Pasta",
+    "Ofengericht",
+    "Italienisch",
+    "Veggie"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "amount": 2,
+      "name": "große Paprika"
+    },
+    {
+      "amount": 2,
+      "name": "rote Zwiebeln"
+    },
+    {
+      "amount": 2,
+      "name": "Knoblauchzehen"
+    },
+    {
+      "amount": 60,
+      "unit": "ml",
+      "name": "Olivenöl"
+    },
+    {
+      "amount": 2,
+      "unit": "Zweige",
+      "name": "Thymian",
+      "note": "2-3 Zweige"
+    },
+    {
+      "amount": 1,
+      "unit": "TL",
+      "name": "getrockneter Rosmarin"
+    },
+    {
+      "amount": 1,
+      "unit": "TL",
+      "name": "getrockneter Oregano"
+    },
+    {
+      "amount": 1.5,
+      "unit": "TL",
+      "name": "Salz"
+    },
+    {
+      "amount": 2,
+      "unit": "TL",
+      "name": "Paprikapulver edelsüß"
+    },
+    {
+      "amount": 1,
+      "unit": "Msp.",
+      "name": "Chili"
+    },
+    {
+      "amount": 1,
+      "unit": "Msp.",
+      "name": "Cumin"
+    },
+    {
+      "amount": 1,
+      "unit": "TL",
+      "name": "Pfeffer"
+    },
+    {
+      "amount": 2,
+      "unit": "EL",
+      "name": "Tomatenmark"
+    },
+    {
+      "amount": 150,
+      "unit": "ml",
+      "name": "Gemüsebrühe"
+    },
+    {
+      "amount": 150,
+      "unit": "ml",
+      "name": "Sahne"
+    },
+    {
+      "amount": 100,
+      "unit": "g",
+      "name": "Rucola"
+    },
+    {
+      "amount": 200,
+      "unit": "g",
+      "name": "Burrata",
+      "note": "Abtropfgewicht"
+    },
+    {
+      "amount": 250,
+      "unit": "g",
+      "name": "Pasta",
+      "note": "ungekocht"
+    }
+  ],
+  "steps": [
+    "Den Backofen auf 200 °C Umluft vorheizen. Paprika entkernen und in grobe Stücke schneiden. Zwiebeln achteln. Knoblauch leicht andrücken.",
+    "Das Olivenöl, Tomatenmark und die Gewürze in eine Ofenform geben und gut vermengen. Paprika, Zwiebel und Knoblauch dazugeben und verrühren.",
+    "Im Backofen 25 Minuten backen. Derweil die Pasta al dente kochen.",
+    "Das Gemüse aus dem Ofen nehmen, mit der Brühe und Sahne ablöschen und gut verrühren. Die Masse (in einen Mixer geben und) pürieren. Masse zurück in die Ofenform geben.",
+    "Die al dente gekochte Pasta zu der Sauce geben und alles gut vermengen. Fünf Minuten im Ofen ziehen lassen. Herausnehmen, den Burrata und nach Belieben Rucola zur Pasta geben und servieren."
+  ],
+  "tips": "Wer keinen Burrata mag, kann auch Mozzarella nehmen oder 100 g Feta zur Paprika geben und mitrösten. Alles pürieren und servieren.",
+  "image": "images/yummy/pasta-mit-cremiger-ofenpaprika-sauce.jpg",
+  "aiGeneratedImage": false
+}

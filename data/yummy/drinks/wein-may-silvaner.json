@@ -1,0 +1,14 @@
+{
+  "id": "wein-may-silvaner",
+  "title": "Silvaner",
+  "category": "Wein",
+  "winery": "May",
+  "wineType": "Weißwein",
+  "subtitle": "Lamm Rosswag",
+  "vintageOrOrigin": "Weingut May",
+  "tasteProfile": [
+    "Weißwein",
+    "May"
+  ],
+  "tastingNotes": "Lamm Rosswag"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "pasta-mit-ofentomaten-mozzarella-sauce",
+  "world": "yummy",
+  "title": "Pasta mit Ofentomaten-Mozzarella-Sauce",
+  "subtitle": "Würzige Pasta mit geschmorten Ofentomaten, Kirschtomaten, Knoblauch und zerschmolzenem Mozzarella",
+  "category": "Hauptgericht",
+  "prepMinutes": 10,
+  "cookMinutes": 25,
+  "servings": 4,
+  "image": "images/yummy/pasta-mit-ofentomaten-mozzarella-sauce.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://knusperstuebchen.net/2021/01/07/pasta-mit-ofentomatensauce-und-mozzarella-soulfood-und-sommer-auf-dem-teller/",
+  "tags": [
+    "Tomaten",
+    "Pasta",
+    "Käse",
+    "Ofengericht",
+    "Italienisch",
+    "Veggie"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "amount": 400,
+      "unit": "g",
+      "name": "gehackte Tomaten",
+      "note": "aus der Dose"
+    },
+    {
+      "amount": 1,
+      "name": "rote Zwiebel"
+    },
+    {
+      "amount": 3,
+      "name": "Knoblauchzehen"
+    },
+    {
+      "amount": 1,
+      "unit": "Handvoll",
+      "name": "Basilikum"
+    },
+    {
+      "amount": 1,
+      "unit": "EL",
+      "name": "Oregano"
+    },
+    {
+      "amount": 1,
+      "unit": "TL",
+      "name": "brauner Zucker"
+    },
+    {
+      "amount": 1,
+      "unit": "TL",
+      "name": "Salz"
+    },
+    {
+      "amount": 1,
+      "unit": "TL",
+      "name": "Paprikapulver"
+    },
+    {
+      "amount": 1,
+      "unit": "TL",
+      "name": "Majoran"
+    },
+    {
+      "amount": 1,
+      "unit": "TL",
+      "name": "Chili",
+      "note": "oder Piment d‘espelette"
+    },
+    {
+      "amount": 1,
+      "unit": "EL",
+      "name": "gehackte Petersilie"
+    },
+    {
+      "amount": 70,
+      "unit": "ml",
+      "name": "Olivenöl"
+    },
+    {
+      "amount": 100,
+      "unit": "g",
+      "name": "Kirschtomaten"
+    },
+    {
+      "amount": 2,
+      "unit": "TL",
+      "name": "grober Pfeffer"
+    },
+    {
+      "amount": 150,
+      "unit": "g",
+      "name": "Mozzarella"
+    },
+    {
+      "amount": 250,
+      "unit": "g",
+      "name": "Pasta"
+    }
+  ],
+  "steps": [
+    "Den Backofen auf 200 °C Umluft vorheizen. Tomaten in eine große Ofenform oder ein Blech geben. Zwiebel und Knoblauchzehen hacken und über die Tomaten geben. Gewürze und Kräuter ebenso hinzugeben. 50 ml Olivenöls dazugeben und alles grob vermengen. Die Kirschtomaten halbieren und oben auf legen, mit etwas Salz und Pfeffer bestreuen. Die Hälfte des Mozzarellas in kleine Stücke gezupft auf der Masse verteilen, leicht mit Olivenöl beträufeln. Im Backofen 20-25 Minuten backen. Nicht rühren.",
+    "Derweil die Pasta nach Packungsanweisung kochen. Etwa 200 ml des Pastawassers in eine Schale geben. Nach Ende der Backzeit das Pastawasser zu der Sauce geben und verrühren. Die Hälfte der Sauce in eine Schale geben. Die Pasta mit der restlichen Sauce vermengen und ziehen lassen.",
+    "Mit der restlichen Sauce und dem Mozzarella anrichten und nochmals leicht mit Olivenöl beträufeln. Mit frischem Basilikum und Pfeffer bestreuen und servieren."
+  ]
+}

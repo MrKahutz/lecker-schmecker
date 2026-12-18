@@ -117,11 +117,13 @@ export function PlannerView({
                   return (
                     <div key={entry.entryId} className="y-plan-entry">
                       <div className="y-plan-entry-top">
-                        <img
-                          className="y-plan-thumb"
-                          src={resolveAsset(recipe.image)}
-                          alt=""
-                        />
+                        {recipe.image && (
+                          <img
+                            className="y-plan-thumb"
+                            src={resolveAsset(recipe.image)}
+                            alt=""
+                          />
+                        )}
                         <button
                           type="button"
                           className="y-plan-title"
@@ -223,7 +225,7 @@ export function PlannerView({
                     setPickerDay(null);
                   }}
                 >
-                  <img className="y-list-thumb" src={resolveAsset(r.image)} alt="" />
+                  {r.image && <img className="y-list-thumb" src={resolveAsset(r.image)} alt="" />}
                   <div style={{ flex: 1 }}>
                     <div style={{ fontWeight: 500, fontSize: '0.92rem' }}>{r.title}</div>
                     <div className="y-tag-quiet">

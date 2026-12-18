@@ -1,0 +1,64 @@
+{
+  "id": "eisenbahner-schnitten",
+  "world": "yummy",
+  "title": "Eisenbahner-Schnitten",
+  "subtitle": "Mürbeteigstreifen mit saftigem Marzipan-Makronen-Rand und fruchtigem rotem Johannisbeergelee",
+  "category": "Plätzchen",
+  "prepMinutes": 40,
+  "cookMinutes": 17,
+  "servings": 40,
+  "servingsLabel": "Stück",
+  "image": "images/yummy/eisenbahner-schnitten.jpg",
+  "aiGeneratedImage": false,
+  "sourceNote": "Gittis Backmagazin",
+  "tags": [
+    "Marzipan",
+    "Weihnachten"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Mehl",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "name": "Puderzucker",
+      "amount": 200,
+      "unit": "g",
+      "note": "aufgeteilt in 130 g + 70 g"
+    },
+    {
+      "name": "Salz",
+      "amount": 2,
+      "unit": "Prisen"
+    },
+    {
+      "name": "Kalte Butter",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "name": "Eier",
+      "amount": 2,
+      "note": "Größe M"
+    },
+    {
+      "name": "Marzipanrohmasse",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "Rotes Johannisbeergelee",
+      "amount": 400,
+      "unit": "g",
+      "note": "ca."
+    }
+  ],
+  "steps": [
+    "Mehl, 130 g Puderzucker und Salz vermischen. Kalte Butter in Würfeln dazugeben. 1 Ei trennen, das Eiweiß beiseite stellen. Eigelb und ganzes Ei zum Mehl-Butter-Mix geben, alles zügig zu einem glatten Teig verkneten. Teig etwas flach drücken, in Frischhaltefolie gewickelt min. 30 Minuten kühlen.",
+    "Für die Makronenmasse Marzipan mit einer Haushaltsreibe grob raspeln. 70 g Puderzucker und Eiweiß dazugeben, Mix mit den Rührbesen des Handrührgeräts glatt rühren. Makronenmasse in einen Spritzbeutel mit Sterntülle (Ø ca. 8 mm) füllen und beiseitestellen.",
+    "Ofen auf 180 Grad (Umluft: 160 Grad) heizen. Bleche mit Backpapier belegen. Teig auf einer bemehlten Arbeitsfläche 5 mm dünn ausrollen. Teig in ca. 5 cm breite Streifen schneiden. Streifen mit etwas Abstand zueinander auf die Bleche legen. Mit der Makronenmasse rundum einen schmalen Rand auf die Teigstreifen spritzen. Teigstreifen im unteren Drittel des Ofens 15-17 Minuten backen. Die Streifen herausnehmen und auf einem Kuchengitter auskühlen lassen.",
+    "Konfitüre in einem kleinen Topf aufkochen, noch heiß auf die Teigstreifen innerhalb des Makronenrands streichen. Komplett auskühlen lassen. Keksstreifen mit einem scharfen Messer schräg in ca. 2 cm breite Stücke schneiden."
+  ]
+}

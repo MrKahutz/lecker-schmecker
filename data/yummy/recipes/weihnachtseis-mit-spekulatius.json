@@ -1,0 +1,53 @@
+{
+  "id": "weihnachtseis-mit-spekulatius",
+  "world": "yummy",
+  "title": "Weihnachtseis mit Spekulatius",
+  "subtitle": "Würzig-cremiges Eis mit fein zerbröselten Gewürzspekulatius",
+  "category": "Eis",
+  "prepMinutes": 10,
+  "cookMinutes": 35,
+  "servings": 4,
+  "sourceUrl": "https://www.springlane.de/magazin/rezeptideen/cremiges-weihnachtseis-mit-spekulatius/",
+  "tags": [
+    "Spekulatius",
+    "Eismaschine",
+    "Weihnachten"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Gewürzspekulatius",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "name": "Milch",
+      "amount": 125,
+      "unit": "ml"
+    },
+    {
+      "name": "Sahne",
+      "amount": 350,
+      "unit": "ml"
+    },
+    {
+      "name": "brauner Zucker",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "name": "Ei",
+      "amount": 1
+    },
+    {
+      "name": "Vanillezucker",
+      "amount": 1,
+      "unit": "Päckchen"
+    }
+  ],
+  "steps": [
+    "Spekulatius ganz fein zerbröseln.",
+    "Milch, Sahne, Zucker, Vanillezucker und Ei mit einem Stabmixer verrühren. Spekulatiusbrösel unterrühren.",
+    "Eismasse in die Eismaschine geben und 30-40 Minuten gefrieren lassen."
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "haselnuss-nougat-hoernchen",
+  "world": "yummy",
+  "title": "Haselnuss-Nougat-Hörnchen",
+  "subtitle": "Zarte Frischkäse-Plätzchen mit Zimt-Nuss-Kruste und schmelzendem Nougat-Kern",
+  "category": "Plätzchen",
+  "prepMinutes": 30,
+  "cookMinutes": 10,
+  "servings": 2,
+  "image": "images/yummy/haselnuss-nougat-hoernchen.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://knusperstuebchen.net/2015/11/29/mit-dem-knusperstuebchen-und-tchibo-durch-den-advent-meine-lieblingsplaetzchen-werbung/",
+  "tags": [
+    "Haselnüsse",
+    "Nougat",
+    "Weihnachten"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Mehl",
+      "amount": 250,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Gemahlene Mandeln oder Haselnüsse",
+      "amount": 100,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Zucker",
+      "amount": 50,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Zimt",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Teig"
+    },
+    {
+      "name": "Butter",
+      "amount": 180,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Frischkäse",
+      "amount": 180,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Brauner Zucker",
+      "amount": 60,
+      "unit": "g",
+      "group": "Außerdem"
+    },
+    {
+      "name": "Weißer Zucker",
+      "amount": 60,
+      "unit": "g",
+      "group": "Außerdem"
+    },
+    {
+      "name": "Zimt",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Außerdem"
+    },
+    {
+      "name": "Weiche Butter",
+      "amount": 5,
+      "unit": "EL",
+      "group": "Außerdem"
+    },
+    {
+      "name": "Gemahlene Mandeln oder Haselnüsse",
+      "amount": 70,
+      "unit": "g",
+      "group": "Außerdem"
+    },
+    {
+      "name": "Nuss-Nougat",
+      "amount": 50,
+      "unit": "g",
+      "group": "Außerdem"
+    }
+  ],
+  "steps": [
+    "Zutaten für den Teig in eine Schüssel geben und verkneten, wenn er zu klebrig ist, etwas mehr Mehl hinzugeben. Teig in Frischhaltefolie wickeln und 2h oder über Nacht kühlen.",
+    "Teig in vier Teile teilen, Stücke zu Bällchen formen.",
+    "Zucker, Nüsse und Zimt mischen.",
+    "Etwa 2-3 EL der Nussmasse auf eine Arbeitsfläche geben. Ein Stück Teig leicht platt drücken, eine Seite mit 1 EL Butter einreiben, Teig mit der gebutterten Seite nach unten in Mitte der Nussmasse legen und rund ausrollen. Andere Seite des Teigs mit Butter einreiben, Teig umdrehen und wieder in die Nussmasse legen, erneut etwas ausrollen. Der gesamte Teig sollte mit der Nussmasse von beiden Seiten belegt sein.",
+    "Nougat in winzige Stücke schneiden.",
+    "Teig wie eine Pizza in 8 oder 12 Stücke schneiden, auf das obere Ende ein Stückchen Nougat legen, Ecken über das Nougat legen und Teig zu einem Hörnchen einrollen.",
+    "Wenn alle Hörnchen gerollt sind, restliche Zucker-Zimt-Mischung über die Hörnchen streuen.",
+    "Im Ofen bei 180°C Umluft ca. 10 Minuten backen, komplett auskühlen lassen und erst dann in Plätzchendosen füllen."
+  ],
+  "tips": "Die Teigmenge ergibt ca. 2 Backbleche (32–48 Hörnchen)."
+}

@@ -1,0 +1,47 @@
+{
+  "id": "schokoladeneis",
+  "world": "yummy",
+  "title": "Schokoladeneis",
+  "subtitle": "Cremiges Schokoladeneis aus Zartbitterschokolade, Sahne und Eigelb",
+  "category": "Eis",
+  "prepMinutes": 15,
+  "cookMinutes": 45,
+  "servings": 6,
+  "sourceUrl": "https://www.springlane.de/magazin/rezeptideen/schokoladeneis/",
+  "tags": [
+    "Schokolade",
+    "Eismaschine"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Zartbitterschokolade",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "name": "Vollmilch",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "name": "Schlagsahne",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "name": "Zucker",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "name": "Eigelb",
+      "amount": 6
+    }
+  ],
+  "steps": [
+    "Milch erwärmen. Schokolade grob hacken und in der Milch schmelzen.",
+    "Eigelbe mit Zucker schaumig schlagen und 2 EL der Schokomilch untermengen. Masse nach und nach unter die heiße Schokomilch rühren. Unter Rühren auf 75 °C erhitzen, auf Zimmertemperatur auskühlen lassen.",
+    "Sahne unter die Eismasse rühren und auf Kühlschranktemperatur herunterkühlen lassen. In die Eismaschine geben und ca. 45 Minuten gefrieren lassen."
+  ]
+}

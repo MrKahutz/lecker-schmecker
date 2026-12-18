@@ -113,11 +113,13 @@ export function GittiRecipeDetail({
       </div>
 
       <header className="gitti-detail-hero">
-        <img
-          className="gitti-detail-photo"
-          src={resolveAsset(recipe.image)}
-          alt={recipe.title}
-        />
+        {recipe.image && (
+          <img
+            className="gitti-detail-photo"
+            src={resolveAsset(recipe.image)}
+            alt={recipe.title}
+          />
+        )}
 
         <div>
           <p className="gitti-eyebrow">{recipe.category}</p>

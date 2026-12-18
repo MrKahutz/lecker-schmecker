@@ -1,0 +1,86 @@
+{
+  "id": "blaubeer-pancake-eis",
+  "title": "Blaubeer-Pancake-Eis",
+  "world": "yummy",
+  "subtitle": "Cremiges Ahornsirup-Vanille-Eis mit fruchtigem Blaubeer-Swirl",
+  "category": "Eis",
+  "prepMinutes": 25,
+  "cookMinutes": 70,
+  "servings": 8,
+  "sourceUrl": "https://www.springlane.de/magazin/rezeptideen/blaubeer-pancake-eis/",
+  "tags": [
+    "Blaubeeren",
+    "Eismaschine"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Milch",
+      "amount": 300,
+      "unit": "ml",
+      "group": "Für das Eis"
+    },
+    {
+      "name": "Sahne",
+      "amount": 300,
+      "unit": "ml",
+      "group": "Für das Eis"
+    },
+    {
+      "name": "Eigelb",
+      "amount": 4,
+      "group": "Für das Eis"
+    },
+    {
+      "name": "Ahornsirup",
+      "amount": 170,
+      "unit": "ml",
+      "group": "Für das Eis"
+    },
+    {
+      "name": "Zucker",
+      "amount": 50,
+      "unit": "g",
+      "group": "Für das Eis"
+    },
+    {
+      "name": "Butter-Vanille Aroma",
+      "amount": 4,
+      "unit": "ml",
+      "group": "Für das Eis"
+    },
+    {
+      "name": "Salz",
+      "amount": 0.5,
+      "unit": "TL",
+      "group": "Für das Eis"
+    },
+    {
+      "name": "Blaubeeren",
+      "amount": 125,
+      "unit": "g",
+      "group": "Für den Blaubeer-Swirl"
+    },
+    {
+      "name": "Zucker",
+      "amount": 50,
+      "unit": "g",
+      "group": "Für den Blaubeer-Swirl"
+    },
+    {
+      "name": "Zitronensaft",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Für den Blaubeer-Swirl"
+    }
+  ],
+  "steps": [
+    "Für die Eismasse Milch, Ahornsirup und Zucker bei mittlerer Hitze unter stetigem Rühren auf ca. 75 °C erhitzen.",
+    "Eigelbe in einer Schüssel verquirlen und leicht schaumig schlagen. Zum Temperieren nach und nach 6 EL der warmen Milch-Zucker-Mischung unter die Eigelbe rühren. Eiermasse anschließend unter Rühren zur restlichen Milch-Zucker-Mischung geben. Weiter rühren und alles bei mittlerer Hitze erneut auf ca. 75 °C erwärmen, dabei nicht kochen lassen.",
+    "Masse so lange weiter rühren und erwärmen, bis sie andickt. Dann langsam Sahne, Butter-Vanille Aroma und Salz unterrühren, von der Hitze nehmen und auskühlen lassen. Eismasse in eine Eismaschine füllen und ca. 1 Stunde gefrieren lassen.",
+    "Für den Blaubeer-Swirl Beeren waschen und mit Zucker und Zitronensaft in einem kleinen Topf bei mittlerer Hitze aufkochen. Kurz köcheln lassen, bis sie beginnen ihren Saft zu verlieren. Von der Hitze nehmen und auskühlen lassen.",
+    "Die Hälfte der gefrorenen Eismasse in einen Aufbewahrungsbehälter füllen. Die Hälfte der Blaubeer-Sauce ungleichmäßig darüber verteilen und mit restlicher Eismasse bedecken. 2 EL Sauce zum Garnieren beiseitestellen, restliche Sauce und Beeren über das Eis geben.",
+    "Einen Löffelstiel oder Holzspieß einige Male durch die Eismasse ziehen, sodass ein Swirl entsteht. Eis im Behälter für mindestens 12 Stunden einfrieren.",
+    "Vor dem Servieren Eis einige Minuten antauen lassen, zu Kugeln formen und in Eishörnchen mit restlicher Blaubeer-Sauce servieren."
+  ]
+}

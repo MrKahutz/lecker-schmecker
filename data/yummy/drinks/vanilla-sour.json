@@ -1,0 +1,54 @@
+{
+  "id": "vanilla-sour",
+  "title": "Vanilla Sour",
+  "category": "Cocktails",
+  "subtitle": "Samtiger Vodka-Sour mit feiner Vanille und frischer Limette",
+  "glass": "Coupette oder Tumbler (vorgekühlt)",
+  "garnish": "Vanille- oder Karamellsirup, kleine Limettenscheibe oder Minzblatt",
+  "sourceNote": "ChatGPT",
+  "tags": [
+    "Vanille",
+    "Vodka",
+    "Cremig & Dessert"
+  ],
+  "tasteProfile": [
+    "Süß-Sauer",
+    "Vanille",
+    "Samtig"
+  ],
+  "ingredients": [
+    {
+      "name": "Vodka",
+      "amount": "4 cl"
+    },
+    {
+      "name": "Monin Vanillesirup",
+      "amount": "2 cl"
+    },
+    {
+      "name": "Limettensaft",
+      "amount": "3 cl"
+    },
+    {
+      "name": "Eiweiß",
+      "amount": "1"
+    },
+    {
+      "name": "Eiswürfel"
+    },
+    {
+      "name": "Vanillesirup oder Karamellsirup (optional zur Deko)",
+      "amount": "1–2 Tropfen"
+    },
+    {
+      "name": "Kleine Limettenscheibe oder Minzblatt (optional zur Deko)"
+    }
+  ],
+  "steps": [
+    "Dry Shake – alle Zutaten ohne Eis ca. 10–15 Sekunden kräftig shaken, damit sich das Eiweiß schön aufschäumt.",
+    "Wet Shake – Eiswürfel zugeben, nochmal 10–15 Sekunden kräftig shaken, bis der Shaker außen kalt ist.",
+    "In ein vorgekühltes Glas (Coupette oder Tumbler, je nach Stil) abseihen – optional mit 1–2 Eiswürfeln im Glas, falls du ihn länger kühl halten willst.",
+    "Deko (optional): 1–2 Tropfen Vanillesirup oder Karamellsirup auf den Schaum geben, mit einem Zahnstocher leicht marmorieren und eine kleine Limettenscheibe oder ein Minzblatt obendrauf setzen."
+  ],
+  "tastingNotes": "Klassischer Sour mit weicher Eiweiß-Schaumkrone, süßer Vanillenote und frischem Limettensaft."
+}

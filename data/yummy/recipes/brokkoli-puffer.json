@@ -1,0 +1,151 @@
+{
+  "id": "brokkoli-puffer",
+  "world": "yummy",
+  "title": "Brokkoli-Puffer",
+  "subtitle": "Knusprige Brokkoli-Parmesan-Puffer mit Mandeln, serviert mit frischem Tomatenquark",
+  "category": "Hauptgericht",
+  "prepMinutes": 25,
+  "cookMinutes": 25,
+  "servings": 4,
+  "image": "images/yummy/brokkoli-puffer.jpg",
+  "aiGeneratedImage": false,
+  "sourceNote": "Cookidoo",
+  "tags": [
+    "Cookidoo",
+    "Brokkoli",
+    "Thermomix",
+    "Italienisch",
+    "Veggie"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "group": "Tomatenquark",
+      "name": "Tomaten",
+      "amount": 150,
+      "unit": "g",
+      "note": "halbiert, entkernt"
+    },
+    {
+      "group": "Tomatenquark",
+      "name": "Magerquark",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "group": "Tomatenquark",
+      "name": "Schmand",
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "group": "Tomatenquark",
+      "name": "Mineralwasser mit Kohlensäure",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "group": "Tomatenquark",
+      "name": "Schnittlauch",
+      "amount": 0.5,
+      "unit": "Bund",
+      "note": "in Röllchen"
+    },
+    {
+      "group": "Tomatenquark",
+      "name": "Salz",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "group": "Tomatenquark",
+      "name": "Pfeffer",
+      "amount": 2,
+      "unit": "Prisen"
+    },
+    {
+      "group": "Tomatenquark",
+      "name": "Kokosblütenzucker",
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "group": "Puffer",
+      "name": "Parmesan",
+      "amount": 30,
+      "unit": "g",
+      "note": "in Stücken"
+    },
+    {
+      "group": "Puffer",
+      "name": "Mandeln",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "group": "Puffer",
+      "name": "Zwiebel",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "halbiert"
+    },
+    {
+      "group": "Puffer",
+      "name": "Knoblauchzehe",
+      "amount": 1,
+      "unit": "Stück"
+    },
+    {
+      "group": "Puffer",
+      "name": "Brokkoli",
+      "amount": 300,
+      "unit": "g",
+      "note": "in Stücken"
+    },
+    {
+      "group": "Puffer",
+      "name": "Wasser",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "group": "Puffer",
+      "name": "Salz",
+      "amount": 1.75,
+      "unit": "TL",
+      "note": "aufgeteilt in ¼ TL + 1 TL + ½ TL"
+    },
+    {
+      "group": "Puffer",
+      "name": "Pfeffer",
+      "amount": 4,
+      "unit": "Prisen",
+      "note": "aufgeteilt in 2 Prisen + 2 Prisen"
+    },
+    {
+      "group": "Puffer",
+      "name": "Eier (Kl. M)",
+      "amount": 3,
+      "unit": "Stück"
+    },
+    {
+      "group": "Puffer",
+      "name": "Olivenöl",
+      "amount": 2,
+      "unit": "EL",
+      "note": "zum Braten"
+    }
+  ],
+  "steps": [
+    "Parmesan und Mandeln in den Mixtopf geben, 5 Sek./Stufe 10 zerkleinern und umfüllen.",
+    "Tomaten in den Mixtopf geben und 3 Sek./Stufe 5 zerkleinern.",
+    "Quark, Schmand, Mineralwasser, Schnittlauch, ½ TL Salz, 2 Prisen Pfeffer und Kokosblütenzucker zugeben, 15 Sek./Stufe 2,5 verrühren und in eine kleine Servierschüssel umfüllen. Mixtopf ausspülen.",
+    "Zwiebel und Knoblauch in den Mixtopf geben und 7 Sek./Stufe 5 zerkleinern.",
+    "Brokkoli zugeben und 6 Sek./Stufe 5 zerkleinern. Brokkoli-Zwiebel-Mischung in den Varoma-Behälter geben, mit ¼ TL Salz und 2 Prisen Pfeffer würzen und Varoma verschließen.",
+    "300 g Wasser und 1 TL Salz in den Mixtopf geben, Varoma aufsetzen und 10 Min./Varoma/Stufe 1 garen.",
+    "Varoma absetzen, Brokkoli-Zwiebel-Mischung ausdampfen und etwa 15 Minuten abkühlen lassen. Mixtopf leeren und kalt ausspülen.",
+    "Rühraufsatz einsetzen. Eier und Parmesan-Mandel-Mischung in den Mixtopf geben und 30 Sek./Stufe 3,5 verrühren.",
+    "Abgekühlte Brokkoli-Zwiebel-Mischung, ½ TL Salz und 2 Prisen Pfeffer zugeben, 15 Sek./Linkslauf/Stufe 3 vermischen und 2 Minuten ruhen lassen. Rühraufsatz entfernen.",
+    "2 EL Olivenöl in einer Pfanne auf mittlerer Stufe erhitzen. Je Puffer 1–2 EL Teig hineingeben und 3–4 Puffer gleichzeitig je 2–3 Minuten pro Seite goldbraun braten. Auf Küchenpapier abtropfen lassen und mit dem Tomatenquark servieren."
+  ]
+}

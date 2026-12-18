@@ -1,0 +1,95 @@
+{
+  "id": "moehren-kohlrabi-topf",
+  "world": "yummy",
+  "title": "Möhren-Kohlrabi-Topf",
+  "subtitle": "Cremiger Gemüseeintopf mit Kohlrabi, Möhren, Kartoffeln und Brühwürstchen",
+  "category": "Hauptgericht",
+  "prepMinutes": 15,
+  "cookMinutes": 40,
+  "servings": 4,
+  "sourceNote": "Cookidoo",
+  "tags": [
+    "Cookidoo",
+    "Karotten",
+    "Kartoffeln",
+    "Kohlrabi",
+    "Thermomix",
+    "Vegan"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "amount": 0.5,
+      "unit": "Bund",
+      "name": "Petersilie",
+      "note": "abgezupft"
+    },
+    {
+      "amount": 1,
+      "name": "Zwiebel",
+      "note": "halbiert"
+    },
+    {
+      "amount": 10,
+      "unit": "g",
+      "name": "Öl"
+    },
+    {
+      "amount": 300,
+      "unit": "g",
+      "name": "Kohlrabi",
+      "note": "in Stücken (2–3 cm)"
+    },
+    {
+      "amount": 250,
+      "unit": "g",
+      "name": "Möhren",
+      "note": "in Stücken (2–3 cm)"
+    },
+    {
+      "amount": 500,
+      "unit": "g",
+      "name": "Kartoffeln",
+      "note": "in Stücken (2–3 cm)"
+    },
+    {
+      "amount": 800,
+      "unit": "g",
+      "name": "Wasser"
+    },
+    {
+      "amount": 2,
+      "unit": "TL",
+      "name": "Gewürzpaste für Gemüsebrühe"
+    },
+    {
+      "amount": 1,
+      "unit": "TL",
+      "name": "Salz"
+    },
+    {
+      "amount": 4,
+      "name": "Brühwürstchen",
+      "note": "in Scheiben (ca. 1 cm)"
+    },
+    {
+      "name": "Pfeffer",
+      "note": "zum Abschmecken"
+    },
+    {
+      "amount": 200,
+      "unit": "g",
+      "name": "Schmelzkäse"
+    }
+  ],
+  "steps": [
+    "Petersilie in den Mixtopf geben, 2 Sek./Stufe 8 zerkleinern und umfüllen.",
+    "Zwiebel in den Mixtopf geben, 3 Sek./Stufe 5 zerkleinern und mit dem Spatel nach unten schieben.",
+    "10 g Öl zugeben und 3 Min./120 °C/Stufe 1 dünsten.",
+    "Kohlrabi, Möhren, Kartoffeln, Wasser, Gewürzpaste und 1 TL Salz zugeben und 30–35 Min./100 °C/Linkslauf/Stufe 1 garen.",
+    "Zerkleinerte Petersilie und Schmelzkäse zugeben, mit dem Spatel unterrühren, mit Pfeffer abschmecken und in eine große Servierschüssel füllen.",
+    "Brühwürstchenscheiben zugeben, 5 Minuten darin ziehen lassen und servieren."
+  ],
+  "image": "images/yummy/moehren-kohlrabi-topf.jpg",
+  "aiGeneratedImage": true
+}

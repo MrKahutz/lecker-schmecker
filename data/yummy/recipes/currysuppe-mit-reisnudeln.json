@@ -1,0 +1,137 @@
+{
+  "id": "currysuppe-mit-reisnudeln",
+  "world": "yummy",
+  "title": "Currysuppe mit Reisnudeln",
+  "subtitle": "Aromatische Kokos-Currysuppe mit buntem Gemüse, Brokkoli und feinen Reisnudeln",
+  "category": "Hauptgericht",
+  "prepMinutes": 20,
+  "cookMinutes": 25,
+  "servings": 4,
+  "image": "images/yummy/currysuppe-mit-reisnudeln.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://knusperstuebchen.net/2018/01/03/currysuppe/",
+  "tags": [
+    "Brokkoli",
+    "Curry",
+    "Karotten",
+    "Paprika",
+    "Reisnudeln",
+    "Asiatisch"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Pflanzenöl",
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "name": "Möhren",
+      "amount": 5,
+      "unit": "Stück",
+      "note": "4–6 Stück"
+    },
+    {
+      "name": "Paprika",
+      "amount": 2,
+      "unit": "Stück"
+    },
+    {
+      "name": "Lauch",
+      "amount": 1,
+      "unit": "Stange"
+    },
+    {
+      "name": "Zwiebeln",
+      "amount": 2,
+      "unit": "Stück"
+    },
+    {
+      "name": "Knoblauchzehen",
+      "amount": 2,
+      "unit": "Stück"
+    },
+    {
+      "name": "Scharfes Currypulver",
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "name": "Paprikapulver (edelsüß)",
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "name": "Chiliflocken",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Zitronengras, gemahlen",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Gemahlener Ingwer",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Pfeffer",
+      "amount": 1.5,
+      "unit": "TL",
+      "note": "1–2 TL"
+    },
+    {
+      "name": "Cayennepfeffer",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Ingwer",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Tomatenmark",
+      "amount": 1.5,
+      "unit": "EL",
+      "note": "1–2 EL"
+    },
+    {
+      "name": "Gemüsebrühe",
+      "amount": 800,
+      "unit": "ml"
+    },
+    {
+      "name": "Kokosmilch",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "name": "Brokkoli",
+      "amount": 400,
+      "unit": "g",
+      "note": "1 kleiner Kopf oder TK-Brokkoli"
+    },
+    {
+      "name": "Reisnudeln / Glasnudeln",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "name": "Petersilie und andere frische Kräuter",
+      "note": "nach Belieben"
+    },
+    {
+      "name": "Salz",
+      "note": "nach Belieben"
+    }
+  ],
+  "steps": [
+    "Brühe aufkochen und die Glasnudeln in der Brühe fünf Minuten ziehen lassen. Nudeln durch ein Sieb geben und die Brühe auffangen.",
+    "Derweil Gemüse in feine Streifen schneiden. Öl in einem großen Topf erhitzen und Zwiebel sowie Möhren- und Paprikastreifen und Lauch in das Öl geben, anschwitzen. Die Hälfte des Currypulvers hinzugeben und anrösten. Mit der Brühe ablöschen und die Masse 15 Minuten köcheln lassen. Einen Teil des Gemüses aus der Masse schöpfen und beiseite stellen, den Rest grob pürieren. Kokosmilch, Tomatenmark und Gewürze hinzugeben und köcheln lassen. Das Gemüse und den Brokkoli hinzugeben, 5 Minuten ziehen lassen. Zum Schluss die Nudeln in die Masse geben und mit Salz und Pfeffer nochmals abschmecken.",
+    "Mit frischen Kräutern servieren."
+  ],
+  "tips": "Wer Currypaste zu Hause hat, kann ein bis zwei Esslöffel Currypaste mit den restlichen Gewürzen hinzugeben."
+}

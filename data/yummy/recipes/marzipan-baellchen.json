@@ -1,0 +1,73 @@
+{
+  "id": "marzipan-baellchen",
+  "world": "yummy",
+  "title": "Marzipan-Bällchen",
+  "subtitle": "Saftige Marzipan-Kugeln mit karamellisierten Mandeln im knusprigen Mandelblättchen-Mantel",
+  "category": "Plätzchen",
+  "prepMinutes": 25,
+  "cookMinutes": 10,
+  "servings": 2,
+  "image": "images/yummy/marzipan-baellchen.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://knusperstuebchen.net/2015/11/29/mit-dem-knusperstuebchen-und-tchibo-durch-den-advent-meine-lieblingsplaetzchen-werbung/",
+  "tags": [
+    "Mandeln",
+    "Marzipan",
+    "Weihnachten"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Marzipan",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Butter",
+      "amount": 80,
+      "unit": "g",
+      "note": "für den Teig"
+    },
+    {
+      "name": "Mehl",
+      "amount": 160,
+      "unit": "g"
+    },
+    {
+      "name": "Zucker",
+      "amount": 100,
+      "unit": "g",
+      "note": "für den Teig"
+    },
+    {
+      "name": "Gehackte Mandeln",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Butter",
+      "amount": 1,
+      "unit": "TL",
+      "note": "zum Karamellisieren"
+    },
+    {
+      "name": "Zucker",
+      "amount": 2,
+      "unit": "EL",
+      "note": "zum Karamellisieren"
+    },
+    {
+      "name": "Mandelblättchen",
+      "amount": 100,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Zunächst 2 EL Zucker gemeinsam mit 1 TL Butter in einer Pfanne schmelzen. Die gehackten Mandeln hinzugeben und leicht anrösten, sie sollten von allen Seiten mit Karamell überzogen sein.",
+    "Alle Zutaten sowie die karamellisierten Mandeln in eine Schüssel geben und zu einer krümeligen Masse verrühren, evtl. mehr Mehl hinzugeben.",
+    "Den gesamten Teig zu einer langen Rolle kneten und in Frischhaltefolie gewickelt für 1 Stunde in den Kühlschrank legen.",
+    "Nun mit einem scharfen Messer den Teig in 1 cm dicke Scheiben schneiden, jeweils zu einer Kugel rollen.",
+    "Kugel in den Mandelblättchen wälzen bis die Kugel komplett mit Mandelblättchen belegt ist, evtl. noch einmal zusammenrollen, sodass die Mandelblättchen gut halten.",
+    "Bei 200°C Umluft für ca. 8-10 Minuten (je nach Größe) goldbraun backen, Teig ist noch weich, aus dem Ofen nehmen und zunächst komplett auskühlen lassen."
+  ]
+}

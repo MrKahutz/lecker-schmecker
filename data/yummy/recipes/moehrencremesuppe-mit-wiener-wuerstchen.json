@@ -1,0 +1,85 @@
+{
+  "id": "moehrencremesuppe-mit-wiener-wuerstchen",
+  "world": "yummy",
+  "title": "Möhrencremesuppe mit Wiener Würstchen",
+  "subtitle": "Cremige Möhrensuppe mit Knollensellerie, Schmelzkäse, Erbsen und Wiener Würstchen",
+  "category": "Suppe",
+  "prepMinutes": 10,
+  "cookMinutes": 20,
+  "servings": 6,
+  "sourceNote": "Cookidoo",
+  "tags": [
+    "Cookidoo",
+    "Karotten",
+    "Thermomix",
+    "Schnell"
+  ],
+  "veggie": false,
+  "ingredients": [
+    {
+      "name": "Möhren",
+      "amount": 450,
+      "unit": "g",
+      "note": "in Stücken"
+    },
+    {
+      "name": "Knollensellerie",
+      "amount": 50,
+      "unit": "g",
+      "note": "in Stücken"
+    },
+    {
+      "name": "Wasser",
+      "amount": 1000,
+      "unit": "g"
+    },
+    {
+      "name": "Gewürzpaste für Gemüsebrühe",
+      "amount": 1,
+      "unit": "gehäufter TL",
+      "note": "oder 1 Brühwürfel für 0,5 l"
+    },
+    {
+      "name": "Speisestärke",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "name": "Salz",
+      "amount": 1.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Pfeffer",
+      "amount": 0.25,
+      "unit": "TL"
+    },
+    {
+      "name": "Erbsen",
+      "amount": 250,
+      "unit": "g",
+      "note": "TK oder frisch"
+    },
+    {
+      "name": "Wiener Würstchen",
+      "amount": 6
+    },
+    {
+      "name": "Schmelzkäse",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Cayennepfeffer",
+      "amount": 2,
+      "unit": "Prisen"
+    }
+  ],
+  "steps": [
+    "Möhren und Knollensellerie in den Mixtopf geben und 5 Sek./Stufe 5 zerkleinern.",
+    "Wasser, Gewürzpaste, Speisestärke, Salz und Pfeffer zugeben und 10 Min./100 °C/Stufe 1 vorgaren.",
+    "Varoma-Behälter mit eingesetztem Einlegeboden aufsetzen, Erbsen einwiegen, Würstchen darauflegen, Varoma verschließen und 10 Min./Varoma/Stufe 1 garen.",
+    "Varoma abnehmen und zur Seite stellen. Schmelzkäse und Cayennepfeffer in den Mixtopf geben und 25 Sek./Stufe 5–8 schrittweise ansteigend pürieren.",
+    "Suppe abschmecken, auf 6 Teller verteilen, mit den gegarten Erbsen toppen, Würstchen dazugeben und sofort heiß servieren."
+  ]
+}

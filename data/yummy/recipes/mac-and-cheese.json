@@ -1,0 +1,123 @@
+{
+  "id": "mac-and-cheese",
+  "world": "yummy",
+  "title": "Mac and Cheese",
+  "subtitle": "Cremig überbackene Hörnchennudeln mit Parmesan, Cheddar, Emmentaler und knuspriger Paniermehl-Kruste",
+  "category": "Hauptgericht",
+  "prepMinutes": 15,
+  "cookMinutes": 45,
+  "servings": 6,
+  "bakingPan": {
+    "type": "round",
+    "sizeA": 30,
+    "label": "Auflaufform Ø 30 cm"
+  },
+  "sourceNote": "Cookidoo",
+  "tags": [
+    "Pasta",
+    "Cookidoo",
+    "Thermomix",
+    "Ofengericht",
+    "Italienisch",
+    "Veggie"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Hörnchennudeln",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "name": "Wasser",
+      "note": "zum Kochen"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "TL",
+      "note": "und etwas mehr zum Kochen"
+    },
+    {
+      "name": "Parmesan",
+      "amount": 100,
+      "unit": "g",
+      "note": "in Stücken"
+    },
+    {
+      "name": "Cheddar",
+      "amount": 200,
+      "unit": "g",
+      "note": "in Stücken"
+    },
+    {
+      "name": "Emmentaler",
+      "amount": 200,
+      "unit": "g",
+      "note": "in Stücken"
+    },
+    {
+      "name": "Butter",
+      "amount": 90,
+      "unit": "g",
+      "note": "davon 40 g in kleinen Flöckchen (ca. 1 cm)"
+    },
+    {
+      "name": "Mehl",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "Milch",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "Sahne",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "Gewürzpaste für Gemüsebrühe",
+      "amount": 1,
+      "unit": "TL",
+      "note": "gehäuft (oder 1 Würfel Gemüsebrühe für 0,5 l)"
+    },
+    {
+      "name": "Senf",
+      "amount": 1.5,
+      "unit": "TL",
+      "note": "mittelscharf"
+    },
+    {
+      "name": "Pfeffer",
+      "amount": 0.75,
+      "unit": "TL"
+    },
+    {
+      "name": "Muskat",
+      "amount": 2,
+      "unit": "Prisen"
+    },
+    {
+      "name": "Paniermehl",
+      "amount": 22.5,
+      "unit": "g",
+      "note": "20–25 g, nach Geschmack"
+    }
+  ],
+  "steps": [
+    "Nudeln in einem Topf auf dem Herd in reichlich Salzwasser nach Packungsangabe bissfest garen. In dieser Zeit mit dem Rezept fortfahren.",
+    "Backofen auf 180 °C vorheizen.",
+    "Parmesan in den Mixtopf geben, 5 Sek./Stufe 10 zerkleinern und in eine Auflaufform (Ø 30 cm) umfüllen.",
+    "Cheddar in den Mixtopf geben, 6 Sek./Stufe 8 zerkleinern und mit in die Auflaufform geben.",
+    "Emmentaler in den Mixtopf geben, 6 Sek./Stufe 8 zerkleinern und ebenfalls in die Auflaufform geben. Mixtopf spülen.",
+    "50 g Butter in den Mixtopf geben und 2 Min./100 °C/Stufe 1 schmelzen.",
+    "50 g Mehl zugeben und 2 Min./100 °C/Stufe 1 anschwitzen.",
+    "Milch, Sahne, Gewürzpaste, Senf, 1 TL Salz, Pfeffer und Muskat zugeben und 6 Min./100 °C/Stufe 3 aufkochen.",
+    "Gekochte Nudeln in den Varoma-Behälter abgießen, sofort mit der heißen Sauce zum Käse in die Auflaufform geben und alles vermischen, sodass der Käse schmilzt.",
+    "Mac and Cheese mit Paniermehl bestreuen, die 40 g Butterflöckchen daraufsetzen, ca. 35 Minuten bei 180 °C goldgelb backen und sofort servieren."
+  ],
+  "image": "images/yummy/mac-and-cheese.jpg",
+  "aiGeneratedImage": true
+}

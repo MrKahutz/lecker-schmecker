@@ -1,0 +1,82 @@
+{
+  "id": "toffee-apfel-quark-dessert-mit-spekulatius-streusel",
+  "world": "yummy",
+  "title": "Toffee-Apfel-Quark-Dessert mit Spekulatius-Streusel",
+  "subtitle": "Winterliches Schichtdessert im Glas mit Karamelläpfeln, Quarkcreme und Spekulatius",
+  "category": "Dessert",
+  "prepMinutes": 25,
+  "cookMinutes": 15,
+  "servings": 6,
+  "image": "images/yummy/toffee-apfel-quark-dessert-mit-spekulatius-streusel.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://knusperstuebchen.net/2018/12/15/toffee-apfel-quark-dessert-mit-spekulatius-streusel/",
+  "tags": [
+    "Äpfel",
+    "Quark",
+    "Spekulatius",
+    "Weihnachten"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Spekulatius",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "Butter",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Äpfel",
+      "amount": 3
+    },
+    {
+      "name": "Brauner Zucker",
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "name": "Sahne",
+      "amount": 350,
+      "unit": "ml"
+    },
+    {
+      "name": "Sahnesteif",
+      "amount": 1,
+      "unit": "Pck."
+    },
+    {
+      "name": "Speisestärke",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Zucker",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "name": "Quark",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "name": "Spekulatiusgewürz",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Orange",
+      "amount": 0.5,
+      "note": "Abrieb"
+    }
+  ],
+  "steps": [
+    "Zunächst die Spekulatius grob pürieren. 60 g Butter schmelzen und mit den Spekulatius verrühren. Masse auf die Gläser verteilen und kalt stellen.",
+    "Äpfel schälen, in kleine Würfel schneiden und in einen Topf gemeinsam mit dem braunen Zucker geben. Erhitzen bis die Masse leicht karamellisiert, Butter und 100 ml Sahne hinzugeben und auf mittlerer Stufe 10 Minuten köcheln lassen. Speisestärke mit etwas Wasser anrühren. Die Masse nochmal aufkochen, die Speisestärke einrühren und köcheln lassen bis die Masse eindickt.",
+    "Für die Creme 250 ml Sahne mit Zucker und Sahnesteif steif schlagen. Quark einrühren und mit Spekulatiusgewürz und Orangenabrieb abschmecken.",
+    "Creme in einen Spritzbeutel mit großer Sterntülle geben und auf die Spekulatius-Streusel geben, dann etwas Apfelmasse auf die Creme geben und nochmals etwas Creme on top. Zum Schluss nach Belieben mit zerkrümelten Spekulatius verzieren. Sollte Apfelmasse übrig bleiben, in einer Schale dazu servieren."
+  ]
+}

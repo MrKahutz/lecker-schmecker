@@ -1,0 +1,43 @@
+{
+  "id": "spanish-coffee",
+  "title": "Spanish Coffee",
+  "category": "Cocktails",
+  "subtitle": "Aromatischer Kaffee-Drink mit Licor 43, Baileys und Espresso",
+  "sourceNote": "Google Gemini",
+  "tags": [
+    "Baileys",
+    "Kaffee",
+    "Licor43",
+    "Cremig & Dessert"
+  ],
+  "tasteProfile": [
+    "Kaffee",
+    "Cremig",
+    "Vanille"
+  ],
+  "ingredients": [
+    {
+      "name": "Licor 43",
+      "amount": "2 cl"
+    },
+    {
+      "name": "Baileys",
+      "amount": "2 cl"
+    },
+    {
+      "name": "Frischer Espresso (heiß oder kalt)",
+      "amount": "1"
+    },
+    {
+      "name": "Eiswürfel (für die kalte Variante)"
+    },
+    {
+      "name": "Milchschaum (optional für die heiße Variante)"
+    }
+  ],
+  "steps": [
+    "Variante Kalt: Licor 43, Baileys und Espresso mit Eis schütteln (Espresso-Martini-Variante).",
+    "Variante Heiß: Licor 43 ins Glas geben, heißen Espresso daraufgießen und Baileys oder Milchschaum oben draufgeben."
+  ],
+  "tastingNotes": "Vielseitiger Kaffee-Cocktail – kalt geschüttelt als cremige Espresso-Martini-Variante oder heiß geschichtet mit Licor 43 und Baileys."
+}

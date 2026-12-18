@@ -1,0 +1,178 @@
+{
+  "id": "hasselback-bowl-mit-roter-beete-und-kartoffeln",
+  "world": "yummy",
+  "title": "Hasselback-Bowl mit roter Beete und Kartoffeln",
+  "subtitle": "Fächer-Kartoffeln und rote Beete aus dem Ofen auf knackigem Salat mit Senf-Ahornsirup-Dressing und Burrata",
+  "category": "Hauptgericht",
+  "prepMinutes": 20,
+  "cookMinutes": 35,
+  "servings": 4,
+  "image": "images/yummy/hasselback-bowl-mit-roter-beete-und-kartoffeln.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://knusperstuebchen.net/2021/01/27/hasselback-bowl-mit-roter-beete-und-kartoffeln/",
+  "tags": [
+    "Kartoffeln",
+    "Rote Bete",
+    "Knoblauch",
+    "Ofengericht",
+    "Italienisch",
+    "Veggie"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Rote Beete-Knollen",
+      "amount": 4.5,
+      "unit": "Stück",
+      "note": "4–5 Stück je nach Größe",
+      "group": "Gemüse"
+    },
+    {
+      "name": "Kartoffeln",
+      "amount": 5.5,
+      "unit": "Stück",
+      "note": "5–6 Stück",
+      "group": "Gemüse"
+    },
+    {
+      "name": "Rote Zwiebel",
+      "amount": 1,
+      "unit": "Stück",
+      "group": "Gemüse"
+    },
+    {
+      "name": "Knoblauch",
+      "amount": 4,
+      "unit": "Zehen",
+      "group": "Gemüse"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 50,
+      "unit": "g",
+      "group": "Gemüse"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "TL",
+      "group": "Gemüse"
+    },
+    {
+      "name": "Pfeffer",
+      "amount": 1,
+      "unit": "TL",
+      "group": "Gemüse"
+    },
+    {
+      "name": "Rosmarin",
+      "amount": 1,
+      "unit": "TL",
+      "group": "Gemüse"
+    },
+    {
+      "name": "Thymian",
+      "amount": 1,
+      "unit": "TL",
+      "group": "Gemüse"
+    },
+    {
+      "name": "Chiliflocken",
+      "amount": 1,
+      "unit": "TL",
+      "group": "Gemüse"
+    },
+    {
+      "name": "Parmesan",
+      "amount": 50,
+      "unit": "g",
+      "note": "nach Belieben",
+      "group": "Gemüse"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 60,
+      "unit": "ml",
+      "group": "Dressing"
+    },
+    {
+      "name": "Apfelessig",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Dressing"
+    },
+    {
+      "name": "Tomatenmark",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Dressing"
+    },
+    {
+      "name": "Senf",
+      "amount": 2,
+      "unit": "EL",
+      "group": "Dressing"
+    },
+    {
+      "name": "Ahornsirup",
+      "amount": 1.5,
+      "unit": "EL",
+      "note": "1–2 EL",
+      "group": "Dressing"
+    },
+    {
+      "name": "Thymian",
+      "amount": 1,
+      "unit": "TL",
+      "group": "Dressing"
+    },
+    {
+      "name": "Rosmarin",
+      "amount": 1,
+      "unit": "TL",
+      "group": "Dressing"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "TL",
+      "group": "Dressing"
+    },
+    {
+      "name": "Chiliflocken",
+      "amount": 1,
+      "unit": "TL",
+      "group": "Dressing"
+    },
+    {
+      "name": "Frischer Spinat",
+      "amount": 100,
+      "unit": "g",
+      "group": "Bowl"
+    },
+    {
+      "name": "Frischer Rucola",
+      "amount": 100,
+      "unit": "g",
+      "group": "Bowl"
+    },
+    {
+      "name": "Gurke, Paprika, Kidneybohnen, Edamame",
+      "note": "nach Belieben",
+      "group": "Bowl"
+    },
+    {
+      "name": "Burrata oder Mozzarella",
+      "amount": 1,
+      "unit": "Stück",
+      "group": "Bowl"
+    }
+  ],
+  "steps": [
+    "Den Backofen auf 200 °C Umluft vorheizen. Rote Beete schälen und halbieren. Kartoffeln gut waschen. Auf ein Schneidebrett zwei Holzstäbe (Holzlöffel) parallel zueinander legen. Die Beete zwischen die beiden Holzstäbe legen und mit einem Messer wie einen Fächer einschneiden, aber nicht durchschneiden (bis zum Stiel des Holzstabs). Die Kartoffeln ebenso zwischen die Holzstäbe legen und einschneiden, nicht durchschneiden.",
+    "Olivenöl mit den Gewürzen mischen und die Beete sowie die Kartoffeln komplett einreiben. In eine Ofenform oder auf ein Blech legen. Die Zwiebel achteln und den Knoblauch andrücken, neben Beete und Kartoffeln platzieren.",
+    "Im Backofen bei 200 °C Umluft 25–35 Minuten (je nach Größe) weich backen. Mit Parmesan bestreuen und weitere 5 Minuten backen.",
+    "Derweil die Bowl vorbereiten. Salat waschen. Für das Dressing alle Zutaten vermengen. Die Hälfte des Dressings zum Salat geben und gut vermengen. Das restliche Dressing dazureichen.",
+    "Gurke waschen und mit einem Sparschäler in dünne Streifen schneiden. Paprika fein würfeln und alles nach Belieben anrichten. Den Mozzarella oder Burrata ebenso in den Salat geben. Zum Schluss das Ofengemüse dazugeben und sofort servieren."
+  ]
+}

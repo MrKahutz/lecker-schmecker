@@ -1,0 +1,138 @@
+{
+  "id": "asiatische-nudeln-mit-seidentofu-erdnuss-sauce-hackfleisch",
+  "world": "yummy",
+  "title": "Asiatische Nudeln mit Seidentofu-Erdnuss-Sauce & Hackfleisch",
+  "subtitle": "Würzige Hand-cut Noodles mit cremiger Seidentofu-Erdnuss-Sauce, gebratenem Hackfleisch und knackigem Gemüse",
+  "category": "Hauptgericht",
+  "prepMinutes": 15,
+  "cookMinutes": 15,
+  "servings": 3,
+  "sourceNote": "marrykotter",
+  "tags": [
+    "Asiatisch",
+    "Pasta",
+    "Schnell"
+  ],
+  "veggie": false,
+  "ingredients": [
+    {
+      "name": "(Geflügel-)Hackfleisch",
+      "amount": 400,
+      "unit": "g",
+      "group": "Für das Hackfleisch"
+    },
+    {
+      "name": "Knoblauchzehen",
+      "amount": 2,
+      "group": "Für das Hackfleisch"
+    },
+    {
+      "name": "Ingwer",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "daumengroß",
+      "group": "Für das Hackfleisch"
+    },
+    {
+      "name": "Sojasauce",
+      "amount": 2,
+      "unit": "EL",
+      "group": "Für das Hackfleisch"
+    },
+    {
+      "name": "Hoisin-Sauce",
+      "amount": 2,
+      "unit": "EL",
+      "group": "Für das Hackfleisch"
+    },
+    {
+      "name": "schwarzer Reisessig",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Für das Hackfleisch"
+    },
+    {
+      "name": "Öl zum Anbraten",
+      "note": "etwas",
+      "group": "Für das Hackfleisch"
+    },
+    {
+      "name": "Seidentofu",
+      "amount": 300,
+      "unit": "g",
+      "group": "Für die Seidentofu-Sauce"
+    },
+    {
+      "name": "Erdnussbutter",
+      "amount": 2,
+      "unit": "EL",
+      "group": "Für die Seidentofu-Sauce"
+    },
+    {
+      "name": "Sojasauce",
+      "amount": 2,
+      "unit": "EL",
+      "group": "Für die Seidentofu-Sauce"
+    },
+    {
+      "name": "Hoisin-Sauce",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Für die Seidentofu-Sauce"
+    },
+    {
+      "name": "Misopaste",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Für die Seidentofu-Sauce"
+    },
+    {
+      "name": "schwarzer Reisessig",
+      "amount": 2,
+      "unit": "TL",
+      "group": "Für die Seidentofu-Sauce"
+    },
+    {
+      "name": "Crispy Chili-Öl",
+      "amount": 1.5,
+      "unit": "TL",
+      "note": "1–2 TL",
+      "group": "Für die Seidentofu-Sauce"
+    },
+    {
+      "name": "brauner Zucker",
+      "amount": 0.5,
+      "unit": "TL",
+      "group": "Für die Seidentofu-Sauce"
+    },
+    {
+      "name": "Hand-cut Noodles",
+      "amount": 300,
+      "unit": "g",
+      "note": "aus dem Asiamarkt",
+      "group": "Nudeln & Toppings"
+    },
+    {
+      "name": "Gurke",
+      "amount": 1,
+      "group": "Nudeln & Toppings"
+    },
+    {
+      "name": "Karotten",
+      "amount": 2,
+      "group": "Nudeln & Toppings"
+    },
+    {
+      "name": "Frühlingszwiebeln",
+      "group": "Nudeln & Toppings"
+    }
+  ],
+  "steps": [
+    "Hackfleisch anbraten: Das Hackfleisch in etwas Öl anbraten, bis es Farbe bekommt. Knoblauch und Ingwer dazugeben und kurz mitbraten. Anschließend mit 2 EL Sojasauce, 1 EL Reisessig und 2 EL Hoisin-Sauce ablöschen.",
+    "Sauce pürieren: Seidentofu, Erdnussbutter, 2 EL Sojasauce, Misopaste, 1 EL Hoisin-Sauce, 2 TL Reisessig, braunen Zucker und Crispy Chili-Öl in einen Mixer geben und zu einer cremigen Sauce pürieren.",
+    "Beilagen & Nudeln vorbereiten: Die Nudeln nach Packungsanweisung bissfest kochen. Gurke und Karotten in feine Juliennestreifen schneiden, Frühlingszwiebeln in feine Ringe schneiden.",
+    "Anrichten: Die noch warmen Nudeln mit der cremigen Tofu-Sauce vermengen. Auf Tellern anrichten und mit dem gebratenen Hackfleisch, Gurken- und Karottenstreifen sowie Frühlingszwiebeln toppen."
+  ],
+  "image": "images/yummy/asiatische-nudeln-mit-seidentofu-erdnuss-sauce-hackfleisch.jpg",
+  "aiGeneratedImage": true
+}

@@ -1,0 +1,57 @@
+{
+  "id": "rahmstrudel",
+  "world": "yummy",
+  "title": "Rahmstrudel",
+  "subtitle": "Cremiger Quark-Rahmstrudel mit Sauerkirschen und Rosinen",
+  "category": "Backen",
+  "prepMinutes": 20,
+  "cookMinutes": 45,
+  "servings": 6,
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Quark",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "name": "Saure Sahne",
+      "amount": 1,
+      "unit": "Becher"
+    },
+    {
+      "name": "Butter",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "Zucker",
+      "amount": 160,
+      "unit": "g"
+    },
+    {
+      "name": "Eier",
+      "amount": 4,
+      "note": "getrennt"
+    },
+    {
+      "name": "Rosinen"
+    },
+    {
+      "name": "Zitronenschale"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "name": "Sauerkirschen"
+    }
+  ],
+  "steps": [
+    "Mit Milch übergießen"
+  ],
+  "tips": "Hinweis: Das Rezept ist in Notion bisher nur mit der Zutatenliste und einem kurzen Zubereitungshinweis hinterlegt.",
+  "tags": []
+}

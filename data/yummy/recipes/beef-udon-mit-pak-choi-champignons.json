@@ -1,0 +1,95 @@
+{
+  "id": "beef-udon-mit-pak-choi-champignons",
+  "world": "yummy",
+  "title": "Beef Udon mit Pak Choi & Champignons",
+  "subtitle": "Gebratene Udon-Nudeln mit Rinderhack, Pak Choi, Champignons und Sweet-Chili-Sojasauce",
+  "category": "Hauptgericht",
+  "prepMinutes": 10,
+  "cookMinutes": 15,
+  "servings": 2,
+  "sourceNote": "HelloFresh",
+  "tags": [
+    "Asiatisch",
+    "Pasta",
+    "Rindfleisch",
+    "Schnell",
+    "Vegan"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Bio-Rinderhackfleischzubereitung",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "Udon-Nudeln",
+      "amount": 440,
+      "unit": "g"
+    },
+    {
+      "name": "Pak Choi",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "Champignons",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "name": "Knoblauchzehen",
+      "amount": 2,
+      "unit": "Stück"
+    },
+    {
+      "name": "Sojasauce",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "name": "Sweet Chili Soße",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "name": "Sesamsamen",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "name": "Zwiebel",
+      "amount": 1,
+      "unit": "Stück"
+    },
+    {
+      "name": "Öl",
+      "amount": 1.5,
+      "unit": "EL"
+    },
+    {
+      "name": "Zucker",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Balsamicoessig",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Salz & Pfeffer",
+      "note": "nach Geschmack"
+    }
+  ],
+  "steps": [
+    "Strunk vom Pak Choi ca. 0,5 cm abschneiden und Pak Choi in 1 cm Streifen schneiden. Champignons in Scheiben schneiden und Zwiebel in feine Streifen schneiden.",
+    "In einer großen Pfanne 1,5 EL (3P: 2,25 EL | 4P: 3 EL) Öl erhitzen. Zwiebel, Champignons und Pak Choi darin 4–5 Minuten anbraten.",
+    "Eine zweite große Pfanne ohne Fettzugabe erhitzen und das Hackfleisch darin 4–5 Minuten krümelig anbraten.",
+    "Knoblauch zu dem Gemüse pressen und das Hackfleisch samt Fett ebenfalls in die Gemüsepfanne geben. Sojasauce, Sweet Chili Soße, 1 TL (3P: 1,5 TL | 4P: 2 TL) Zucker und 1 TL (3P: 1,5 TL | 4P: 2 TL) Balsamicoessig dazugeben und alles gut vermengen.",
+    "Udon-Nudeln in die Pfanne geben und ca. 2 Minuten mit erhitzen.",
+    "Beef Udon auf tiefe Teller verteilen und mit Sesamsamen garnieren."
+  ],
+  "image": "images/yummy/beef-udon-mit-pak-choi-champignons.jpg",
+  "aiGeneratedImage": true
+}

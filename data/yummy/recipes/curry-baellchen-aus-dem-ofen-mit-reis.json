@@ -1,0 +1,238 @@
+{
+  "id": "curry-baellchen-aus-dem-ofen-mit-reis",
+  "world": "yummy",
+  "title": "Curry-Bällchen aus dem Ofen mit Reis",
+  "subtitle": "Würzige Linsen- oder Hackfleischbällchen in cremiger Kokos-Currysauce aus dem Ofen mit Basmati-Reis",
+  "category": "Hauptgericht",
+  "prepMinutes": 25,
+  "cookMinutes": 25,
+  "servings": 4,
+  "image": "images/yummy/curry-baellchen-aus-dem-ofen-mit-reis.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://knusperstuebchen.net/2021/08/18/linsenbaellchen-in-currysauce-aus-dem-ofen-mit-reis/",
+  "tags": [
+    "Curry",
+    "Linsen",
+    "Ofengericht",
+    "Asiatisch"
+  ],
+  "veggie": false,
+  "ingredients": [
+    {
+      "group": "Für die Bällchen",
+      "name": "Rote Linsen",
+      "amount": 100,
+      "unit": "g",
+      "note": "getrocknet (für Veggie-Bällchen)"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Haferflocken",
+      "amount": 100,
+      "unit": "g",
+      "note": "für Veggie-Bällchen"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Mageres Rinderhack",
+      "amount": 300,
+      "unit": "g",
+      "note": "ODER für die Fleischbällchen-Version statt Linsen & Haferflocken"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Zwiebel",
+      "amount": 1,
+      "unit": "Stück"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Knoblauchzehe",
+      "amount": 1,
+      "unit": "Stück"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Ingwer",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "ca. 0,5 cm breit"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Rote Paprika",
+      "amount": 1,
+      "unit": "Stück"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Gehackte Mandeln",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Tomatenmark",
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Paprikapulver",
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Currypulver",
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Sojasauce",
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Petersilie",
+      "amount": 1,
+      "unit": "Handvoll"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Salz & Pfeffer",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Olivenöl",
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "group": "Für die Bällchen",
+      "name": "Mehl",
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "group": "Für die Sauce",
+      "name": "Zwiebel",
+      "amount": 1,
+      "unit": "Stück"
+    },
+    {
+      "group": "Für die Sauce",
+      "name": "Knoblauchzehe",
+      "amount": 1,
+      "unit": "Stück"
+    },
+    {
+      "group": "Für die Sauce",
+      "name": "Olivenöl",
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "group": "Für die Sauce",
+      "name": "Rote Paprika",
+      "amount": 1,
+      "unit": "Stück"
+    },
+    {
+      "group": "Für die Sauce",
+      "name": "Brokkoli",
+      "amount": 200,
+      "unit": "g",
+      "note": "1 kleiner Brokkoli"
+    },
+    {
+      "group": "Für die Sauce",
+      "name": "Gemüsebrühe",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "group": "Für die Sauce",
+      "name": "Kokosmilch",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "group": "Für die Sauce",
+      "name": "Gemahlenes Paprikapulver",
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "group": "Für die Sauce",
+      "name": "Gemahlene Kurkuma",
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "group": "Für die Sauce",
+      "name": "Ingwer",
+      "amount": 1,
+      "unit": "Stück"
+    },
+    {
+      "group": "Für die Sauce",
+      "name": "Gemahlenes Currypulver",
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "group": "Für die Sauce",
+      "name": "Tomatenmark",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "group": "Für die Sauce",
+      "name": "Petersilie",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "group": "Für die Sauce",
+      "name": "Salz",
+      "amount": 1.5,
+      "unit": "TL",
+      "note": "1–2 TL"
+    },
+    {
+      "group": "Für die Sauce",
+      "name": "Schwarzer Pfeffer",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "group": "Für die Sauce",
+      "name": "Chilipulver",
+      "amount": 1,
+      "unit": "Msp."
+    },
+    {
+      "group": "Für die Sauce",
+      "name": "Kreuzkümmel",
+      "amount": 1,
+      "unit": "Msp."
+    },
+    {
+      "group": "Beilage",
+      "name": "Basmati-Reis",
+      "note": "im Verhältnis 1:2 mit Wasser gekocht"
+    }
+  ],
+  "steps": [
+    "Für die Bällchen Paprika, Zwiebel, Knoblauch und Ingwer sehr fein hacken und in Olivenöl anbraten. Für die Veggie-Version die Linsen bissfest kochen und grob pürieren. Die Haferflocken ebenfalls grob pürieren und beides mischen. Die Gemüsemasse mit der Linsen-Haferflocken-Masse oder dem Fleisch vermengen. Die Gewürze und Kräuter hinzugeben und großzügig abschmecken. Zu ca. 15–20 Bällchen formen, in Mehl wälzen und in Olivenöl von allen Seiten kurz anbraten.",
+    "Für die Sauce Öl in einer Pfanne erhitzen und Zwiebel, Ingwer und Knoblauch darin anschwitzen, Paprikapulver hinzugeben und leicht mitrösten. Paprika in Streifen schneiden, Brokkoli in Röschen schneiden und hinzugeben. Mit Gemüsebrühe und Kokosmilch ablöschen. Die restlichen Gewürze und Kräuter sowie das Tomatenmark hinzugeben und gut verrühren.",
+    "Backofen auf 180 °C Umluft vorheizen. Bällchen in eine Ofenform geben und die Sauce samt Gemüse darüber verteilen. Im Backofen 20–25 Minuten backen.",
+    "Derweil Basmati-Reis im Verhältnis 1 zu 2 (1 Tasse Reis, 2 Tassen Wasser) in einen Topf geben und kurz aufkochen. Hitze herunterstellen und mit Deckel den Reis quellen lassen, bis das Wasser verdunstet ist.",
+    "Bällchen mit Reis servieren."
+  ]
+}

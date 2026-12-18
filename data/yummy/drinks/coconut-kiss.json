@@ -1,0 +1,57 @@
+{
+  "id": "coconut-kiss",
+  "title": "Coconut Kiss",
+  "category": "Alkoholfrei",
+  "subtitle": "Cremig-tropischer Mocktail mit Kokos, Ananas, Orange und Grenadine",
+  "image": "images/yummy/coconut-kiss.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://www.miomente.de/entdeckermagazin/cocktail-coconut-kiss/",
+  "tags": [
+    "Grenadine",
+    "Ananassaft",
+    "Orangensaft",
+    "Kokos",
+    "Alkoholfrei"
+  ],
+  "tasteProfile": [
+    "Cremig",
+    "Tropisch",
+    "Fruchtig"
+  ],
+  "ingredients": [
+    {
+      "name": "Kokosnusssirup",
+      "amount": "2 cl"
+    },
+    {
+      "name": "Ananassaft",
+      "amount": "10 cl"
+    },
+    {
+      "name": "Orangensaft",
+      "amount": "6 cl"
+    },
+    {
+      "name": "Grenadine (Granatapfelsirup)",
+      "amount": "2 cl"
+    },
+    {
+      "name": "Sahne",
+      "amount": "3 cl"
+    },
+    {
+      "name": "Crushed Ice",
+      "amount": "nach Bedarf"
+    },
+    {
+      "name": "Kirsche & Ananasscheibe zum Dekorieren",
+      "amount": "je 1"
+    }
+  ],
+  "steps": [
+    "Ananassaft, Orangensaft, Kokosnusssirup und Sahne in einem Shaker mit Eis kräftig shaken.",
+    "Den Cocktail durch ein feines Cocktailsieb in ein hohes Glas mit Crushed Ice gießen.",
+    "Zuletzt den Grenadinesirup von oben in den Cocktail fließen lassen und den Coconut Kiss mit einer Kirsche und einer Ananasscheibe dekorieren."
+  ],
+  "tastingNotes": "Alkoholfreier tropischer Klassiker für 1 Glas. Tipp: Wer doch Lust auf die Variante mit Alkohol hat, mixt einfach noch 4 cl weißen Rum unter."
+}

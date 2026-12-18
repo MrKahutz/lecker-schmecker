@@ -1,0 +1,73 @@
+{
+  "id": "macadamia-eis-mit-salzkaramell",
+  "world": "yummy",
+  "title": "Macadamia-Eis mit Salzkaramell",
+  "subtitle": "Nussig-cremiges Macadamia-Eis mit gerösteten Nüssen und selbstgemachtem Salzkaramell",
+  "category": "Eis",
+  "prepMinutes": 25,
+  "cookMinutes": 60,
+  "servings": 10,
+  "sourceUrl": "https://www.springlane.de/magazin/rezeptideen/macadamia-eis-salzkaramell/",
+  "tags": [
+    "Macadamia",
+    "Karamell",
+    "Eismaschine"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Sahne",
+      "amount": 560,
+      "unit": "ml",
+      "group": "Für die Eismasse"
+    },
+    {
+      "name": "Kondensmilch",
+      "amount": 525,
+      "unit": "ml",
+      "group": "Für die Eismasse"
+    },
+    {
+      "name": "Vanilleschoten",
+      "amount": 2,
+      "group": "Für die Eismasse"
+    },
+    {
+      "name": "Macadamia-Nüsse",
+      "amount": 350,
+      "unit": "g",
+      "note": "ungesalzen",
+      "group": "Für die Eismasse"
+    },
+    {
+      "name": "Brauner Zucker",
+      "amount": 50,
+      "unit": "g",
+      "group": "Für die Karamellsauce"
+    },
+    {
+      "name": "Butter",
+      "amount": 35,
+      "unit": "g",
+      "group": "Für die Karamellsauce"
+    },
+    {
+      "name": "Schlagsahne",
+      "amount": 70,
+      "unit": "g",
+      "group": "Für die Karamellsauce"
+    },
+    {
+      "name": "Grobes Meersalz",
+      "amount": 1,
+      "unit": "TL",
+      "group": "Für die Karamellsauce"
+    }
+  ],
+  "steps": [
+    "Für die Karamellsauce: Den Zucker bei mittlerer Hitze in einer Pfanne schmelzen lassen, bis er goldbraun ist. Nicht umrühren. Butter dazugeben und schmelzen lassen. Sahne und Meersalz hinzufügen und so lange rühren, bis eine cremige Masse entstanden ist. Beiseite stellen und abkühlen lassen.",
+    "Für die Eismasse: 250 g der Macadamia-Nüsse im Hochleistungsmixer zerkleinern, bis eine cremige Paste entsteht. Restliche Nüsse grob hacken und in einer beschichteten Pfanne ohne zusätzliches Fett anrösten. Vom Herd nehmen, sobald sie eine hellbraune Farbe annehmen.",
+    "Schlagsahne mit einem Mixer aufschlagen, bis sie steif zu werden beginnt. Mark der Vanilleschoten auskratzen und mit Kondensmilch und Macadamia-Paste verrühren. Mischung vorsichtig unter die Schlagsahne heben.",
+    "Masse für 60 Minuten in die Eismaschine geben und gefrieren lassen. 5 Minuten vor Ablauf der Zeit zerhackte Nüsse und Karamellsauce über die Nachfüllklappe hinzugeben."
+  ]
+}

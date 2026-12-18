@@ -1,0 +1,53 @@
+{
+  "id": "cheesecake-frozen-joghurt",
+  "world": "yummy",
+  "title": "Cheesecake-Frozen-Joghurt",
+  "subtitle": "Cremiger Frozen Joghurt mit Frischkäse, Limette und knusprigen Butterkeksen",
+  "category": "Eis",
+  "prepMinutes": 10,
+  "cookMinutes": 30,
+  "servings": 4,
+  "sourceNote": "Springlane Rezeptbuch",
+  "tags": [
+    "Cheesecake",
+    "Frischkäse",
+    "Joghurt",
+    "Eismaschine"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Frischkäse",
+      "amount": 115,
+      "unit": "g"
+    },
+    {
+      "name": "Vanilleextrakt",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Limette",
+      "amount": 0.25,
+      "note": "ausgepresster Saft"
+    },
+    {
+      "name": "Griechischer Joghurt",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "name": "Gesüßte Kondensmilch",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "name": "Vollkornbutterkekse",
+      "note": "zum Bestreuen"
+    }
+  ],
+  "steps": [
+    "Frischkäse mit griechischem Joghurt und Kondensmilch cremig rühren. Vanilleextrakt und Limettensaft unterrühren.",
+    "Eismasse in die Eismaschine geben und mindestens 30 Minuten gefrieren lassen. Butterkekse zerbröseln und vor dem Servieren über den Frozen Joghurt streuen."
+  ]
+}

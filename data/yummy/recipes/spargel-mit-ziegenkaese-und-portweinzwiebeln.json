@@ -1,0 +1,113 @@
+{
+  "id": "spargel-mit-ziegenkaese-und-portweinzwiebeln",
+  "world": "yummy",
+  "title": "Spargel mit Ziegenkäse und Portweinzwiebeln",
+  "subtitle": "Gedämpfter weißer und grüner Spargel mit Portweinzwiebeln, Ziegenfrischkäse, Radicchio und Walnüssen",
+  "category": "Hauptgericht",
+  "prepMinutes": 25,
+  "cookMinutes": 40,
+  "servings": 4,
+  "sourceNote": "Cookidoo",
+  "tags": [
+    "Cookidoo",
+    "Spargel",
+    "Thermomix",
+    "Veggie"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Wasser",
+      "amount": 750,
+      "unit": "g"
+    },
+    {
+      "name": "Weißer Spargel",
+      "amount": 500,
+      "unit": "g",
+      "note": "geschält, holzige Enden abgeschnitten, in schrägen Stücken (2 cm)"
+    },
+    {
+      "name": "Grüner Spargel",
+      "amount": 500,
+      "unit": "g",
+      "note": "unteres Drittel geschält, holzige Enden abgeschnitten, in schrägen Stücken (2 cm)"
+    },
+    {
+      "name": "Schalotten",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "Butter",
+      "amount": 100,
+      "unit": "g",
+      "note": "weich, in Stücken"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "TL",
+      "note": "aufgeteilt in ¾ TL + ¼ TL"
+    },
+    {
+      "name": "Zucker",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Pfeffer",
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "name": "Roter Portwein",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "name": "Dunkler Balsamico",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "Honig",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "name": "Walnüsse",
+      "amount": 50,
+      "unit": "g",
+      "note": "halbiert"
+    },
+    {
+      "name": "Radicchio",
+      "amount": 100,
+      "unit": "g",
+      "note": "in feinen Streifen"
+    },
+    {
+      "name": "Öl",
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "name": "Ziegenfrischkäse von der Rolle",
+      "amount": 200,
+      "unit": "g",
+      "note": "in Talern (ca. 5 mm dick)"
+    }
+  ],
+  "steps": [
+    "Wasser in den Mixtopf geben, Varoma-Behälter aufsetzen, weißen Spargel einwiegen, Varoma verschließen und 10 Min./Varoma/Stufe 1 garen.",
+    "Grünen Spargel auf dem Varoma-Einlegeboden verteilen, in den Varoma einsetzen, Varoma wieder verschließen und weitere 15 Min./Varoma/Stufe 1 fertig garen. Varoma absetzen, Spargel abtropfen lassen und bis zur weiteren Verwendung zur Seite stellen. Mixtopf leeren.",
+    "Schalotten in den Mixtopf geben, 3 Sek./Stufe 5 zerkleinern und mit dem Spatel nach unten schieben.",
+    "Butter, ¾ TL Salz, Zucker und Pfeffer zugeben und 5 Min./120 °C/Stufe 2 dünsten.",
+    "Portwein, Balsamico und Honig zugeben, anstelle des Messbechers den Gareinsatz auf den Mixtopfdeckel stellen, 10 Min./120 °C/Stufe 2 einkochen und abschmecken.",
+    "Gegarten Spargel in einer Schüssel mit Walnüssen, Radicchio, 3 EL Öl und ¼ TL Salz vermischen.",
+    "Spargelsalat auf 4 Tellern anrichten, mit den Ziegenkäsetalern und den warmen Portweinzwiebeln garnieren und servieren (z. B. mit Baguette)."
+  ],
+  "image": "images/yummy/spargel-mit-ziegenkaese-und-portweinzwiebeln.jpg",
+  "aiGeneratedImage": true
+}

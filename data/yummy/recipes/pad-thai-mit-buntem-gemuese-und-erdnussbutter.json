@@ -1,0 +1,79 @@
+{
+  "id": "pad-thai-mit-buntem-gemuese-und-erdnussbutter",
+  "world": "yummy",
+  "title": "Pad Thai mit buntem Gemüse und Erdnussbutter",
+  "subtitle": "Schnelle Wok-Glasnudeln mit knackigen Gemüsestreifen und würziger Erdnuss-Limetten-Sauce",
+  "category": "Hauptgericht",
+  "prepMinutes": 20,
+  "cookMinutes": 15,
+  "servings": 2,
+  "image": "images/yummy/pad-thai-mit-buntem-gemuese-und-erdnussbutter.jpg",
+  "aiGeneratedImage": false,
+  "sourceNote": "Weight Watchers",
+  "tags": [
+    "Erdnuss",
+    "Karotten",
+    "Asiatisch",
+    "Veggie"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "amount": 1,
+      "name": "Zucchini"
+    },
+    {
+      "amount": 2,
+      "name": "Karotten"
+    },
+    {
+      "amount": 1,
+      "name": "Paprika"
+    },
+    {
+      "amount": 1,
+      "unit": "Bund",
+      "name": "Frühlingszwiebeln/Lauchzwiebeln"
+    },
+    {
+      "amount": 1,
+      "name": "Knoblauchzehe"
+    },
+    {
+      "amount": 1,
+      "name": "Limette"
+    },
+    {
+      "amount": 2,
+      "unit": "EL",
+      "name": "Sojasauce"
+    },
+    {
+      "amount": 1.5,
+      "unit": "EL",
+      "name": "Honig"
+    },
+    {
+      "amount": 2,
+      "unit": "EL",
+      "name": "Erdnussbutter/-creme"
+    },
+    {
+      "amount": 1,
+      "name": "Ei"
+    },
+    {
+      "amount": 100,
+      "unit": "g",
+      "name": "Glasnudeln"
+    }
+  ],
+  "steps": [
+    "Zucchini und Karotten waschen, ggf. schälen, Enden entfernen und beides mit einem Sparschäler oder Spiralschneider in lange feine Streifen hobeln. Paprika waschen, halbieren, Strunk und Kerne entfernen und in ca. 0,5 cm dünne Streifen schneiden.",
+    "In einem Topf ca. 1 l Salzwasser zugedeckt aufkochen. Frühlingszwiebeln waschen, trocken schütteln und grüne und weiße Teile getrennt voneinander in ca. 0,5 cm dünne Ringe schneiden. Den Knoblauch schälen und fein würfeln. Limette waschen, halbieren und Saft auspressen. Koriander waschen, trocken schütteln und grobe Stiele entfernen.",
+    "In einer 1. kleinen Schüssel 20 ml Sojasauce, Honig, Erdnussbutter und 2 TL Limettensaft verrühren. In einer 2. kleinen Schüssel das Ei mit restlicher Sojasauce verquirlen. Glasnudeln in das Salzwasser geben und auf niedriger Stufe ca. 4 Minuten ziehen lassen. Nudeln anschließend in ein Sieb abgießen und abtropfen lassen.",
+    "In einer Pfanne oder einem Wok 1 TL Öl auf mittlerer bis hoher Stufe erhitzen und Zucchini, Karotten, Paprika, weiße Frühlingszwiebeln und Knoblauch darin 5-6 Minuten anbraten.",
+    "Gemüse in eine große Schüssel geben und beiseitestellen. Pfanne nicht säubern und erneut auf mittlerer Stufe erhitzen. Ei-Soja-Mischung in der Pfanne unter gelegentlichem Wenden und Rühren ca. 2 Minuten stocken lassen. Glasnudeln und grüne Frühlingszwiebeln zum Rührei geben, vermengen und ca. 1 Minute mitbraten.",
+    "Gemüse und Soja-Erdnuss-Mischung in die Pfanne geben, alles gut vermengen und mit Salz und Pfeffer abschmecken. Pad Thai auf Tellern verteilen und mit Koriander garniert servieren."
+  ]
+}

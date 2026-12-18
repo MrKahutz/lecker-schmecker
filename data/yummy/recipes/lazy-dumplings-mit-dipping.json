@@ -1,0 +1,157 @@
+{
+  "id": "lazy-dumplings-mit-dipping",
+  "world": "yummy",
+  "title": "Lazy Dumplings mit Dipping",
+  "subtitle": "Knusprig gebratene und gedämpfte Dumplings mit veganem Hack und heißem Chili-Sesam-Dip",
+  "category": "Hauptgericht",
+  "prepMinutes": 15,
+  "cookMinutes": 10,
+  "servings": 2,
+  "sourceNote": "Instagram (@koro_de)",
+  "tags": [
+    "Asiatisch",
+    "Dumplings",
+    "Schnell",
+    "Vegan"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Runde Dumpling-Teigblätter",
+      "amount": 13,
+      "unit": "Stück",
+      "note": "12–14 Stück (Gyoza- oder Wantan-)",
+      "group": "Dumplings"
+    },
+    {
+      "name": "Veganes Hack",
+      "amount": 270,
+      "unit": "g",
+      "group": "Dumplings"
+    },
+    {
+      "name": "Frühlingszwiebeln",
+      "amount": 1,
+      "unit": "Bund",
+      "note": "fein gehackt",
+      "group": "Dumplings"
+    },
+    {
+      "name": "Karotte",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "mittelgroß, gerieben",
+      "group": "Dumplings"
+    },
+    {
+      "name": "Sojasauce",
+      "amount": 1.5,
+      "unit": "EL",
+      "group": "Dumplings"
+    },
+    {
+      "name": "Sesamöl",
+      "amount": 1.5,
+      "unit": "TL",
+      "group": "Dumplings"
+    },
+    {
+      "name": "Salz & Pfeffer",
+      "group": "Dumplings"
+    },
+    {
+      "name": "Öl",
+      "note": "etwas, zum Anbraten",
+      "group": "Dumplings"
+    },
+    {
+      "name": "Wasser",
+      "amount": 70,
+      "unit": "ml",
+      "note": "ca., zum Dämpfen",
+      "group": "Dumplings"
+    },
+    {
+      "name": "Helle Sesamsamen",
+      "amount": 1.5,
+      "unit": "EL",
+      "note": "geröstet",
+      "group": "Chili-Sesam-Dip"
+    },
+    {
+      "name": "Knoblauch",
+      "amount": 1,
+      "unit": "Zehe",
+      "note": "groß, fein gehackt",
+      "group": "Chili-Sesam-Dip"
+    },
+    {
+      "name": "Frühlingszwiebel",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "fein gehackt",
+      "group": "Chili-Sesam-Dip"
+    },
+    {
+      "name": "Gochugaru",
+      "amount": 1.5,
+      "unit": "TL",
+      "note": "oder normale Chiliflocken",
+      "group": "Chili-Sesam-Dip"
+    },
+    {
+      "name": "Brauner Zucker",
+      "amount": 1.5,
+      "unit": "TL",
+      "group": "Chili-Sesam-Dip"
+    },
+    {
+      "name": "Neutrales Pflanzenöl",
+      "amount": 5,
+      "unit": "EL",
+      "note": "hocherhitzbar",
+      "group": "Chili-Sesam-Dip"
+    },
+    {
+      "name": "Sojasauce",
+      "amount": 3,
+      "unit": "EL",
+      "group": "Chili-Sesam-Dip"
+    },
+    {
+      "name": "Reisessig",
+      "amount": 1.5,
+      "unit": "EL",
+      "note": "alternativ Apfelessig",
+      "group": "Chili-Sesam-Dip"
+    },
+    {
+      "name": "Sesamöl",
+      "amount": 1,
+      "unit": "TL",
+      "group": "Chili-Sesam-Dip"
+    },
+    {
+      "name": "Koriander",
+      "amount": 0.5,
+      "unit": "Bund",
+      "note": "frisch gehackt, zum Garnieren/Unterrühren",
+      "group": "Chili-Sesam-Dip"
+    }
+  ],
+  "steps": [
+    "Knoblauch, Frühlingszwiebel, gerösteten Sesam, Chili und braunen Zucker in eine kleine, hitzebeständige Schüssel geben.",
+    "Das Pflanzenöl in einem kleinen Topf hoch erhitzen und anschließend vorsichtig über die Zutaten in der Schüssel gießen, damit sie brutzeln und ihr Aroma entfalten.",
+    "Zum Schluss Sojasauce, Reisessig, 1 TL Sesamöl und gehackten Koriander unterrühren.",
+    "Das vegane Hack in einer Schüssel mit gehackten Frühlingszwiebeln, geriebener Karotte, 1,5 EL Sojasauce, 1,5 TL Sesamöl sowie Salz und Pfeffer gut vermengen.",
+    "Aus der Masse ca. 12–14 kleine Bällchen (etwa tischtennisballgroß) formen.",
+    "Etwas Öl in einer großen beschichteten Pfanne bei mittlerer Hitze erwärmen und die Bällchen mit etwas Abstand hineinsetzen. Für ca. 2 Minuten anbraten, bis die Unterseite Farbe bekommt.",
+    "Auf jedes Bällchen ein Teigblatt legen und leicht nach unten um das Bällchen anschmiegen.",
+    "Vorsichtig ca. 70 ml Wasser hineingießen und sofort den Deckel auf die Pfanne setzen. Bei mittlerer Hitze ca. 5 Minuten dämpfen, bis der Teig gar ist.",
+    "Den Deckel abnehmen und das restliche Wasser vollständig verkochen lassen. Sobald die Pfanne trocken ist, brät die Unterseite wieder knusprig an.",
+    "Die knusprigen Dumplings herausnehmen und sofort mit dem Chili-Sesam-Dip servieren."
+  ],
+  "tips": "Ergibt ca. 12–14 Dumplings (ca. 2 Portionen).",
+  "image": "images/yummy/lazy-dumplings-mit-dipping.jpg",
+  "aiGeneratedImage": true
+}

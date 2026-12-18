@@ -1,0 +1,44 @@
+{
+  "id": "bircher-muesli",
+  "world": "yummy",
+  "title": "Bircher-Müsli",
+  "subtitle": "Cremiges Bircher-Müsli mit frisch geriebenem Apfel, Haferflocken und Skyr",
+  "category": "Sonstiges",
+  "prepMinutes": 10,
+  "cookMinutes": 0,
+  "servings": 2,
+  "sourceNote": "Mausi",
+  "tags": [
+    "Schnell"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Apfel",
+      "amount": 1
+    },
+    {
+      "name": "Haferflocken",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "name": "Milch",
+      "amount": 250,
+      "unit": "ml"
+    },
+    {
+      "name": "Skyr",
+      "amount": 3,
+      "unit": "EL"
+    }
+  ],
+  "steps": [
+    "Alles in einen Topf packen: Den Apfel grob reiben.",
+    "Haferflocken dazugeben.",
+    "Milch dazugeben.",
+    "Skyr dazugeben.",
+    "Sehr gut umrühren.",
+    "In den Kühlschrank stellen."
+  ]
+}

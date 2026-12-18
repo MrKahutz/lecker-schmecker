@@ -1,0 +1,97 @@
+{
+  "id": "auberginen-reispfanne",
+  "world": "yummy",
+  "title": "Auberginen-Reispfanne",
+  "subtitle": "Aromatische Auberginen-Pfanne mit Ingwer, Chili, Erdnüssen und Sesamöl auf Basmati-Reis",
+  "category": "Hauptgericht",
+  "prepMinutes": 15,
+  "cookMinutes": 20,
+  "servings": 4,
+  "image": "images/yummy/auberginen-reispfanne.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "http://www.highfoodality.com/rezepte/currys/auberginen-yu-xiang-qiezi",
+  "tags": [
+    "Chili",
+    "Auberginen",
+    "Erdnuss",
+    "Ingwer",
+    "Knoblauch",
+    "Reis"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Auberginen",
+      "amount": 7,
+      "unit": "Stück",
+      "note": "6–8 Stück"
+    },
+    {
+      "name": "Frühlingszwiebeln",
+      "amount": 4,
+      "unit": "Stück"
+    },
+    {
+      "name": "Frischer Ingwer",
+      "amount": 6,
+      "unit": "cm"
+    },
+    {
+      "name": "Knoblauchzehen",
+      "amount": 4,
+      "unit": "Stück",
+      "note": "3–4 Zehen"
+    },
+    {
+      "name": "Schalotten",
+      "amount": 4,
+      "unit": "Stück"
+    },
+    {
+      "name": "Rote Chilischoten",
+      "amount": 2,
+      "unit": "Stück",
+      "note": "oder je nach Gusto"
+    },
+    {
+      "name": "Erdnüsse",
+      "amount": 1,
+      "unit": "Handvoll"
+    },
+    {
+      "name": "Sesamöl",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "name": "Palmzucker",
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "name": "Dunkle Sojasauce",
+      "amount": 5,
+      "unit": "EL",
+      "note": "4–6 EL"
+    },
+    {
+      "name": "Reisessig",
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "name": "Vietnamesischer Koriander",
+      "note": "etwas, zum Garnieren"
+    },
+    {
+      "name": "Basmati-Reis",
+      "note": "nach Belieben"
+    }
+  ],
+  "steps": [
+    "Die Auberginen in Würfel schneiden. Frühlingszwiebeln putzen und fein hacken. Knoblauch schälen und fein hacken. Ingwer schälen und ebenfalls hacken. Die Schalotten schälen und in Ringe schneiden. Die Chilis hacken. Erdnüsse grob hacken.",
+    "Das Sesamöl in einer Pfanne erhitzen. Die Auberginen mit den Schalotten bei recht hoher Temperatur braten, bis die Auberginen Farbe genommen haben und weich sind. Beiseite stellen.",
+    "Ingwer, Knoblauch, Frühlingszwiebeln und Erdnüsse in der gleichen Pfanne rösten, bis die Mischung stark zu duften beginnt. Dann die Auberginen zugeben und schrittweise mit Palmzucker, Sojasauce und dem Reisessig abschmecken.",
+    "Mit vietnamesischem Koriander garnieren und auf Basmati-Reis servieren."
+  ]
+}

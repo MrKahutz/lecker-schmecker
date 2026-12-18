@@ -1,0 +1,57 @@
+{
+  "id": "lebkuchen-kipferl",
+  "world": "yummy",
+  "title": "Lebkuchen-Kipferl",
+  "subtitle": "Mürbe Haselnuss-Kipferl aus dem Thermomix, gewälzt in duftendem Lebkuchenzucker",
+  "category": "Plätzchen",
+  "prepMinutes": 25,
+  "cookMinutes": 20,
+  "servings": 50,
+  "servingsLabel": "Stück",
+  "image": "images/yummy/lebkuchen-kipferl.jpg",
+  "aiGeneratedImage": false,
+  "sourceNote": "Thermomix Magazin",
+  "tags": [
+    "Haselnüsse",
+    "Lebkuchen",
+    "Thermomix",
+    "Weihnachten"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Zucker",
+      "amount": 160,
+      "unit": "g"
+    },
+    {
+      "name": "Lebkuchengewürz",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Haselnüsse",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Mehl",
+      "amount": 280,
+      "unit": "g"
+    },
+    {
+      "name": "Butter",
+      "amount": 210,
+      "unit": "g",
+      "note": "in Stücken"
+    }
+  ],
+  "steps": [
+    "Zucker und Lebkuchengewürz in den Mixtopf geben, 20 Sek./Stufe 10 pulverisieren und in eine Schüssel umfüllen.",
+    "Haselnüsse in den Mixtopf geben und 5 Sek./Stufe 7 zerkleinern.",
+    "Mehl, 90 g Lebkuchenzucker und Butter zugeben, mithilfe des Spatels 40 Sek./Stufe 5 kneten, Teig in Frischhaltefolie wickeln und 2 Stunden kalt stellen. In dieser Zeit 2 Backbleche mit Backpapier belegen.",
+    "Backofen auf 180°C vorheizen.",
+    "Walnussgroße Stücke vom Teig abnehmen, zu Kipferl formen und auf den Blechen verteilen. Lebkuchen-Kipferl nacheinander 15-20 Minuten backen.",
+    "Die noch warmen Lebkuchen-Kipferl im restlichen Lebkuchenzucker wälzen und auf Kuchengittern abkühlen lassen."
+  ]
+}

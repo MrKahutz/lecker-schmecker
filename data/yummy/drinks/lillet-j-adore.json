@@ -1,0 +1,48 @@
+{
+  "id": "lillet-j-adore",
+  "title": "Lillet J’adore",
+  "category": "Aperitifs",
+  "subtitle": "Fruchtiger Aperitif aus Lillet Blanc, Erdbeer-Ananas-Püree und Prosecco",
+  "image": "images/yummy/lillet-j-adore.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://lillet.de/rezepte/lillet-jadore/",
+  "tags": [
+    "Lillet",
+    "Erdbeeren",
+    "Aperitif",
+    "Sommer"
+  ],
+  "tasteProfile": [
+    "Fruchtig",
+    "Prickelnd",
+    "Leicht"
+  ],
+  "ingredients": [
+    {
+      "name": "Lillet Blanc",
+      "amount": "5 cl"
+    },
+    {
+      "name": "Ananas",
+      "amount": "1/2 Scheibe"
+    },
+    {
+      "name": "Erdbeeren",
+      "amount": "2"
+    },
+    {
+      "name": "Prosecco / Champagner",
+      "amount": "zum Auffüllen"
+    },
+    {
+      "name": "Eiswürfel",
+      "amount": "nach Bedarf"
+    }
+  ],
+  "steps": [
+    "Erdbeeren und Ananas mit dem Pürierstab oder Mixer fein zerkleinern und durch ein Küchensieb streichen.",
+    "Das aufgefangene Püree mit Eiswürfeln in ein Weinglas geben und den Lillet Blanc dazugeben.",
+    "Das Glas wahlweise mit Champagner oder Prosecco zu 2/3 auffüllen."
+  ],
+  "tastingNotes": "Eleganter Lillet-Aperitif mit fein passiertem Erdbeer-Ananas-Püree, auf Eis serviert und mit Champagner oder Prosecco aufgefüllt."
+}

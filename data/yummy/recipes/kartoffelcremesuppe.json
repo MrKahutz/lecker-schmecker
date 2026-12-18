@@ -1,0 +1,92 @@
+{
+  "id": "kartoffelcremesuppe",
+  "world": "yummy",
+  "title": "Kartoffelcremesuppe",
+  "subtitle": "Herzhafte Kartoffelsuppe mit Suppengemüse, Speckwürfeln, Sahne und frischer Petersilie",
+  "category": "Suppe",
+  "prepMinutes": 10,
+  "cookMinutes": 25,
+  "servings": 6,
+  "sourceNote": "Cookidoo",
+  "tags": [
+    "Kartoffeln",
+    "Cookidoo",
+    "Thermomix",
+    "Veggie"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Petersilie",
+      "amount": 3,
+      "unit": "Stängel",
+      "note": "abgezupft"
+    },
+    {
+      "name": "Zwiebel",
+      "amount": 1,
+      "note": "halbiert"
+    },
+    {
+      "name": "Suppengemüse",
+      "amount": 300,
+      "unit": "g",
+      "note": "in Stücken"
+    },
+    {
+      "name": "Speckwürfel",
+      "amount": 100,
+      "unit": "g",
+      "note": "durchwachsen"
+    },
+    {
+      "name": "Öl",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "name": "Kartoffeln",
+      "amount": 500,
+      "unit": "g",
+      "note": "in Stücken"
+    },
+    {
+      "name": "Wasser",
+      "amount": 700,
+      "unit": "g"
+    },
+    {
+      "name": "Gewürzpaste für Gemüsebrühe",
+      "amount": 1.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Salz",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Pfeffer",
+      "amount": 3,
+      "unit": "Prisen"
+    },
+    {
+      "name": "Sahne",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "Muskat",
+      "amount": 2,
+      "unit": "Prisen"
+    }
+  ],
+  "steps": [
+    "Petersilie in den Mixtopf geben, 3 Sek./Stufe 6 zerkleinern und umfüllen.",
+    "Zwiebel und Suppengemüse in den Mixtopf geben, 3 Sek./Stufe 5 zerkleinern und mit dem Spatel nach unten schieben.",
+    "Speckwürfel und Öl zugeben und 5 Min./120 °C/Stufe 1 dünsten.",
+    "Kartoffeln zugeben und 5 Sek./Stufe 4 zerkleinern.",
+    "Wasser, Gewürzpaste, Salz und Pfeffer zugeben und 20 Min./98 °C/Stufe 2 garen.",
+    "Sahne und Muskat zugeben, 30 Sek./Stufe 5–9 schrittweise ansteigend pürieren und abschmecken. Suppe auf 6 Teller verteilen, mit Petersilie bestreuen und heiß servieren."
+  ]
+}

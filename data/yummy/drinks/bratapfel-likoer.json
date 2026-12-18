@@ -1,0 +1,66 @@
+{
+  "id": "bratapfel-likoer",
+  "title": "Bratapfel-Likör",
+  "category": "Cocktails",
+  "subtitle": "Aromatischer Bratapfel-Likör mit Likör 43, Amaretto und Wintergewürzen",
+  "image": "images/yummy/bratapfel-likoer.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://www.foodwithlove.de/fluessiges-gold-bratapfel-likoer-oder-punsch.html",
+  "tags": [
+    "Amaretto",
+    "Apfelsaft",
+    "Licor43",
+    "Vanille",
+    "Zimt"
+  ],
+  "tasteProfile": [
+    "Süß",
+    "Würzig",
+    "Warm"
+  ],
+  "ingredients": [
+    {
+      "name": "Klarer Apfelsaft",
+      "amount": "700 g"
+    },
+    {
+      "name": "Weißwein",
+      "amount": "200 g"
+    },
+    {
+      "name": "Grümmel Kandis",
+      "amount": "50 g"
+    },
+    {
+      "name": "Zimtstangen",
+      "amount": "2"
+    },
+    {
+      "name": "Sternanis",
+      "amount": "2"
+    },
+    {
+      "name": "Vanilleschote",
+      "amount": "1"
+    },
+    {
+      "name": "Likör 43",
+      "amount": "200 g"
+    },
+    {
+      "name": "Amaretto",
+      "amount": "100 g"
+    },
+    {
+      "name": "Goldpuder",
+      "amount": "1–2 TL"
+    }
+  ],
+  "steps": [
+    "Apfelsaft, Weißwein, Kandis, Zimtstangen, Sternanis und Vanillemark in den Mixtopf geben, 13 Minuten 100 °C Linkslauf Sanftrührstufe kochen, anschließend 30 Minuten ziehen lassen.",
+    "Likör 43 (optional teilweise durch Vodka ersetzen) und Amaretto zugeben, 20 Sekunden Linkslauf Stufe 1 unterrühren.",
+    "Likör durch ein feines Sieb oder einen Nussmilchbeutel in Flaschen abfüllen.",
+    "Wer es glitzernd mag, gibt den Glimmer dazu und rührt ihn unter."
+  ],
+  "tastingNotes": "Flüssiges Gold: würziger Bratapfel-Likör mit Zimtstangen, Sternanis, Vanille, Likör 43 und Amaretto."
+}

@@ -1,0 +1,58 @@
+{
+  "id": "lillet-winter-thyme",
+  "title": "Lillet Winter Thyme",
+  "category": "Aperitifs",
+  "subtitle": "Aromatischer Winter-Aperitif mit Lillet Blanc, Birnensaft, Zimtsirup und Thymian",
+  "sourceUrl": "https://lillet.de/rezepte/winterdrinks/lillet-winter-thyme",
+  "tags": [
+    "Birnen",
+    "Lillet",
+    "Tonic",
+    "Zimt",
+    "Winter & Weihnachten"
+  ],
+  "tasteProfile": [
+    "Würzig",
+    "Fruchtig",
+    "Kräutrig"
+  ],
+  "ingredients": [
+    {
+      "name": "Lillet Blanc",
+      "amount": "5 cl"
+    },
+    {
+      "name": "Birnensaft",
+      "amount": "5 cl"
+    },
+    {
+      "name": "Tonic Water",
+      "amount": "5 cl"
+    },
+    {
+      "name": "Zimtsirup",
+      "amount": "2 cl"
+    },
+    {
+      "name": "Frischer Zitronensaft",
+      "amount": "3 cl"
+    },
+    {
+      "name": "Zimt",
+      "amount": "etwas"
+    },
+    {
+      "name": "Birnenscheibe",
+      "amount": "1"
+    },
+    {
+      "name": "Thymian",
+      "amount": "1 Zweig"
+    }
+  ],
+  "steps": [
+    "Glas mit Eiswürfeln füllen und alle Zutaten außer das Tonic Water hinzugeben.",
+    "Zum Schluss mit Tonic Water auffüllen, vorsichtig umrühren und mit Birnenscheibe, Zimt und Thymian garnieren."
+  ],
+  "tastingNotes": "Winterlicher Lillet-Aperitif für 1 Glas mit milder Birne, würzigem Zimtsirup, frischem Zitronensaft, Tonic Water und Thymian."
+}

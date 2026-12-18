@@ -1,0 +1,85 @@
+{
+  "id": "erbsenpesto-pasta",
+  "world": "yummy",
+  "title": "Erbsenpesto-Pasta",
+  "subtitle": "Fusilli mit schnellem Erbsen-Mandel-Pesto, Datteltomaten und Manchego",
+  "category": "Hauptgericht",
+  "prepMinutes": 15,
+  "cookMinutes": 12,
+  "servings": 2,
+  "image": "images/yummy/erbsenpesto-pasta.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "http://www.highfoodality.com/rezepte/pasta-und-nudelgerichte/fusilli-mit-erbsen-pesto",
+  "tags": [
+    "Erbsen",
+    "Pasta",
+    "Tomaten",
+    "Italienisch",
+    "Schnell",
+    "Veggie"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Fusilli",
+      "amount": 350,
+      "unit": "g"
+    },
+    {
+      "name": "TK-Erbsen",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "name": "Datteltomaten",
+      "amount": 10,
+      "unit": "Stück"
+    },
+    {
+      "name": "Getrocknete Tomaten",
+      "amount": 5,
+      "unit": "Stück"
+    },
+    {
+      "name": "Gutes Olivenöl",
+      "amount": 9,
+      "unit": "EL",
+      "note": "8–10 EL"
+    },
+    {
+      "name": "Manchego",
+      "amount": 20,
+      "unit": "g",
+      "note": "oder Parmesan"
+    },
+    {
+      "name": "Mandelplättchen",
+      "amount": 100,
+      "unit": "g",
+      "note": "geröstet"
+    },
+    {
+      "name": "Zitronenschale",
+      "amount": 0.5,
+      "unit": "Stück",
+      "note": "Schale einer halben Zitrone"
+    },
+    {
+      "name": "Zitronensaft",
+      "amount": 1.5,
+      "unit": "TL",
+      "note": "1–2 TL"
+    },
+    {
+      "name": "Salz"
+    },
+    {
+      "name": "Pfeffer"
+    }
+  ],
+  "steps": [
+    "Wasser in einem Topf für die Fusilli aufsetzen und zum Kochen bringen. Die Fusilli al dente garen.",
+    "Die TK-Erbsen 3–4 Minuten in kochendem Wasser blanchieren. Danach mit einem Pürierstab nicht zu fein hacken.",
+    "Die Mandeln rösten und zerkleinern. Die Datteltomaten und die getrockneten Tomaten klein hacken. Den Manchego reiben. Mandeln, Tomaten, Erbsen, Zitronenschale, Zitronensaft und Manchego in eine Schüssel geben und mit Olivenöl verrühren. Mit Salz und Pfeffer abschmecken und mit den Nudeln vermischen."
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "weisses-schokoladeneis",
+  "world": "yummy",
+  "title": "Weißes Schokoladeneis",
+  "subtitle": "Feines Eis aus weißer Schokolade, Schlagsahne und Vollmilch-Joghurt",
+  "category": "Eis",
+  "prepMinutes": 15,
+  "cookMinutes": 135,
+  "servings": 8,
+  "image": "images/yummy/weisses-schokoladeneis.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://www.chefkoch.de/rezepte/1459511250862358/Weisses-Schokoladeneis.html?portionen=8",
+  "tags": [
+    "Schokolade",
+    "Eismaschine"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "weiße Schokolade",
+      "amount": 160,
+      "unit": "g"
+    },
+    {
+      "name": "Sahne",
+      "amount": 480,
+      "unit": "g"
+    },
+    {
+      "name": "Vollmilch-Joghurt",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "name": "Puderzucker",
+      "amount": 80,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Die Schokolade in kleine Würfel schneiden und mit 100 g Sahne in einen kleinen Topf geben. Bei schwacher Hitze unter ständigem Rühren mit dem Schneebesen so lange erwärmen, bis die Schokolade geschmolzen ist.",
+    "Den Topf vom Herd nehmen und die Masse mit dem Schneebesen sorgfältig glatt rühren. Dann den Joghurt mit dem Schneebesen gründlich in die warme Schokoladenmasse einrühren und alles zum Abkühlen (bei Zimmertemperatur) in eine kühle Rührschüssel füllen.",
+    "Die restliche Sahne mit dem Puderzucker steif schlagen und portionsweise vorsichtig, aber gründlich unter die abgekühlte Schokoladenmasse mischen (die Masse darf noch lauwarm sein).",
+    "Die Eismasse für 10-15 Minuten in die Eismaschine geben. Danach in einen Tiefkühlbehälter umfüllen und noch ca. 2 Stunden nachgefrieren lassen."
+  ]
+}

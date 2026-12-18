@@ -1,0 +1,57 @@
+{
+  "id": "lillet-weihnachtscocktail",
+  "title": "Lillet Weihnachtscocktail",
+  "category": "Aperitifs",
+  "subtitle": "Winterlicher Lillet-Drink mit naturtrübem Apfelsaft, Honig, Zimt und Tonic",
+  "image": "images/yummy/lillet-weihnachtscocktail.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://kitchengirls.de/rezepte/lillet-weihnachtscocktail",
+  "tags": [
+    "Lillet",
+    "Tonic",
+    "Zimt",
+    "Winter & Weihnachten",
+    "Aperitif"
+  ],
+  "tasteProfile": [
+    "Winterlich",
+    "Würzig",
+    "Spritzig"
+  ],
+  "ingredients": [
+    {
+      "name": "Lillet Blanc",
+      "amount": "100 ml"
+    },
+    {
+      "name": "Apfelsaft naturtrüb",
+      "amount": "100 ml"
+    },
+    {
+      "name": "Tonic",
+      "amount": "100 ml"
+    },
+    {
+      "name": "Zitronensaft",
+      "amount": "4 EL"
+    },
+    {
+      "name": "Honig",
+      "amount": "4 EL"
+    },
+    {
+      "name": "Zimt",
+      "amount": "1 TL"
+    },
+    {
+      "name": "Eiswürfel oder Crushed Ice",
+      "amount": "nach Bedarf"
+    }
+  ],
+  "steps": [
+    "Lillet, Apfelsaft, Zitronensaft, Honig und Zimt in einen Shaker mit Eiswürfeln geben.",
+    "Zwei Gläser etwa halbvoll mit Eiswürfeln oder Crushed Ice füllen.",
+    "Den Cocktail abseihen und gleichmäßig auf beide Gläser verteilen. Zum Schluss mit Tonic Water auffüllen und servieren."
+  ],
+  "tastingNotes": "Rezept für 2 Gläser: fruchtig-würziger Winter-Aperitif mit naturtrübem Apfelsaft, Honig, Zimt und spritzigem Tonic Water."
+}

@@ -7,12 +7,16 @@ export type GittiCategory =
   | 'Feste & Weihnachten';
 
 export type YummyCategory =
-  | 'Schnelle Küche'
-  | 'Pasta & Bowls'
-  | 'Ofen & Pfanne'
-  | 'Salate & Leichtes'
-  | 'Backen & Süßes'
-  | 'Besonderes';
+  | 'Hauptgericht'
+  | 'Suppe'
+  | 'Salat'
+  | 'Beilage'
+  | 'Frühstück'
+  | 'Backen'
+  | 'Plätzchen'
+  | 'Eis'
+  | 'Dessert'
+  | 'Sonstiges';
 
 export type SupermarketAisle =
   | 'Obst & Gemüse'
@@ -51,10 +55,12 @@ export interface Recipe {
   cookMinutes?: number;
   servings: number;
   servingsLabel?: string;
-  image: string;
+  image?: string;
+  aiGeneratedImage?: boolean;
   originalImages?: string[];
   originalNote?: string;
   sourceNote?: string;
+  sourceUrl?: string;
   tags?: string[];
   veggie?: boolean;
   bakingPan?: BakingPanSpec;
@@ -70,12 +76,18 @@ export interface Drink {
   title: string;
   category: DrinkCategory;
   subtitle: string;
-  image: string;
+  image?: string;
+  aiGeneratedImage?: boolean;
   glass?: string;
   garnish?: string;
   vintageOrOrigin?: string;
+  winery?: string;
+  wineType?: 'Weißwein' | 'Rotwein';
   tasteProfile?: string[];
   occasion?: string;
+  sourceNote?: string;
+  sourceUrl?: string;
+  tags?: string[];
   ingredients?: { name: string; amount?: string }[];
   steps?: string[];
   tastingNotes: string;

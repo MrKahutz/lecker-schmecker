@@ -1,0 +1,124 @@
+{
+  "id": "zimtschnecken-kuchen-2",
+  "world": "yummy",
+  "title": "Zimtschnecken-Kuchen",
+  "subtitle": "Schneller Rührkuchen aus der Springform mit Zimtfüllung und Frischkäse-Frosting",
+  "category": "Backen",
+  "prepMinutes": 15,
+  "cookMinutes": 25,
+  "servings": 12,
+  "bakingPan": {
+    "type": "round",
+    "sizeA": 26,
+    "label": "Springform Ø 26 cm"
+  },
+  "sourceNote": "Instagram",
+  "tags": [
+    "Zimt"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Eier",
+      "amount": 2,
+      "group": "Teig"
+    },
+    {
+      "name": "Butter",
+      "amount": 75,
+      "unit": "g",
+      "note": "weich",
+      "group": "Teig"
+    },
+    {
+      "name": "Mehl",
+      "amount": 420,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Backpulver",
+      "amount": 1,
+      "unit": "Pck.",
+      "group": "Teig"
+    },
+    {
+      "name": "Vanillezucker",
+      "amount": 1,
+      "unit": "Pck.",
+      "group": "Teig"
+    },
+    {
+      "name": "Zucker",
+      "amount": 150,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Milch",
+      "amount": 350,
+      "unit": "ml",
+      "note": "Zimmertemperatur",
+      "group": "Teig"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise",
+      "group": "Teig"
+    },
+    {
+      "name": "Butter",
+      "amount": 120,
+      "unit": "g",
+      "note": "flüssig, warm",
+      "group": "Zimtfüllung"
+    },
+    {
+      "name": "Brauner Zucker",
+      "amount": 100,
+      "unit": "g",
+      "note": "weißer geht aber auch",
+      "group": "Zimtfüllung"
+    },
+    {
+      "name": "Mehl",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Zimtfüllung"
+    },
+    {
+      "name": "Zimt",
+      "amount": 1,
+      "unit": "EL",
+      "note": "gehäuft",
+      "group": "Zimtfüllung"
+    },
+    {
+      "name": "Puderzucker",
+      "amount": 240,
+      "unit": "g",
+      "group": "Frosting"
+    },
+    {
+      "name": "Milch",
+      "amount": 7,
+      "unit": "EL",
+      "group": "Frosting"
+    },
+    {
+      "name": "Frischkäse",
+      "amount": 2,
+      "unit": "EL",
+      "group": "Frosting"
+    }
+  ],
+  "steps": [
+    "Für den Teig aus allen Teigzutaten einen fixen Rührteig zaubern.",
+    "Eine Springform mit Backpapier auslegen und den Teig darauf geben.",
+    "Für die Zimtfüllung alle Füllungszutaten mixen.",
+    "Die Füllung auf den Teig geben und mit einer Gabel unterheben.",
+    "Bei 180 °C Ober- und Unterhitze für ca. 25 Minuten backen.",
+    "Für das Frosting Puderzucker, Milch und Frischkäse einfach mixen und auf dem Kuchen verteilen."
+  ]
+}

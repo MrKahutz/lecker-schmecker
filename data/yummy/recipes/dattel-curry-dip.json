@@ -1,0 +1,60 @@
+{
+  "id": "dattel-curry-dip",
+  "world": "yummy",
+  "title": "Dattel-Curry-Dip",
+  "subtitle": "Cremiger Dip aus Frischkäse und Schmand mit süßen Datteln und würzigem Curry",
+  "category": "Sonstiges",
+  "prepMinutes": 5,
+  "cookMinutes": 0,
+  "servings": 12,
+  "sourceNote": "Cookidoo",
+  "tags": [
+    "Cookidoo",
+    "Datteln",
+    "Curry",
+    "Thermomix",
+    "Schnell"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Datteln",
+      "amount": 150,
+      "unit": "g",
+      "note": "entsteint"
+    },
+    {
+      "name": "Knoblauchzehe",
+      "amount": 1,
+      "note": "optional"
+    },
+    {
+      "name": "Frischkäse",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "name": "Schmand",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "Curry",
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "name": "Salz",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Cayennepfeffer",
+      "unit": "1–3 Prisen"
+    }
+  ],
+  "steps": [
+    "Datteln und Knoblauch in den Mixtopf geben, 6–8 Sek./Stufe 9 zerkleinern und mit dem Spatel nach unten schieben.",
+    "Frischkäse, Schmand, Curry, Salz und Cayennepfeffer zugeben, 10 Sek./Stufe 3 verrühren, abschmecken, umfüllen und z. B. zu Brot oder Gemüsesticks servieren."
+  ]
+}

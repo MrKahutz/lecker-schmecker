@@ -1,0 +1,117 @@
+{
+  "id": "blaubeer-swirl-cheesecake",
+  "world": "yummy",
+  "title": "Blaubeer-Swirl-Cheesecake",
+  "subtitle": "Cremiger Cheesecake im Wasserbad gebacken mit fruchtigem Blaubeer-Swirl und Maracuja-Sauce",
+  "category": "Backen",
+  "prepMinutes": 35,
+  "cookMinutes": 60,
+  "servings": 1,
+  "servingsLabel": "Kuchen",
+  "bakingPan": {
+    "type": "round",
+    "sizeA": 20,
+    "label": "Springform Ø 20 cm"
+  },
+  "image": "images/yummy/blaubeer-swirl-cheesecake.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://knusperstuebchen.net/2017/08/13/blaubeer-swirl-cheesecake/",
+  "tags": [
+    "Cheesecake",
+    "Blaubeeren"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Vollkornbutterkekse",
+      "amount": 150,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Butter",
+      "amount": 80,
+      "unit": "g",
+      "note": "weich",
+      "group": "Teig"
+    },
+    {
+      "name": "brauner Zucker",
+      "amount": 30,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Frischkäse",
+      "amount": 800,
+      "unit": "g",
+      "group": "Cheesecake-Füllung"
+    },
+    {
+      "name": "Zucker",
+      "amount": 150,
+      "unit": "g",
+      "group": "Cheesecake-Füllung"
+    },
+    {
+      "name": "Crème fraîche",
+      "amount": 100,
+      "unit": "ml",
+      "group": "Cheesecake-Füllung"
+    },
+    {
+      "name": "Eier",
+      "amount": 3,
+      "unit": "Stück",
+      "group": "Cheesecake-Füllung"
+    },
+    {
+      "name": "Blaubeeren",
+      "amount": 200,
+      "unit": "g",
+      "group": "Cheesecake-Füllung"
+    },
+    {
+      "name": "Mehl",
+      "amount": 60,
+      "unit": "g",
+      "group": "Cheesecake-Füllung"
+    },
+    {
+      "name": "Blaubeeren",
+      "amount": 300,
+      "unit": "g",
+      "group": "Sauce"
+    },
+    {
+      "name": "Maracujasaft",
+      "amount": 100,
+      "unit": "ml",
+      "group": "Sauce"
+    },
+    {
+      "name": "Zucker",
+      "amount": 30,
+      "unit": "g",
+      "group": "Sauce"
+    },
+    {
+      "name": "Speisestärke",
+      "amount": 1,
+      "unit": "TL",
+      "group": "Sauce"
+    },
+    {
+      "name": "Vanille",
+      "note": "etwas",
+      "group": "Sauce"
+    }
+  ],
+  "steps": [
+    "Für den Boden: Vollkornkekse zerkleinern, weiche Butter und Zucker hinzugeben und zu einer krümeligen Masse vermengen. In eine mit Backpapier ausgelegte 20 cm Springform geben, gleichmäßig andrücken. 30 Minuten kalt stellen bzw. 10 Minuten bei 200 °C Umluft backen.",
+    "Sauce vorbereiten: Blaubeeren in einen Topf geben, Saft, Zucker und Vanille hinzugeben und aufkochen. Pürieren und nach Belieben durch ein Sieb streichen. Masse nochmal aufkochen lassen, Speisestärke in etwas Wasser anrühren, zur Blaubeermasse geben und unter Rühren aufkochen lassen, bis die Sauce eindickt. Beiseite stellen.",
+    "Für die Füllung: Den Frischkäse cremig rühren, Zucker hinzugeben und weiter rühren. Eier nach und nach unterrühren, dann Crème fraîche sowie Mehl hinzugeben. 1 TL Creme beiseite stellen. Zum Schluss die Blaubeeren unter die Creme heben. Eine geschlossene Backform verwenden oder die Springform gut mit Alufolie abdichten, in eine größere Form bzw. auf ein tiefes Blech stellen und die Masse auf den Teig geben.",
+    "2 EL der Blaubeer-Sauce mit der restlichen Creme vermengen, auf den hellen Teil tropfen lassen und mit einem Holzstäbchen swirlen. Im Wasserbad bei 160–170 °C ca. 45-60 Minuten backen (in kleinen Gläsern ca. 15 Minuten). Die Decke sollte nicht braun werden, Temperatur ggf. herunterstellen. Der Kuchen ist fertig, wenn die Masse gestockt ist und beim Hin- und Herbewegen nicht mehr flüssig erscheint. Aus dem Wasserbad nehmen, vom Rand lösen, komplett abkühlen lassen und im Kühlschrank durchkühlen. Mit der Sauce servieren."
+  ],
+  "tips": "Unbedingt komplett auskühlen und im Kühlschrank durchkühlen lassen, dann schmeckt der Cheesecake am besten. Alternativ lässt sich die Masse auch in kleinen Gläsern im Wasserbad ca. 15 Minuten backen."
+}

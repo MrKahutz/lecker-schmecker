@@ -1,0 +1,94 @@
+{
+  "id": "brokkolicremesuppe",
+  "world": "yummy",
+  "title": "Brokkolicremesuppe",
+  "subtitle": "Cremige Brokkolisuppe mit Porree, Kartoffeln, Crème fraîche und Bündnerfleisch",
+  "category": "Suppe",
+  "prepMinutes": 10,
+  "cookMinutes": 25,
+  "servings": 4,
+  "sourceNote": "Cookidoo",
+  "tags": [
+    "Brokkoli",
+    "Cookidoo",
+    "Thermomix",
+    "Veggie"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Brokkoliröschen",
+      "amount": 600,
+      "unit": "g"
+    },
+    {
+      "name": "Porree",
+      "amount": 150,
+      "unit": "g",
+      "note": "in Stücken"
+    },
+    {
+      "name": "Kartoffeln",
+      "amount": 200,
+      "unit": "g",
+      "note": "in Stücken"
+    },
+    {
+      "name": "Knoblauchzehe",
+      "amount": 1
+    },
+    {
+      "name": "Wasser",
+      "amount": 700,
+      "unit": "g"
+    },
+    {
+      "name": "Gewürzpaste für Gemüsebrühe",
+      "amount": 2,
+      "unit": "geh. TL",
+      "note": "selbst gemacht, oder 2 Würfel Gemüsebrühe (für je 0,5 l)"
+    },
+    {
+      "name": "Senf",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Pfeffer",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Muskat",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Bündnerfleisch",
+      "amount": 100,
+      "unit": "g",
+      "note": "in Scheiben"
+    },
+    {
+      "name": "Crème fraîche",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "Sahne",
+      "amount": 100,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Brokkoli in den Mixtopf geben und mithilfe des Spatels 10 Sek./Stufe 5 zerkleinern.",
+    "Porree, Kartoffeln und Knoblauch zugeben und ebenfalls mithilfe des Spatels 3 Sek./Stufe 8 zerkleinern.",
+    "Wasser, Gewürzpaste, Senf, Salz, Pfeffer und Muskat zugeben und 20 Min./100°C/ Stufe 1 garen. In dieser Zeit Bündnerfleisch in feine Streifen schneiden (siehe Tipp).",
+    "Crème fraîche und Sahne in den Mixtopf zugeben und 1 Min./Stufe 6-9 schrittweise ansteigend pürieren. Brokkolicremesuppe abschmecken, auf 4 Suppentellern verteilen und mit Bündnerfleisch servieren."
+  ]
+}

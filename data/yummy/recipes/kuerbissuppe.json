@@ -1,0 +1,104 @@
+{
+  "id": "kuerbissuppe",
+  "world": "yummy",
+  "title": "Kürbissuppe",
+  "subtitle": "Aromatische Kürbissuppe mit frischem Ingwer, Kurkuma, Kreuzkümmel und Sahne",
+  "category": "Suppe",
+  "prepMinutes": 10,
+  "cookMinutes": 25,
+  "servings": 6,
+  "sourceNote": "Cookidoo",
+  "tags": [
+    "Kürbis",
+    "Cookidoo",
+    "Thermomix",
+    "Asiatisch",
+    "Veggie"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "frischer Ingwer",
+      "amount": 20,
+      "unit": "g",
+      "note": "in dünnen Scheiben"
+    },
+    {
+      "name": "Frühlingszwiebel",
+      "amount": 1,
+      "note": "in schrägen Ringen (2 mm)"
+    },
+    {
+      "name": "Kreuzkümmel",
+      "amount": 1.5,
+      "unit": "TL",
+      "note": "Cumin"
+    },
+    {
+      "name": "Paprikapulver edelsüß",
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "name": "Kurkuma",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Koriander",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Butter",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "name": "Kürbisfleisch",
+      "amount": 600,
+      "unit": "g",
+      "note": "in Stücken (2–3 cm; bei Hokkaido ohne Schälen)"
+    },
+    {
+      "name": "Wasser",
+      "amount": 700,
+      "unit": "g"
+    },
+    {
+      "name": "Tomatenmark",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "name": "Gewürzpaste für Gemüsebrühe",
+      "amount": 1.5,
+      "unit": "TL",
+      "note": "oder 1 ½ Würfel Gemüsebrühe"
+    },
+    {
+      "name": "Salz",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Pfeffer",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Sahne",
+      "amount": 200,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Ingwer und einen Teil der Frühlingszwiebelstücke in den Mixtopf geben, 3 Sek./Stufe 8 zerkleinern und mit dem Spatel nach unten schieben.",
+    "Kreuzkümmel, Paprika, Kurkuma, Koriander und Butter zugeben und 3 Min./120 °C/Stufe 1 dünsten.",
+    "Kürbis zugeben und 5 Sek./Stufe 5 zerkleinern.",
+    "Wasser, Tomatenmark, Gewürzpaste, Salz und Pfeffer zugeben und 18 Min./100 °C/Stufe 1 garen.",
+    "Sahne zugeben, 20 Sek./Stufe 5–8 schrittweise ansteigend pürieren, Suppe abschmecken, in Teller füllen und mit den restlichen Frühlingszwiebelringen garniert servieren."
+  ],
+  "image": "images/yummy/kuerbissuppe.jpg",
+  "aiGeneratedImage": true
+}

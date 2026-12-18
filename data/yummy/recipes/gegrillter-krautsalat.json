@@ -1,0 +1,64 @@
+{
+  "id": "gegrillter-krautsalat",
+  "world": "yummy",
+  "title": "Gegrillter Krautsalat",
+  "subtitle": "Rauchig gegrillter Weißkohl mit roter Zwiebel, Dijonsenf und weißem Balsamico",
+  "category": "Salat",
+  "prepMinutes": 15,
+  "cookMinutes": 30,
+  "servings": 4,
+  "sourceNote": "SWR3 Grillparty",
+  "tags": [
+    "Kohl",
+    "Grillen",
+    "Vegan"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Weißkohl",
+      "amount": 0.5
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "name": "rote Zwiebel",
+      "amount": 1
+    },
+    {
+      "name": "Dijonsenf",
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "name": "Weißer Balsamico-Essig",
+      "amount": 6,
+      "unit": "EL"
+    },
+    {
+      "name": "Sonnenblumenöl",
+      "amount": 6,
+      "unit": "EL"
+    },
+    {
+      "name": "Salz"
+    },
+    {
+      "name": "Pfeffer"
+    },
+    {
+      "name": "Kümmel",
+      "note": "ganz"
+    }
+  ],
+  "steps": [
+    "Den Weißkohl halbieren, die Hälften nochmals in 3 Spalten schneiden, mit 3 EL Olivenöl beträufeln und 25-35 Minuten bei indirekter Hitze grillen. TIPP: Es sollte noch den nötigen Biss haben.",
+    "Nach dem Garen in feine Streifen schneiden und in eine Schüssel geben.",
+    "Die rote Zwiebel schälen, halbieren, in Streifen schneiden und zu dem Weißkohl geben.",
+    "Dijonsenf, weißen Balsamico-Essig, Sonnenblumenöl mit dem Weißkohlsalat vermengen und mit Salz, Pfeffer und Kümmel würzen.",
+    "Der Salat soll lauwarm serviert werden."
+  ]
+}

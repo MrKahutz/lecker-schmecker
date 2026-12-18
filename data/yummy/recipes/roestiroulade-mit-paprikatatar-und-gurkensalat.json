@@ -1,0 +1,164 @@
+{
+  "id": "roestiroulade-mit-paprikatatar-und-gurkensalat",
+  "world": "yummy",
+  "title": "Röstiroulade mit Paprikatatar und Gurkensalat",
+  "subtitle": "Knusprige Kartoffel-Rösti-Rollen gefüllt mit gegrilltem Paprikatatar und frischem Gurken-Erdnuss-Salat",
+  "category": "Hauptgericht",
+  "prepMinutes": 30,
+  "cookMinutes": 20,
+  "servings": 4,
+  "sourceNote": "SWR3 Grillparty",
+  "tags": [
+    "Chili",
+    "Kartoffeln",
+    "Knoblauch",
+    "Grillen",
+    "Vegan"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "amount": 700,
+      "unit": "g",
+      "name": "festkochende Kartoffeln",
+      "group": "Röstiroulade"
+    },
+    {
+      "amount": 1,
+      "unit": "EL",
+      "name": "Stärkemehl",
+      "group": "Röstiroulade"
+    },
+    {
+      "name": "Salz und Pfeffer",
+      "note": "Prise",
+      "group": "Röstiroulade"
+    },
+    {
+      "amount": 1,
+      "name": "rote Zwiebel",
+      "note": "ca. 150 g",
+      "group": "Röstiroulade"
+    },
+    {
+      "amount": 80,
+      "unit": "g",
+      "name": "Butterschmalz",
+      "group": "Röstiroulade"
+    },
+    {
+      "amount": 2,
+      "name": "Pizzaform",
+      "note": "mind. 18 cm",
+      "group": "Röstiroulade"
+    },
+    {
+      "amount": 3,
+      "name": "Spitzpaprikaschoten",
+      "group": "Röstiroulade"
+    },
+    {
+      "amount": 2,
+      "name": "Schalotten",
+      "group": "Röstiroulade"
+    },
+    {
+      "amount": 2,
+      "name": "Chilischoten",
+      "group": "Röstiroulade"
+    },
+    {
+      "amount": 3,
+      "name": "Knoblauchzehen",
+      "group": "Röstiroulade"
+    },
+    {
+      "amount": 0.5,
+      "unit": "Bund",
+      "name": "Basilikum",
+      "group": "Röstiroulade"
+    },
+    {
+      "amount": 0.5,
+      "unit": "Bund",
+      "name": "Koriander",
+      "group": "Röstiroulade"
+    },
+    {
+      "amount": 1,
+      "unit": "Msp.",
+      "name": "Chilipulver",
+      "group": "Röstiroulade"
+    },
+    {
+      "name": "Salz, Pfeffer",
+      "group": "Röstiroulade"
+    },
+    {
+      "amount": 3,
+      "unit": "EL",
+      "name": "Olivenöl",
+      "group": "Röstiroulade"
+    },
+    {
+      "amount": 1,
+      "name": "Gartengurke",
+      "group": "Salat"
+    },
+    {
+      "amount": 1,
+      "name": "Spitzpaprika",
+      "group": "Salat"
+    },
+    {
+      "amount": 1,
+      "name": "rote Zwiebel",
+      "group": "Salat"
+    },
+    {
+      "amount": 20,
+      "unit": "g",
+      "name": "Meerrettich",
+      "note": "gerieben",
+      "group": "Salat"
+    },
+    {
+      "amount": 50,
+      "unit": "ml",
+      "name": "Olivenöl",
+      "group": "Salat"
+    },
+    {
+      "amount": 60,
+      "unit": "ml",
+      "name": "Essig",
+      "group": "Salat"
+    },
+    {
+      "name": "Salz und Pfeffer",
+      "group": "Salat"
+    },
+    {
+      "amount": 50,
+      "unit": "g",
+      "name": "gesalzene Erdnüsse",
+      "group": "Salat"
+    }
+  ],
+  "steps": [
+    "Röstiroulade: Die Kartoffeln schälen, waschen und in grobe Streifen reiben. Ebenso die rote Zwiebel schälen und auch grob reiben und zu den Kartoffeln hinzugeben. Die Masse mit Stärkemehl, Salz und Pfeffer vermischen. Eine Pizzaform mit 40 g Butterschmalz auf den Grill stellen und die Kartoffelmasse halbieren.",
+    "Mit der jeweiligen Hälfte der Masse ein Rösti in der Pizzaform von beiden Seiten goldbraun braten.",
+    "Für das zweite Rösti erneut 40 g Butterschmalz in die zweite Pizzaform geben und das zweite Rösti braten.",
+    "Beide auf Küchenpapier zum Abtropfen legen.",
+    "Drei Paprikaschoten auf den Grill legen bis sie gar sind und im Anschluss von der Haut befreien.",
+    "Danach die Paprika vom Kerngehäuse entfernen und glatt streichen. Dann zu einem Tatar klein hacken. Die Schalotten schälen und in kleine Würfel schneiden. Die Chilischoten vom Kerngehäuse entfernen und ebenfalls in kleine Würfel schneiden. Alles dem Tatar beigeben.",
+    "Knoblauch schälen und ebenfalls nach dem klein hacken zum Tatar beigeben.",
+    "Basilikum und Koriander waschen und in kleine feine Streifen schneiden. Auch dies danach dem Tatar beifügen. Alles mit Salz, Pfeffer, Chilipulver und Olivenöl würzen.",
+    "Das jeweilige Rösti mit dem fertigen Paprikatatar bestreichen und fest zu einer Rolle einrollen und in 4 gleiche Stücke je Rolle schneiden.",
+    "Salat: Eine Gurke waschen und in zwei Hälften schneiden. Das Kerngehäuse entfernen und anschließend in feine Scheiben schneiden. Ebenso die Spitzpaprika vom Kerngehäuse befreien und ebenfalls, sowie auch die geschälte rote Zwiebel in feine Streifen schneiden.",
+    "Alles in eine Schüssel geben und mit dem geriebenen Meerrettich, Olivenöl, Essig, Salz und Pfeffer unterheben.",
+    "Die gesalzenen Erdnüsse klein hacken und ebenfalls dem Salat beigeben."
+  ],
+  "image": "images/yummy/roestiroulade-mit-paprikatatar-und-gurkensalat.jpg",
+  "aiGeneratedImage": true
+}

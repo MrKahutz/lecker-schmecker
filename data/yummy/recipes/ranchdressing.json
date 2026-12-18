@@ -1,0 +1,83 @@
+{
+  "id": "ranchdressing",
+  "world": "yummy",
+  "title": "Ranchdressing",
+  "subtitle": "Cremiges Kräuter-Ranchdressing mit Naturjoghurt, Crème fraîche, Petersilie und Dill",
+  "category": "Sonstiges",
+  "prepMinutes": 10,
+  "cookMinutes": 0,
+  "servings": 1,
+  "sourceUrl": "https://knusperstuebchen.net/2021/02/09/taco-salat-mit-blumenkohl-aus-dem-ofen-wuerziges-feierabendessen/",
+  "tags": [
+    "Knoblauch",
+    "Schnell"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "kleine Zwiebel",
+      "amount": 1
+    },
+    {
+      "name": "Knoblauchzehe",
+      "amount": 1
+    },
+    {
+      "name": "Naturjoghurt",
+      "amount": 70,
+      "unit": "g"
+    },
+    {
+      "name": "Crème fraîche",
+      "amount": 70,
+      "unit": "g"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "name": "Milch",
+      "amount": 40,
+      "unit": "ml"
+    },
+    {
+      "name": "Paprikapulver",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Muskatnuss",
+      "amount": 1,
+      "unit": "Msp."
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Pfeffer",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "frische Petersilie",
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "name": "Dill",
+      "amount": 0.5,
+      "unit": "TL"
+    }
+  ],
+  "steps": [
+    "Für das Dressing alle Zutaten bis auf die frischen Kräuter (gerne TK) in einen Mixer geben und kurz pulsieren, sodass eine ebene Masse entsteht.",
+    "Petersilie und Dill fein hacken und hinzugeben. Nur noch verrühren und mit Salat servieren.",
+    "Das Dressing hält sich ca. 1 Woche im Kühlschrank."
+  ],
+  "image": "images/yummy/ranchdressing.jpg",
+  "aiGeneratedImage": false
+}

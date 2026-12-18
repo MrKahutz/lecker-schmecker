@@ -1,0 +1,120 @@
+{
+  "id": "guinness-schokoladenkuchen-2-0",
+  "world": "yummy",
+  "title": "Guinness Schokoladenkuchen 2.0",
+  "subtitle": "Saftiger dunkler Schokoladenkuchen mit Guinness-Bier und Frischkäse-Sahne-Topping",
+  "category": "Backen",
+  "prepMinutes": 25,
+  "cookMinutes": 70,
+  "servings": 12,
+  "servingsLabel": "Stücke",
+  "bakingPan": {
+    "type": "round",
+    "sizeA": 26,
+    "label": "Springform Ø 26 cm (oder hohe Ø 20 cm)"
+  },
+  "sourceUrl": "https://knusperstuebchen.net/2017/01/25/guinnesskuchen2punkt0/",
+  "tags": [
+    "Guinness",
+    "Schokolade"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Guinness",
+      "amount": 250,
+      "unit": "ml"
+    },
+    {
+      "name": "Butter",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "Kakao",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "name": "Zartbitterschokolade",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "brauner Zucker",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "Vanillezucker",
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "name": "Crème fraîche",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "name": "Eier",
+      "amount": 2,
+      "unit": "Stück"
+    },
+    {
+      "name": "Natron",
+      "amount": 3,
+      "unit": "TL"
+    },
+    {
+      "name": "Mehl",
+      "amount": 275,
+      "unit": "g"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "name": "Sahne",
+      "amount": 250,
+      "unit": "ml",
+      "group": "Creme"
+    },
+    {
+      "name": "Frischkäse",
+      "amount": 300,
+      "unit": "g",
+      "group": "Creme"
+    },
+    {
+      "name": "Puderzucker",
+      "amount": 50,
+      "unit": "g",
+      "group": "Creme"
+    },
+    {
+      "name": "Vanillezucker",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Creme"
+    },
+    {
+      "name": "Baileys",
+      "amount": 2,
+      "unit": "EL",
+      "note": "optional, kein Muss",
+      "group": "Creme"
+    }
+  ],
+  "steps": [
+    "Ofen auf 170 °C Ober-/Unterhitze vorheizen. Eine hohe 20 cm Springform oder eine 26 cm Springform fetten. Butter mit dem Kakao, braunem Zucker, Vanillezucker, Schokolade und Guinness in einen Topf geben und alles schmelzen lassen.",
+    "Derweil die Eier schaumig schlagen und Crème fraîche einrühren. Mehl, Natron und Salz mischen. Schoko-Masse in die Ei-Masse rühren, zum Schluss die Mehlmischung einrühren.",
+    "Teig gleichmäßig in die Form geben und Kuchen 60-70 Minuten backen. Komplett auskühlen lassen.",
+    "Sahne mit Puderzucker und Vanillezucker steif schlagen. Nun den Frischkäse unterrühren, bis die Masse steif geschlagen ist. Wer möchte, kann noch etwas Baileys (2 EL) unterrühren.",
+    "Masse auf dem Teig verteilen. Kalt stellen und servieren."
+  ],
+  "tips": "Der Teig kann problemlos schon am Vortag gebacken werden.",
+  "image": "images/yummy/guinness-schokoladenkuchen-2-0.jpg",
+  "aiGeneratedImage": false
+}

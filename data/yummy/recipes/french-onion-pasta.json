@@ -1,0 +1,86 @@
+{
+  "id": "french-onion-pasta",
+  "world": "yummy",
+  "title": "French Onion Pasta",
+  "subtitle": "Cremige One-Pot-Pasta mit karamellisierten Zwiebeln, Thymian und Gruyère",
+  "category": "Hauptgericht",
+  "prepMinutes": 15,
+  "cookMinutes": 50,
+  "servings": 2,
+  "image": "images/yummy/french-onion-pasta.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://www.kitchenstories.com/de/rezepte/cremige-one-pot-french-onion-pasta-franzosische-zwiebelsuppen-pasta",
+  "tags": [
+    "Pasta",
+    "Zwiebeln",
+    "One-Pot",
+    "Italienisch"
+  ],
+  "veggie": false,
+  "ingredients": [
+    {
+      "name": "Pasta",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "Zwiebeln",
+      "amount": 4,
+      "unit": "Stück"
+    },
+    {
+      "name": "Knoblauch",
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "name": "Butter",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "name": "Weißwein",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "name": "Rinderbrühe",
+      "amount": 800,
+      "unit": "ml"
+    },
+    {
+      "name": "Schlagsahne",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "name": "Thymian",
+      "amount": 4,
+      "unit": "Zweige"
+    },
+    {
+      "name": "Gruyèrekäse",
+      "amount": 80,
+      "unit": "g",
+      "note": "gerieben"
+    },
+    {
+      "name": "Salz",
+      "note": "nach Geschmack"
+    },
+    {
+      "name": "Pfeffer",
+      "note": "nach Geschmack"
+    }
+  ],
+  "steps": [
+    "Die Zwiebeln und den Knoblauch schälen. Knoblauch fein hacken und beiseitestellen, die Zwiebeln so dünn wie möglich in feine Halbmonde schneiden. In einer großen Pfanne Butter und Olivenöl erhitzen. Sobald die Butter geschmolzen ist, die geschnittenen Zwiebeln hinzufügen und bei niedriger bis mittlerer Hitze ca. 30–40 Min. unter gelegentlichem Rühren weich kochen und karamellisieren lassen.",
+    "Sobald die Zwiebeln sehr weich und goldbraun karamellisiert sind, mit Weißwein ablöschen. Dabei mit einem Holzlöffel die braunen Röstaromen vom Pfannenboden lösen. Dann Thymianzweige und den gehackten Knoblauch hinzufügen, einrühren und alles ca. 2–3 Min. köcheln lassen, bis sich ein intensiver Duft entfaltet.",
+    "Dann die rohe Pasta und den Rinderfond in die Pfanne geben. Bei mittlerer bis hoher Hitze unter Rühren köcheln lassen, bis die Flüssigkeit aufgenommen ist und die Nudeln al dente sind. Die Thymianzweige entfernen, dann Sahne und die Hälfte des Gruyèrekäses unterrühren. Noch einmal kurz aufkochen, bis die Soße cremig ist und nach Geschmack mit Salz und Pfeffer würzen. Zum Servieren mit dem restlichen Gruyère bestreuen und nach Belieben mit frischen Thymianblättchen garnieren."
+  ]
+}

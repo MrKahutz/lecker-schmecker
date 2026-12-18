@@ -1,0 +1,14 @@
+{
+  "id": "wein-merkle-beerengefluester",
+  "title": "Beerengeflüster",
+  "category": "Wein",
+  "winery": "Merkle",
+  "wineType": "Weißwein",
+  "subtitle": "Sommerwein deluxe",
+  "vintageOrOrigin": "Weingut Merkle",
+  "tasteProfile": [
+    "Weißwein",
+    "Merkle"
+  ],
+  "tastingNotes": "Sommerwein deluxe"
+}

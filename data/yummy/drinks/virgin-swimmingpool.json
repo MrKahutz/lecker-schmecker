@@ -1,0 +1,65 @@
+{
+  "id": "virgin-swimmingpool",
+  "title": "Virgin Swimmingpool",
+  "category": "Alkoholfrei",
+  "subtitle": "Leuchtend blauer Tropen-Mocktail mit Ananas und Kokos",
+  "tags": [
+    "Virgin",
+    "Alkoholfrei",
+    "Sommer",
+    "Cremig & Dessert"
+  ],
+  "tasteProfile": [
+    "Tropisch",
+    "Cremig",
+    "Alkoholfrei"
+  ],
+  "ingredients": [
+    {
+      "name": "Ananassaft (Kids-Version)",
+      "amount": "140 ml"
+    },
+    {
+      "name": "Kokossirup (Kids-Version)",
+      "amount": "2 cl"
+    },
+    {
+      "name": "Flüssige Schlagsahne (Kids-Version)",
+      "amount": "2 cl"
+    },
+    {
+      "name": "Blue Curaçao Sirup, alkoholfrei (Kids-Version)",
+      "amount": "1–2 cl"
+    },
+    {
+      "name": "Eiswürfel"
+    },
+    {
+      "name": "Ananassaft (Variante für Erwachsene)",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Kokoswasser (Variante für Erwachsene)",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Frischer Limettensaft (Variante für Erwachsene)",
+      "amount": "2 cl"
+    },
+    {
+      "name": "Blue Curaçao Sirup, alkoholfrei (Variante für Erwachsene)",
+      "amount": "1–2 cl"
+    },
+    {
+      "name": "Sprudelwasser zum Auffüllen (Variante für Erwachsene)"
+    }
+  ],
+  "steps": [
+    "Kids-Version: Ananassaft, Kokossirup und flüssige Schlagsahne zusammen mit Eiswürfeln in den Shaker geben.",
+    "Kräftig für etwa 10–15 Sekunden schütteln.",
+    "Durch das Barsieb in ein hohes Glas auf frisches Eis abseihen.",
+    "Den alkoholfreien Blue Curaçao Sirup langsam hineinfließen lassen, damit sich das leuchtende Poolblau entfaltet.",
+    "Variante für Erwachsene (Frisch & Leicht): Ananassaft, Kokoswasser, frischen Limettensaft und Blue Curaçao Sirup mit Eis ins Glas geben und mit Sprudelwasser auffüllen."
+  ],
+  "tastingNotes": "Tropischer Mocktail in leuchtendem Poolblau – cremig mit Kokossirup und Sahne für Kids oder frisch und leicht mit Kokoswasser, Limette und Sprudelwasser."
+}

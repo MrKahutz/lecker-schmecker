@@ -1,0 +1,44 @@
+{
+  "id": "milchreis",
+  "world": "yummy",
+  "title": "Milchreis",
+  "subtitle": "Cremiger Klassiker aus dem Thermomix, perfekt mit Zimt-Zucker oder Roter Grütze",
+  "category": "Dessert",
+  "prepMinutes": 5,
+  "cookMinutes": 60,
+  "servings": 8,
+  "sourceNote": "Cookidoo",
+  "tags": [
+    "Cookidoo",
+    "Thermomix"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Milch",
+      "amount": 1000,
+      "unit": "g"
+    },
+    {
+      "name": "Zucker",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "name": "Milchreis",
+      "amount": 220,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Milch, Zucker, Salz und Milchreis in den Mixtopf geben und 42–45 Min./90 °C/Linkslauf/Stufe 1 garen.",
+    "Milchreis in eine Schüssel umfüllen und 15 Minuten quellen lassen.",
+    "Warm oder kalt – optional mit Zimt-Zucker, Roter Grütze oder etwas zusätzlicher Milch für die gewünschte Konsistenz – servieren."
+  ],
+  "tips": "Ergibt 8 Portionen als Dessert bzw. 3–4 Portionen als Hauptgericht."
+}

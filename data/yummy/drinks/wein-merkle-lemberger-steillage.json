@@ -1,0 +1,14 @@
+{
+  "id": "wein-merkle-lemberger-steillage",
+  "title": "Lemberger Steillage",
+  "category": "Wein",
+  "winery": "Merkle",
+  "wineType": "Rotwein",
+  "subtitle": "Solider Standard",
+  "vintageOrOrigin": "Weingut Merkle",
+  "tasteProfile": [
+    "Rotwein",
+    "Merkle"
+  ],
+  "tastingNotes": "Solider Standard"
+}

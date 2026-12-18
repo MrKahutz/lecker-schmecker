@@ -1,0 +1,52 @@
+{
+  "id": "eierlikoer-eis",
+  "world": "yummy",
+  "title": "Eierlikör-Eis",
+  "subtitle": "Cremiges Eis mit feinem Eierlikör und knackigen Zartbitterschoko-Stückchen",
+  "category": "Eis",
+  "prepMinutes": 20,
+  "cookMinutes": 60,
+  "servings": 6,
+  "sourceNote": "Springlane Rezeptbuch",
+  "tags": [
+    "Eierlikör",
+    "Eismaschine"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Eier",
+      "amount": 2
+    },
+    {
+      "name": "Zucker",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "name": "Milch",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "name": "Sahne",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "Eierlikör",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "name": "Zartbitterschokolade",
+      "amount": 100,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Eier und Zucker verrühren. Im heißen Wasserbad ca. 5 Minuten aufschlagen, bis die Masse leicht eindickt. Milch erwärmen und nach und nach in die Ei-Zucker-Masse einrühren. Masse abkühlen lassen.",
+    "Sahne steif schlagen und unterheben. In die Eismaschine füllen und 10 Minuten rühren lassen. Eierlikör dazugeben und weitere 10 Minuten einrühren lassen.",
+    "Schokolade grob hacken und dazugeben. Eismasse weitere 40 Minuten gefrieren lassen."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "flamingorino",
+  "title": "Flamingorino",
+  "category": "Aperitifs",
+  "subtitle": "Fruchtig-herber Rosé-Wermut-Aperitif mit Grapefruitlikör, Limette und Tonic",
+  "tags": [],
+  "tasteProfile": [
+    "Fruchtig",
+    "Herb",
+    "Spritzig"
+  ],
+  "ingredients": [
+    {
+      "name": "Lustau Vermut Rose",
+      "amount": "50 ml"
+    },
+    {
+      "name": "Vedrenne Liqueur de Pampelmousse",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Limettensaft",
+      "amount": "10 ml"
+    },
+    {
+      "name": "Tonic Water",
+      "amount": "zum Auffüllen"
+    }
+  ],
+  "steps": [
+    "Lustau Vermut Rose, Vedrenne Liqueur de Pampelmousse und Limettensaft auf Eis ins Glas geben und mit Tonic Water auffüllen."
+  ],
+  "tastingNotes": "Eventuell von allem etwas mehr nehmen! (1 Glas)"
+}

@@ -1,0 +1,115 @@
+{
+  "id": "blaubeermuffins-mit-streuseln",
+  "world": "yummy",
+  "title": "Blaubeermuffins mit Streuseln",
+  "subtitle": "Lockere Buttermilch-Muffins mit frischen Blaubeeren und knusprigen Butterstreuseln",
+  "category": "Backen",
+  "prepMinutes": 20,
+  "cookMinutes": 20,
+  "servings": 12,
+  "servingsLabel": "Muffins",
+  "sourceUrl": "https://knusperstuebchen.net/2018/06/24/blaubeermuffins-mit-streusel-sonntagsglueck-to-go/",
+  "tags": [
+    "Blaubeeren"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Eier",
+      "amount": 2,
+      "unit": "Stück",
+      "group": "Teig"
+    },
+    {
+      "name": "Butter",
+      "amount": 125,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Zucker",
+      "amount": 110,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Vanillezucker",
+      "amount": 2,
+      "unit": "EL",
+      "group": "Teig"
+    },
+    {
+      "name": "Mehl",
+      "amount": 250,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Backpulver",
+      "amount": 1,
+      "unit": "TL",
+      "group": "Teig"
+    },
+    {
+      "name": "Natron",
+      "amount": 1,
+      "unit": "TL",
+      "group": "Teig"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise",
+      "group": "Teig"
+    },
+    {
+      "name": "Buttermilch",
+      "amount": 160,
+      "unit": "ml",
+      "group": "Teig"
+    },
+    {
+      "name": "Blaubeeren",
+      "amount": 200,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Butter",
+      "amount": 20,
+      "unit": "g",
+      "group": "Streusel"
+    },
+    {
+      "name": "Zucker",
+      "amount": 15,
+      "unit": "g",
+      "group": "Streusel"
+    },
+    {
+      "name": "Vanillezucker",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Streusel"
+    },
+    {
+      "name": "Mehl",
+      "amount": 50,
+      "unit": "g",
+      "group": "Streusel"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise",
+      "group": "Streusel"
+    }
+  ],
+  "steps": [
+    "Für die Streusel Butter, Zucker, Vanillezucker, Mehl und Salz krümelig vermengen und kalt stellen. Backofen auf 170 °C Ober- und Unterhitze vorheizen.",
+    "Für den Teig Butter, Zucker und Vanillezucker verrühren, bis die Masse luftig aufgeschlagen ist. Eier nach und nach hinzufügen. Mehl, Backpulver, Natron und Salz mischen. Buttermilch und Mehlmasse nach und nach hinzufügen.",
+    "Muffinform mit Papierformen auslegen. Teig großzügig zu ¾ in die Formen geben. Blaubeeren auf den Teig geben und leicht eindrücken, mit den Streuseln bestreuen und im Ofen 15-20 Minuten backen. Garprobe machen und abkühlen lassen."
+  ],
+  "image": "images/yummy/blaubeermuffins-mit-streuseln.jpg",
+  "aiGeneratedImage": false
+}

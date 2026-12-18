@@ -1,0 +1,121 @@
+{
+  "id": "pasta-mit-ofenkuerbis-paprika-sauce",
+  "world": "yummy",
+  "title": "Pasta mit Ofenkürbis-Paprika-Sauce",
+  "subtitle": "Herbstliche Linguine in cremiger Sauce aus geröstetem Hokkaido-Kürbis, Paprika und Mozzarella",
+  "category": "Hauptgericht",
+  "prepMinutes": 15,
+  "cookMinutes": 40,
+  "servings": 6,
+  "image": "images/yummy/pasta-mit-ofenkuerbis-paprika-sauce.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://knusperstuebchen.net/2021/10/28/pasta-mit-ofenkuerbis-paprika-sauce-herbstliches-seelenfutter/#Rezept",
+  "tags": [
+    "Pasta",
+    "Paprika",
+    "Kürbis",
+    "Ofengericht",
+    "Italienisch",
+    "Veggie"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "amount": 1,
+      "name": "kleiner Hokkaido",
+      "note": "ca. 400 g"
+    },
+    {
+      "amount": 1,
+      "name": "große Paprika"
+    },
+    {
+      "amount": 1,
+      "name": "große rote Zwiebel"
+    },
+    {
+      "amount": 2,
+      "name": "Knoblauchzehen"
+    },
+    {
+      "amount": 60,
+      "unit": "ml",
+      "name": "Olivenöl"
+    },
+    {
+      "amount": 2,
+      "unit": "Zweige",
+      "name": "Thymian",
+      "note": "2-3 Zweige"
+    },
+    {
+      "amount": 1,
+      "unit": "TL",
+      "name": "getrockneter Rosmarin"
+    },
+    {
+      "amount": 1,
+      "unit": "TL",
+      "name": "getrockneter Oregano"
+    },
+    {
+      "amount": 2,
+      "unit": "EL",
+      "name": "Basilikum"
+    },
+    {
+      "amount": 1.5,
+      "unit": "TL",
+      "name": "Salz"
+    },
+    {
+      "amount": 2,
+      "unit": "TL",
+      "name": "Paprikapulver edelsüß"
+    },
+    {
+      "amount": 1,
+      "unit": "Msp.",
+      "name": "Chili"
+    },
+    {
+      "amount": 1,
+      "unit": "TL",
+      "name": "Pfeffer"
+    },
+    {
+      "amount": 200,
+      "unit": "ml",
+      "name": "Gemüsebrühe"
+    },
+    {
+      "amount": 150,
+      "unit": "ml",
+      "name": "Sahne"
+    },
+    {
+      "amount": 200,
+      "unit": "g",
+      "name": "Mozzarella",
+      "note": "Abtropfgewicht"
+    },
+    {
+      "amount": 500,
+      "unit": "g",
+      "name": "Garofalo Linguine",
+      "note": "ungekocht"
+    },
+    {
+      "name": "Rucola",
+      "note": "nach Belieben"
+    }
+  ],
+  "steps": [
+    "Den Backofen auf 200 °C Umluft vorheizen. Kürbis halbieren, aushöhlen und in Spalten schneiden. Paprika entkernen und in grobe Stücke schneiden. Zwiebel in Ringe schneiden. Knoblauch leicht andrücken.",
+    "Das Olivenöl und die Gewürze in eine Ofenform geben und gut vermengen. Kürbis, Paprika, Zwiebel und Knoblauch dazugeben und vermengen.",
+    "Im Backofen 30-40 Minuten backen bis der Kürbis weich ist. Derweil die Pasta al dente kochen.",
+    "Das Gemüse aus dem Ofen nehmen, mit der Brühe und Sahne ablöschen und gut verrühren. Die Masse (in einen Mixer geben und) pürieren. Masse zurück in die Ofenform geben.",
+    "Die al dente gekochte Pasta zu der Sauce geben und alles gut vermengen. Fünf Minuten im Ofen ziehen lassen. Herausnehmen, den Mozzarella und nach Belieben Rucola zur Pasta geben und servieren."
+  ],
+  "tips": "Wer keinen Mozzarella mag, kann z. B. 100 g Feta zum Ofengemüse geben und mitrösten. Alles pürieren und servieren."
+}

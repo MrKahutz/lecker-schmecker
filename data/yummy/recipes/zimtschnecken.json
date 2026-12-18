@@ -1,0 +1,90 @@
+{
+  "id": "zimtschnecken",
+  "world": "yummy",
+  "title": "Zimtschnecken",
+  "subtitle": "Knusprige Plätzchen-Zimtschnecken aus Frischkäseteig mit braunem Zucker, Zimt und Nüssen",
+  "category": "Plätzchen",
+  "prepMinutes": 30,
+  "cookMinutes": 10,
+  "servings": 2,
+  "image": "images/yummy/zimtschnecken.jpg",
+  "aiGeneratedImage": false,
+  "sourceNote": "Knusperstübchen",
+  "tags": [
+    "Zimt",
+    "Frischkäse",
+    "Weihnachten"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Mehl",
+      "amount": 250,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Gemahlene Mandeln oder Haselnüsse",
+      "amount": 100,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Zucker",
+      "amount": 50,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Zimt",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Teig"
+    },
+    {
+      "name": "Butter",
+      "amount": 180,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Frischkäse",
+      "amount": 180,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Brauner Zucker",
+      "amount": 120,
+      "unit": "g",
+      "group": "Füllung"
+    },
+    {
+      "name": "Zimt",
+      "amount": 2,
+      "unit": "EL",
+      "group": "Füllung"
+    },
+    {
+      "name": "Weiche Butter",
+      "amount": 5,
+      "unit": "EL",
+      "group": "Füllung"
+    },
+    {
+      "name": "Gemahlene Mandeln oder Haselnüsse",
+      "amount": 50,
+      "unit": "g",
+      "group": "Füllung"
+    }
+  ],
+  "steps": [
+    "Zutaten für den Teig in eine Schüssel geben und verkneten, wenn er zu klebrig ist, etwas mehr Mehl hinzugeben.",
+    "Teig in Frischhaltefolie wickeln und 2h oder über Nacht kühlen.",
+    "Teig in vier Teile teilen. Zucker, Nüsse und Zimt mischen. Teig jeweils auf einer bemehlten Arbeitsfläche zu einem Rechteck ausrollen.",
+    "1 EL weiche Butter auf den kompletten Teig verteilen. Zucker-Zimt über den Teig streuen, leicht andrücken und den Teig der Länge nach (wie Zimtschnecken) einrollen. Teigrolle zusammendrücken, nochmals in Frischhaltefolie wickeln und 30 Minuten im TK kühlen.",
+    "Etwas Zucker-Zimt übrig behalten. Teigrolle in 5 mm dicke Scheiben schneiden, den äußeren Kreis durch die restliche Butter rollen und dann durch die restliche Zucker-Zimt-Mischung rollen.",
+    "Im Ofen bei 180°C Umluft ca. 10 Minuten backen, komplett auskühlen lassen und erst dann in Plätzchendosen füllen."
+  ],
+  "tips": "Die Teigmenge ergibt ca. 2 Backbleche Plätzchen-Zimtschnecken."
+}

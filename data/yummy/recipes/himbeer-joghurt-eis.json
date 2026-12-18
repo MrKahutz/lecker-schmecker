@@ -1,0 +1,54 @@
+{
+  "id": "himbeer-joghurt-eis",
+  "world": "yummy",
+  "title": "Himbeer-Joghurt-Eis",
+  "subtitle": "Erfrischendes Joghurteis mit marmoriertem Himbeerpüree",
+  "category": "Eis",
+  "prepMinutes": 15,
+  "cookMinutes": 105,
+  "servings": 6,
+  "sourceUrl": "https://www.springlane.de/magazin/rezeptideen/himbeer-joghurt-eis/",
+  "tags": [
+    "Himbeeren",
+    "Joghurt",
+    "Eismaschine"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Naturjoghurt",
+      "amount": 600,
+      "unit": "g"
+    },
+    {
+      "name": "Sahne",
+      "amount": 375,
+      "unit": "g"
+    },
+    {
+      "name": "Puderzucker",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "Zitronensaft",
+      "amount": 1.5,
+      "unit": "EL"
+    },
+    {
+      "name": "TK-Himbeeren",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "Zucker",
+      "amount": 3,
+      "unit": "EL"
+    }
+  ],
+  "steps": [
+    "Himbeeren auftauen lassen und mit Zucker pürieren. Durch ein Sieb streichen und kalt stellen.",
+    "Sahne und Joghurt mit Puderzucker und Zitronensaft verrühren. In die Eismaschine geben und ca. 45 Minuten gefrieren lassen.",
+    "Eis in einen Aufbewahrungsbehälter geben, dabei zwischendurch immer wieder Himbeerpüree dazugeben und für ein schönes Muster nur grob mit einem Esslöffel vermengen. Ca. 1 Stunde nachfrieren lassen."
+  ]
+}

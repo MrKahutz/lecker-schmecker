@@ -1,0 +1,70 @@
+{
+  "id": "cherry-vanilla-smash",
+  "title": "Cherry Vanilla Smash",
+  "category": "Alkoholfrei",
+  "subtitle": "Fruchtiger Kirsch-Vanille-Mocktail auf Crushed Ice mit spritziger Zitrone",
+  "tags": [
+    "Virgin",
+    "Alkoholfrei",
+    "Aperitif",
+    "Cremig & Dessert"
+  ],
+  "tasteProfile": [
+    "Fruchtig",
+    "Vanillig",
+    "Spritzig"
+  ],
+  "ingredients": [
+    {
+      "name": "Kirschnektar (Kids-Version)",
+      "amount": "120 ml"
+    },
+    {
+      "name": "Vanillesirup (Kids-Version)",
+      "amount": "2 cl"
+    },
+    {
+      "name": "Frischer Zitronensaft (Kids-Version)",
+      "amount": "1 Spritzer"
+    },
+    {
+      "name": "Zitronenlimonade (z. B. Sprite) oder Sprudelwasser (Kids-Version)",
+      "amount": "zum Auffüllen"
+    },
+    {
+      "name": "Crushed Ice",
+      "amount": "reichlich"
+    },
+    {
+      "name": "Cocktailkirschen am Spieß (Deko)",
+      "amount": "nach Bedarf"
+    },
+    {
+      "name": "Herber Sauerkirsch-Direktsaft, ungesüßt (Erwachsenen-Variante)",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Frischer Limettensaft (Erwachsenen-Variante)",
+      "amount": "2 cl"
+    },
+    {
+      "name": "Frischer Rosmarin (Erwachsenen-Variante)",
+      "amount": "1 Zweig"
+    },
+    {
+      "name": "Spicy Ginger Beer (Erwachsenen-Variante)",
+      "amount": "zum Auffüllen"
+    },
+    {
+      "name": "Bourbon Whiskey oder Dry Gin (Erwachsenen-Variante, optional)",
+      "amount": "4 cl"
+    }
+  ],
+  "steps": [
+    "Kids-Version: Kirschnektar, Vanillesirup und Zitronensaft direkt im Glas auf reichlich Crushed Ice verrühren.",
+    "Mit einem Schluck Zitronenlimonade oder Sprudelwasser spritzig toppen.",
+    "Mit Cocktailkirschen am Holzspieß garnieren.",
+    "Variante für Erwachsene (Würzig-Frisch, ohne Minze): Limettensaft und Rosmarinzweig im Glas kurz leicht andrücken, Sauerkirschsaft und Eis zugeben und mit scharfem Ginger Beer aufgießen (optional mit 4 cl Bourbon Whiskey oder Dry Gin)."
+  ],
+  "tastingNotes": "Vielseitiger Kirsch-Drink für 1 Glas: als süß-spritziger Kids-Mocktail mit Vanille oder als würzig-frische Erwachsenen-Variante mit Sauerkirsche, Rosmarin und Ginger Beer."
+}

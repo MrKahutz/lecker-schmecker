@@ -1,0 +1,48 @@
+{
+  "id": "fluessiger-solero",
+  "title": "Flüssiger Solero",
+  "category": "Cocktails",
+  "subtitle": "Cremig-tropischer Cocktail mit Malibu, Passoã, Vanille und Orangensaft",
+  "tags": [
+    "Kokos",
+    "Passionsfrucht",
+    "Vanille",
+    "Orangensaft",
+    "Ungetestet"
+  ],
+  "tasteProfile": [
+    "Tropisch",
+    "Vanillig",
+    "Fruchtig"
+  ],
+  "ingredients": [
+    {
+      "name": "Malibu",
+      "amount": "4 cl"
+    },
+    {
+      "name": "Passoã",
+      "amount": "2 cl"
+    },
+    {
+      "name": "Monin Vanille Sirup",
+      "amount": "1–2 cl"
+    },
+    {
+      "name": "Orangensaft",
+      "amount": "ca. 8–10 cl"
+    },
+    {
+      "name": "Sahne (für cremige Konsistenz) oder Zitronensaft (für mehr Frische)",
+      "amount": "optional, 1 Schuss"
+    },
+    {
+      "name": "Eiswürfel",
+      "amount": "nach Bedarf"
+    }
+  ],
+  "steps": [
+    "Alles mit Eiswürfeln im Shaker kräftig schütteln. Durch die Sahne und den Saft bekommt der Drink eine tolle Schaumkrone."
+  ],
+  "tastingNotes": "Schmeckt 1:1 wie das berühmte Eis – perfekte Kombination aus Kokos (Malibu), Passionsfrucht (Passoã) und Vanille."
+}

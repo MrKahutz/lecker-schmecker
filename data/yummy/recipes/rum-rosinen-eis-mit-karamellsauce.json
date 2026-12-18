@@ -1,0 +1,86 @@
+{
+  "id": "rum-rosinen-eis-mit-karamellsauce",
+  "world": "yummy",
+  "title": "Rum-Rosinen-Eis mit Karamellsauce",
+  "subtitle": "Aromatisches Eis mit in braunem Rum gezogenen Rosinen und salziger Karamellsauce",
+  "category": "Eis",
+  "prepMinutes": 30,
+  "cookMinutes": 100,
+  "servings": 6,
+  "sourceUrl": "https://www.springlane.de/magazin/rezeptideen/rum-rosinen-eis-mit-karamellsauce/",
+  "tags": [
+    "Rosinen",
+    "Rum",
+    "Eismaschine"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Rosinen",
+      "amount": 200,
+      "unit": "g",
+      "group": "Für das Eis"
+    },
+    {
+      "name": "Brauner Rum",
+      "amount": 120,
+      "unit": "ml",
+      "group": "Für das Eis"
+    },
+    {
+      "name": "Milch",
+      "amount": 720,
+      "unit": "ml",
+      "group": "Für das Eis"
+    },
+    {
+      "name": "Zucker",
+      "amount": 130,
+      "unit": "g",
+      "group": "Für das Eis"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise",
+      "group": "Für das Eis"
+    },
+    {
+      "name": "Eigelb",
+      "amount": 4,
+      "group": "Für das Eis"
+    },
+    {
+      "name": "Zucker",
+      "amount": 200,
+      "unit": "g",
+      "group": "Für die Karamellsauce"
+    },
+    {
+      "name": "Sahne",
+      "amount": 240,
+      "unit": "ml",
+      "group": "Für die Karamellsauce"
+    },
+    {
+      "name": "Salz",
+      "amount": 0.5,
+      "unit": "TL",
+      "group": "Für die Karamellsauce"
+    },
+    {
+      "name": "Wasser",
+      "amount": 60,
+      "unit": "ml",
+      "group": "Für die Karamellsauce"
+    }
+  ],
+  "steps": [
+    "Rosinen und Rum auf mittlerer Stufe erhitzen. Ein paar Minuten simmern lassen, vom Herd nehmen und abgedeckt 2-3 Stunden ziehen lassen.",
+    "In einem Topf Milch, Zucker und Salz verrühren und auf mittlerer Stufe erhitzen, vom Herd nehmen.",
+    "Eigelbe verquirlen. Milch-Zucker-Mischung unter Rühren zu den Eigelben geben. Eismasse zurück in den Topf geben und unter stetigem Rühren erneut erhitzen, etwas eindicken lassen. 1 Stunde kaltstellen.",
+    "Rosinen abtropfen lassen, Rum dabei auffangen und unter die Eismasse rühren. Eismasse in die Eismaschine geben und 30-40 Minuten gefrieren lassen. Kurz vor Ende der Gefrierzeit Rosinen dazugeben. Eis im Gefrierfach vollständig gefrieren lassen.",
+    "Für die Karamellsauce Sahne kurz erwärmen und beiseitestellen. Zucker und Wasser auf mittlerer Stufe erhitzen und Zucker karamellisieren lassen (nicht rühren!). Sobald der Zucker eine helle Bernsteinfarbe angenommen hat, Topf vom Herd nehmen.",
+    "Karamell mit Sahne ablöschen, dabei gut rühren. Erneut auf mittlerer Stufe und unter stetigem Rühren erhitzen. Salz dazugeben. Sollte die Sauce zu dünnflüssig sein, kannst du sie noch etwas eindicken lassen."
+  ]
+}

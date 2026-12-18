@@ -1,0 +1,41 @@
+{
+  "id": "soco-sixty",
+  "title": "SoCo Sixty",
+  "category": "Cocktails",
+  "subtitle": "Fruchtig-herber Cocktail mit Southern Comfort, Lillet Blanc und Pampelle",
+  "garnish": "Orangenzeste",
+  "tags": [
+    "Aperitif"
+  ],
+  "tasteProfile": [
+    "Fruchtig",
+    "Herb",
+    "Zitrus"
+  ],
+  "ingredients": [
+    {
+      "name": "Southern Comfort",
+      "amount": "3 cl"
+    },
+    {
+      "name": "Lillet Blanc oder Vermouth",
+      "amount": "2 cl"
+    },
+    {
+      "name": "Pampelle oder Aperol",
+      "amount": "1 cl"
+    },
+    {
+      "name": "Zitronensaft",
+      "amount": "1 Dash"
+    },
+    {
+      "name": "Orangenzeste (Garnitur)"
+    }
+  ],
+  "steps": [
+    "Im Shaker mit Eis shaken und ohne Eis ins Glas abseihen.",
+    "Mit einer Orangenzeste garnieren."
+  ],
+  "tastingNotes": "Ausgewogener Shortdrink aus Southern Comfort, floralem Lillet Blanc oder Vermouth und bitter-fruchtiger Grapefruit- bzw. Aperol-Note."
+}

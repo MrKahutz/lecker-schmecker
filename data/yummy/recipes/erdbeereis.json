@@ -1,0 +1,64 @@
+{
+  "id": "erdbeereis",
+  "world": "yummy",
+  "title": "Erdbeereis",
+  "subtitle": "Klassisches, cremiges Erdbeereis mit frischem Erdbeerpüree und Vanille",
+  "category": "Eis",
+  "prepMinutes": 20,
+  "cookMinutes": 50,
+  "servings": 5,
+  "sourceNote": "Springlane Rezeptbuch",
+  "tags": [
+    "Erdbeeren",
+    "Eismaschine"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Erdbeeren",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "Ei",
+      "amount": 1
+    },
+    {
+      "name": "Eigelb",
+      "amount": 1
+    },
+    {
+      "name": "Zucker",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "Salz"
+    },
+    {
+      "name": "Vanilleextrakt",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Zitronensaft",
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "name": "Sahne",
+      "amount": 250,
+      "unit": "ml"
+    },
+    {
+      "name": "Vollmilch",
+      "amount": 240,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    "Erdbeeren vom Strunk befreien und fein pürieren.",
+    "Ei und Eigelb, Salz und Zucker hellgelb aufschlagen. Erdbeerpüree, Vanilleextrakt, Zitronensaft, Sahne und Milch dazugeben und verrühren. Masse auf Kühlschranktemperatur abkühlen lassen.",
+    "Eismasse in die Eismaschine geben und ca. 50 Minuten gefrieren lassen."
+  ]
+}

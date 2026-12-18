@@ -1,0 +1,129 @@
+{
+  "id": "streusel-quarkkuchen-mit-apfelmus",
+  "world": "yummy",
+  "title": "Streusel-Quarkkuchen mit Apfelmus",
+  "subtitle": "Knuspriger Blechkuchen mit cremiger Quarkfüllung und fruchtigem Apfelmus",
+  "category": "Backen",
+  "prepMinutes": 25,
+  "cookMinutes": 40,
+  "servings": 12,
+  "bakingPan": {
+    "type": "rect",
+    "sizeA": 25,
+    "sizeB": 38,
+    "label": "Backblech 25 × 38 cm"
+  },
+  "image": "images/yummy/streusel-quarkkuchen-mit-apfelmus.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://knusperstuebchen.net/2022/03/20/streusel-quarkkuchen-mit-apfelmus-knuspriger-blechkuchen/",
+  "tags": [
+    "Apfelmus",
+    "Italienisch"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Mehl",
+      "amount": 400,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Butter",
+      "amount": 190,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Zucker",
+      "amount": 150,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Vanillezucker",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Teig"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Msp.",
+      "group": "Teig"
+    },
+    {
+      "name": "Naturjoghurt",
+      "amount": 1.5,
+      "unit": "EL",
+      "note": "1–2 EL",
+      "group": "Teig"
+    },
+    {
+      "name": "Haferflocken",
+      "amount": 3,
+      "unit": "EL",
+      "note": "wahlweise",
+      "group": "Teig"
+    },
+    {
+      "name": "Quark",
+      "amount": 1000,
+      "unit": "g",
+      "note": "20 % Fett",
+      "group": "Füllung"
+    },
+    {
+      "name": "Mascarpone",
+      "amount": 200,
+      "unit": "g",
+      "group": "Füllung"
+    },
+    {
+      "name": "Zucker",
+      "amount": 200,
+      "unit": "g",
+      "group": "Füllung"
+    },
+    {
+      "name": "Vanillezucker",
+      "amount": 2,
+      "unit": "EL",
+      "group": "Füllung"
+    },
+    {
+      "name": "Mehl",
+      "amount": 20,
+      "unit": "g",
+      "group": "Füllung"
+    },
+    {
+      "name": "Stärke",
+      "amount": 20,
+      "unit": "g",
+      "group": "Füllung"
+    },
+    {
+      "name": "Eier",
+      "amount": 5,
+      "group": "Füllung"
+    },
+    {
+      "name": "Apfelmus",
+      "amount": 350,
+      "unit": "g",
+      "group": "Füllung"
+    },
+    {
+      "name": "Puderzucker",
+      "note": "zum Bestreuen",
+      "group": "Füllung"
+    }
+  ],
+  "steps": [
+    "Den Backofen auf 200 °C Umluft vorheizen. Für den Teig Mehl, Butter, Zucker, Vanillezucker und Salz krümelig vermengen. Etwas Joghurt hinzugeben, bis der Teig zusammenkommt, er sollte nicht klebrig sein. 2/3 des Teigs auf den Boden eines Backblechs geben und gleichmäßig andrücken. Den Boden 10 Minuten backen.",
+    "Zum Rest des Teigs nach Belieben 3 Esslöffel Haferflocken hinzugeben und krümelig vermengen (geht auch ohne). Beiseite stellen.",
+    "Für die Füllung Quark, Mascarpone, Zucker, Vanillezucker, Mehl und Stärke in eine Schüssel geben und gut verrühren. Die Eier verquirlen und unter die Masse heben. Die Masse auf den vorgebackenen Boden geben.",
+    "Das Apfelmus mit einem Teelöffel in Klecksen auf die Creme geben und mit einem Holzstab etwas durchziehen und verteilen. Die Streusel darauf geben und den Kuchen bei 170 °C Umluft 30 Minuten goldbraun backen. Auskühlen lassen, mit etwas Puderzucker bestreuen und servieren."
+  ]
+}

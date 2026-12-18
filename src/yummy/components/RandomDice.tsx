@@ -119,11 +119,20 @@ export function RandomDice({
           </div>
         ) : (
           <div className="y-card">
-            <img
-              src={resolveAsset(current.image)}
-              alt={current.title}
-              style={{ width: '100%', aspectRatio: '16 / 9', objectFit: 'cover' }}
-            />
+            {current.image && (
+              <div className="y-detail-photo-wrap">
+                <img
+                  src={resolveAsset(current.image)}
+                  alt={current.title}
+                  style={{ width: '100%', aspectRatio: '16 / 9', objectFit: 'cover' }}
+                />
+                {current.aiGeneratedImage && (
+                  <span className="y-ai-badge" title="KI-generiertes Symbolbild">
+                    KI-Bild
+                  </span>
+                )}
+              </div>
+            )}
             <div className="y-card-body">
               <div className="y-card-meta">
                 <span>{current.category}</span>

@@ -1,0 +1,133 @@
+{
+  "id": "kirsch-streuselkuchen-mit-quark",
+  "world": "yummy",
+  "title": "Kirsch-Streuselkuchen mit Quark",
+  "subtitle": "Cremiger Blechkuchen mit Quark-Mascarpone-Füllung, Sauerkirschen und knusprigen Streuseln",
+  "category": "Backen",
+  "prepMinutes": 25,
+  "cookMinutes": 40,
+  "servings": 24,
+  "servingsLabel": "Stücke",
+  "bakingPan": {
+    "type": "rect",
+    "sizeA": 30,
+    "sizeB": 40,
+    "label": "Backblech 30 × 40 cm"
+  },
+  "sourceUrl": "https://knusperstuebchen.net/2024/08/11/kirsch-streuselkuchen-mit-quark-einfaches-und-leckeres-rezept/",
+  "tags": [
+    "Kirschen",
+    "Streusel",
+    "Italienisch"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Mehl",
+      "amount": 400,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Butter",
+      "amount": 210,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Zucker",
+      "amount": 150,
+      "unit": "g",
+      "group": "Teig"
+    },
+    {
+      "name": "Vanillezucker",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Teig"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Msp.",
+      "group": "Teig"
+    },
+    {
+      "name": "Haferflocken",
+      "amount": 3,
+      "unit": "EL",
+      "note": "wahlweise für die Streusel",
+      "group": "Teig"
+    },
+    {
+      "name": "Quark",
+      "amount": 750,
+      "unit": "g",
+      "note": "20 % Fett",
+      "group": "Füllung"
+    },
+    {
+      "name": "Mascarpone",
+      "amount": 400,
+      "unit": "g",
+      "group": "Füllung"
+    },
+    {
+      "name": "Zucker",
+      "amount": 200,
+      "unit": "g",
+      "group": "Füllung"
+    },
+    {
+      "name": "Vanillezucker",
+      "amount": 2,
+      "unit": "EL",
+      "group": "Füllung"
+    },
+    {
+      "name": "Mehl",
+      "amount": 20,
+      "unit": "g",
+      "group": "Füllung"
+    },
+    {
+      "name": "Stärke",
+      "amount": 20,
+      "unit": "g",
+      "group": "Füllung"
+    },
+    {
+      "name": "Eier",
+      "amount": 5,
+      "unit": "Stück",
+      "group": "Füllung"
+    },
+    {
+      "name": "Kirschen",
+      "amount": 350,
+      "unit": "g",
+      "note": "Sauerkirschen, gerne TK",
+      "group": "Füllung"
+    },
+    {
+      "name": "Mehl",
+      "amount": 1,
+      "unit": "EL",
+      "note": "für die Kirschen",
+      "group": "Füllung"
+    },
+    {
+      "name": "Puderzucker",
+      "note": "zum Bestreuen",
+      "group": "Füllung"
+    }
+  ],
+  "steps": [
+    "Den Backofen auf 200 °C Umluft vorheizen. Für den Teig Mehl, Butter, Zucker, Vanillezucker und Salz krümelig vermengen. Der Teig sollte nicht klebrig sein. ⅔ des Teigs auf den Boden eines Backblechs geben, gleichmäßig andrücken und den Boden 10 Minuten backen.",
+    "Zum Rest des Teigs nach Belieben 3 Esslöffel Haferflocken hinzugeben, krümelig vermengen und in den Kühlschrank stellen.",
+    "Für die Füllung Quark, Mascarpone, Zucker, Vanillezucker, Mehl und Stärke in eine Schüssel geben und gut verrühren. Die Eier verquirlen und unter die Masse heben. Die Masse auf den vorgebackenen Boden geben.",
+    "Die Kirschen in eine Schüssel geben, mit dem 1 EL Mehl verrühren und auf dem Kuchen verteilen. Die Streusel darauf geben und den Kuchen bei 170 °C Umluft 30 Minuten goldbraun backen. Auskühlen lassen, mit etwas Puderzucker bestreuen und servieren."
+  ],
+  "image": "images/yummy/kirsch-streuselkuchen-mit-quark.jpg",
+  "aiGeneratedImage": false
+}

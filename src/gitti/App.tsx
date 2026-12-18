@@ -25,7 +25,7 @@ const FAV_STORAGE_KEY = 'gitti-favorites-v1';
 function loadFavorites(): Set<string> {
   try {
     const raw = localStorage.getItem(FAV_STORAGE_KEY);
-    if (!raw) return new Set(['koenigsberger-klopse', 'apfelkuchen-vom-blech']);
+    if (!raw) return new Set();
     return new Set(JSON.parse(raw) as string[]);
   } catch {
     return new Set();
@@ -210,22 +210,26 @@ export default function App() {
 
       {filteredRecipes.length === 0 ? (
         <div className="gitti-empty">
-          <h2>Kein Rezept gefunden</h2>
+          <h2>{recipes.length === 0 ? 'Noch keine Rezepte hinterlegt' : 'Kein Rezept gefunden'}</h2>
           <p>
-            {activeTab === 'Lieblinge'
-              ? 'Tippe auf das Herz bei einem Rezept, um es als Liebling zu merken'
-              : 'Für diese Suche gibt es gerade keinen Treffer'}
+            {recipes.length === 0
+              ? 'Sobald die ersten Rezeptzettel eingepflegt sind, erscheinen sie hier'
+              : activeTab === 'Lieblinge'
+                ? 'Tippe auf das Herz bei einem Rezept, um es als Liebling zu merken'
+                : 'Für diese Suche gibt es gerade keinen Treffer'}
           </p>
-          <button
-            type="button"
-            className="gitti-btn gitti-btn-primary"
-            onClick={() => {
-              setQuery('');
-              setActiveTab('Alle');
-            }}
-          >
-            Alle Rezepte zeigen
-          </button>
+          {recipes.length > 0 && (
+            <button
+              type="button"
+              className="gitti-btn gitti-btn-primary"
+              onClick={() => {
+                setQuery('');
+                setActiveTab('Alle');
+              }}
+            >
+              Alle Rezepte zeigen
+            </button>
+          )}
         </div>
       ) : activeTab === 'Register A–Z' ? (
         <section aria-label="Alphabetisches Register">
@@ -259,12 +263,14 @@ export default function App() {
                       className="gitti-az-row"
                       onClick={() => openRecipe(recipe.id)}
                     >
-                      <img
-                        className="gitti-az-thumb"
-                        src={resolveAsset(recipe.image)}
-                        alt=""
-                        loading="lazy"
-                      />
+                      {recipe.image && (
+                        <img
+                          className="gitti-az-thumb"
+                          src={resolveAsset(recipe.image)}
+                          alt=""
+                          loading="lazy"
+                        />
+                      )}
                       <div>
                         <div className="gitti-az-title">{recipe.title}</div>
                         <div className="gitti-az-meta">
@@ -291,11 +297,13 @@ export default function App() {
                   onClick={() => openRecipe(recipe.id)}
                 >
                   <div className="gitti-card-media">
-                    <img
-                      src={resolveAsset(recipe.image)}
-                      alt={recipe.title}
-                      loading="lazy"
-                    />
+                    {recipe.image && (
+                      <img
+                        src={resolveAsset(recipe.image)}
+                        alt={recipe.title}
+                        loading="lazy"
+                      />
+                    )}
                   </div>
                   <div className="gitti-card-body">
                     <div className="gitti-card-meta">

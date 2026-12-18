@@ -5,13 +5,15 @@ import {
   Check,
   Clock,
   CookingPot,
+  ExternalLink,
   Minus,
   Plus,
   Scale,
   Timer,
   Users,
+  UtensilsCrossed,
 } from 'lucide-react';
-import type { Recipe } from '../../shared/types';
+import type { Ingredient, Recipe } from '../../shared/types';
 import { resolveAsset } from '../../shared/pwa';
 import {
   PAN_OPTIONS,
@@ -65,6 +67,20 @@ export function YummyRecipeDetail({
     }
     return `${servings} ${recipe.servingsLabel ?? 'Portionen'}`;
   }, [mode, recipe.bakingPan, recipe.servingsLabel, selectedPan.label, servings]);
+
+  const groupedIngredients = useMemo(() => {
+    const groups: { title: string | null; items: { ing: Ingredient; index: number }[] }[] = [];
+    recipe.ingredients.forEach((ing, index) => {
+      const groupName = ing.group ?? null;
+      const last = groups[groups.length - 1];
+      if (!last || last.title !== groupName) {
+        groups.push({ title: groupName, items: [{ ing, index }] });
+      } else {
+        last.items.push({ ing, index });
+      }
+    });
+    return groups;
+  }, [recipe.ingredients]);
 
   const toggleIng = (idx: number) => {
     setChecked((prev) => {
@@ -133,11 +149,32 @@ export function YummyRecipeDetail({
       </div>
 
       <header className="y-detail-hero">
-        <img
-          className="y-detail-photo"
-          src={resolveAsset(recipe.image)}
-          alt={recipe.title}
-        />
+        <div>
+          <div className="y-detail-photo-wrap">
+            {recipe.image ? (
+              <>
+                <img
+                  className="y-detail-photo"
+                  src={resolveAsset(recipe.image)}
+                  alt={recipe.title}
+                />
+                {recipe.aiGeneratedImage && (
+                  <span className="y-ai-badge" title="KI-generiertes Symbolbild">
+                    KI-Bild
+                  </span>
+                )}
+              </>
+            ) : (
+              <div className="y-detail-photo y-media-fallback">
+                <UtensilsCrossed size={28} strokeWidth={1.5} />
+                <span className="y-media-fallback-title">{recipe.title}</span>
+              </div>
+            )}
+          </div>
+          {recipe.image && recipe.aiGeneratedImage && (
+            <p className="y-ai-caption">Symbolbild · KI-generiert</p>
+          )}
+        </div>
 
         <div>
           <p className="y-eyebrow">
@@ -149,10 +186,12 @@ export function YummyRecipeDetail({
           {recipe.subtitle && <p className="y-detail-sub">{recipe.subtitle}</p>}
 
           <div className="y-detail-facts">
-            <span className="y-fact-item">
-              <Clock size={16} strokeWidth={1.6} />
-              <span className="y-mono">{totalMinutes} Min</span>
-            </span>
+            {totalMinutes > 0 && (
+              <span className="y-fact-item">
+                <Clock size={16} strokeWidth={1.6} />
+                <span className="y-mono">{totalMinutes} Min</span>
+              </span>
+            )}
             <span className="y-fact-item">
               <Users size={16} strokeWidth={1.6} />
               <span>{scaleSummary}</span>
@@ -161,6 +200,23 @@ export function YummyRecipeDetail({
               <Timer size={16} strokeWidth={1.6} />
               <span>Zeitangaben antippen für Timer</span>
             </span>
+            {(recipe.sourceUrl || recipe.sourceNote) && (
+              <span className="y-fact-item">
+                <ExternalLink size={15} strokeWidth={1.6} />
+                {recipe.sourceUrl ? (
+                  <a
+                    className="y-source-link"
+                    href={recipe.sourceUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {recipe.sourceNote || new URL(recipe.sourceUrl).hostname.replace(/^www\./, '')}
+                  </a>
+                ) : (
+                  <span>Quelle: {recipe.sourceNote}</span>
+                )}
+              </span>
+            )}
           </div>
         </div>
       </header>
@@ -236,8 +292,8 @@ export function YummyRecipeDetail({
                       type="button"
                       className="y-icon-btn"
                       aria-label="Mehr Portionen"
-                      disabled={servings >= 24}
-                      onClick={() => setServings((s) => Math.min(24, s + 1))}
+                      disabled={servings >= 48}
+                      onClick={() => setServings((s) => Math.min(48, s + 1))}
                     >
                       <Plus size={16} strokeWidth={1.6} />
                     </button>
@@ -259,35 +315,40 @@ export function YummyRecipeDetail({
             )}
           </div>
 
-          <ul className="y-ing-list">
-            {recipe.ingredients.map((ing, i) => {
-              const scaled = scaleAmount(ing.amount, factor);
-              const amt = scaled !== undefined ? formatAmount(scaled, ing.unit) : '';
-              const isChecked = checked.has(i);
-              return (
-                <li key={i} className="y-ing-row">
-                  <button
-                    type="button"
-                    className={`y-ing-btn ${isChecked ? 'is-checked' : ''}`}
-                    onClick={() => toggleIng(i)}
-                  >
-                    <span className="y-check">
-                      {isChecked && <Check size={12} strokeWidth={2.4} />}
-                    </span>
-                    <span className="y-ing-label">
-                      {(amt || ing.unit) && (
-                        <span className="y-ing-amt">
-                          {[amt, ing.unit].filter(Boolean).join(' ')}
+          {groupedIngredients.map((group, gIdx) => (
+            <div key={gIdx}>
+              {group.title && <h3 className="y-ing-group-title">{group.title}</h3>}
+              <ul className="y-ing-list">
+                {group.items.map(({ ing, index }) => {
+                  const scaled = scaleAmount(ing.amount, factor);
+                  const amt = scaled !== undefined ? formatAmount(scaled, ing.unit) : '';
+                  const isChecked = checked.has(index);
+                  return (
+                    <li key={index} className="y-ing-row">
+                      <button
+                        type="button"
+                        className={`y-ing-btn ${isChecked ? 'is-checked' : ''}`}
+                        onClick={() => toggleIng(index)}
+                      >
+                        <span className="y-check">
+                          {isChecked && <Check size={12} strokeWidth={2.4} />}
                         </span>
-                      )}
-                      {ing.name}
-                      {ing.note && <span className="y-ing-note"> ({ing.note})</span>}
-                    </span>
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
+                        <span className="y-ing-label">
+                          {(amt || ing.unit) && (
+                            <span className="y-ing-amt">
+                              {[amt, ing.unit].filter(Boolean).join(' ')}
+                            </span>
+                          )}
+                          {ing.name}
+                          {ing.note && <span className="y-ing-note"> ({ing.note})</span>}
+                        </span>
+                      </button>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          ))}
         </section>
 
         <section aria-label="Zubereitung">

@@ -1,0 +1,124 @@
+{
+  "id": "roesti-mit-wildlachs",
+  "world": "yummy",
+  "title": "Rösti mit Wildlachs",
+  "subtitle": "Knuspriges Kartoffelrösti vom Grill mit selbstgemachter Ingwer-Chili-Mayonnaise und Räucherlachs",
+  "category": "Hauptgericht",
+  "prepMinutes": 25,
+  "cookMinutes": 15,
+  "servings": 4,
+  "sourceNote": "SWR3 Grillparty",
+  "tags": [
+    "Kartoffeln",
+    "Lachs",
+    "Asiatisch",
+    "Tex-Mex",
+    "Grillen",
+    "Vegan"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "amount": 5,
+      "unit": "g",
+      "name": "Senf"
+    },
+    {
+      "amount": 2,
+      "name": "Eigelbe"
+    },
+    {
+      "amount": 10,
+      "unit": "g",
+      "name": "Sojasauce"
+    },
+    {
+      "amount": 0.5,
+      "name": "Limette",
+      "note": "Saft"
+    },
+    {
+      "amount": 100,
+      "unit": "ml",
+      "name": "Pflanzenöl"
+    },
+    {
+      "amount": 50,
+      "unit": "ml",
+      "name": "Sesamöl"
+    },
+    {
+      "amount": 20,
+      "unit": "g",
+      "name": "Ingwer"
+    },
+    {
+      "amount": 0.5,
+      "name": "Chilischote"
+    },
+    {
+      "amount": 1,
+      "unit": "Zehe",
+      "name": "Knoblauch"
+    },
+    {
+      "amount": 2,
+      "unit": "EL",
+      "name": "Koriander"
+    },
+    {
+      "name": "Salz"
+    },
+    {
+      "amount": 500,
+      "unit": "g",
+      "name": "festkochende Kartoffeln"
+    },
+    {
+      "amount": 150,
+      "unit": "g",
+      "name": "weiße Zwiebeln"
+    },
+    {
+      "amount": 1,
+      "unit": "EL",
+      "name": "Speisestärke"
+    },
+    {
+      "name": "Salz"
+    },
+    {
+      "name": "Pfeffer"
+    },
+    {
+      "name": "Muskat"
+    },
+    {
+      "amount": 60,
+      "unit": "g",
+      "name": "Butterschmalz"
+    },
+    {
+      "amount": 50,
+      "unit": "g",
+      "name": "gemischter Salat"
+    },
+    {
+      "amount": 150,
+      "unit": "g",
+      "name": "Räucherlachs"
+    },
+    {
+      "amount": 1,
+      "unit": "Bund",
+      "name": "Dill",
+      "note": "klein"
+    }
+  ],
+  "steps": [
+    "Senf, Eigelbe, Sojasauce, Limettensaft in eine Schüssel geben und verrühren. Die Masse mit einem Schneebesen schaumig schlagen, nach und nach das Pflanzenöl und das Sesamöl unterschlagen, bis eine cremige Konsistenz entsteht.",
+    "Ingwer schälen, Chili halbieren und das Kerngehäuse entfernen, den Knoblauch schälen und alles in sehr feine Würfel schneiden. Die fein gewürfelten Zutaten in die Mayonnaise geben und mit Salz abschmecken. Die fertige Mayonnaise kalt stellen.",
+    "Kartoffeln schälen und mit einem Sparschäler in möglichst lange Streifen schneiden, weiße Zwiebeln schälen und in feine Streifen schneiden. Die Zutaten in eine Schüssel geben, mit der Speisestärke mischen und mit Salz, Pfeffer, Muskat würzen. Butterschmalz in einer beschichteten Pfanne (24cm) erhitzen und die Röstimasse fest andrücken und von beiden Seiten auf dem Grillrost bei direkter Hitze goldgelb backen. Vorsicht beim Umdrehen!",
+    "Den geputzten und gewaschenen Salat auf der Pizza verteilen, ebenso die Räucherlachscheiben und Mayonnaise darauf verteilen, mit Dillspitzen ausgarnieren und servieren."
+  ]
+}

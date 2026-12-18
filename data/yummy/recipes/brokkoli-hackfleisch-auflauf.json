@@ -1,0 +1,118 @@
+{
+  "id": "brokkoli-hackfleisch-auflauf",
+  "world": "yummy",
+  "title": "Brokkoli-Hackfleisch-Auflauf",
+  "subtitle": "Herzhafter Makkaroni-Auflauf mit Brokkoli, Hackfleisch-Sahne-Sauce und geschmolzenem Emmentaler",
+  "category": "Hauptgericht",
+  "prepMinutes": 20,
+  "cookMinutes": 35,
+  "servings": 4,
+  "sourceNote": "Cookidoo",
+  "tags": [
+    "Cookidoo",
+    "Brokkoli",
+    "Hackfleisch",
+    "Thermomix",
+    "Ofengericht"
+  ],
+  "veggie": false,
+  "bakingPan": {
+    "type": "rect",
+    "sizeA": 23,
+    "sizeB": 25,
+    "label": "Auflaufform 23 × 25 cm"
+  },
+  "ingredients": [
+    {
+      "name": "Öl",
+      "amount": 30,
+      "unit": "g",
+      "note": "aufgeteilt in 10 g + 20 g"
+    },
+    {
+      "name": "Emmentaler",
+      "amount": 70,
+      "unit": "g",
+      "note": "in Stücken"
+    },
+    {
+      "name": "Wasser",
+      "amount": 1350,
+      "unit": "g",
+      "note": "aufgeteilt in 1150 g + 200 g"
+    },
+    {
+      "name": "Salz",
+      "amount": 2,
+      "unit": "TL",
+      "note": "aufgeteilt in 1 TL + 1 TL"
+    },
+    {
+      "name": "Makkaroni",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "Brokkoliröschen",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "name": "Zwiebel",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "halbiert"
+    },
+    {
+      "name": "Hackfleisch, gemischt",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "Tomatenmark",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "Mehl",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "name": "Sahne",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "Gewürzpaste für Gemüsebrühe",
+      "amount": 1,
+      "unit": "TL",
+      "note": "gehäuft (oder 1 Brühwürfel für 0,5 l)"
+    },
+    {
+      "name": "Pfeffer",
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Paprikapulver edelsüß",
+      "amount": 1,
+      "unit": "TL"
+    }
+  ],
+  "steps": [
+    "Eine Auflaufform (ca. 23 × 25 cm) einfetten.",
+    "Emmentaler in den Mixtopf geben, 7 Sek./Stufe 6 zerkleinern und umfüllen.",
+    "1150 g Wasser, 1 TL Salz und 10 g Öl in den Mixtopf geben und 10 Min./100 °C/Stufe 1 zum Kochen bringen.",
+    "Makkaroni und Brokkoli zugeben und 7 Min./98 °C/Linkslauf/Stufe 1,5 garen.",
+    "Makkaroni und Brokkoli in den Varoma-Behälter abgießen und in die vorbereitete Auflaufform füllen.",
+    "Backofen auf 180 °C vorheizen. Mixtopf kalt ausspülen.",
+    "Zwiebel in den abgekühlten Mixtopf geben, 3 Sek./Stufe 5 zerkleinern und mit dem Spatel nach unten schieben.",
+    "20 g Öl zugeben und 3 Min./120 °C/Stufe 1 dünsten.",
+    "Hackfleisch zugeben und 3 Min./100 °C/Linkslauf/Stufe 1 dünsten.",
+    "Tomatenmark, Mehl, 200 g Wasser, Sahne, Gewürzpaste, 1 TL Salz, Pfeffer und Paprikapulver zugeben, 4 Min./100 °C/Linkslauf/Stufe 2 garen, in die Auflaufform geben und mit Makkaroni und Brokkoli vermischen.",
+    "Zerkleinerten Käse auf dem Auflauf verteilen, 20 Minuten bei 180 °C goldbraun überbacken und servieren."
+  ],
+  "image": "images/yummy/brokkoli-hackfleisch-auflauf.jpg",
+  "aiGeneratedImage": true
+}

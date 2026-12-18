@@ -1,0 +1,126 @@
+{
+  "id": "kaese-sahne-torte",
+  "world": "yummy",
+  "title": "Käse-Sahne-Torte",
+  "subtitle": "Klassische Torte mit fluffigem Rührteigboden und luftiger Quark-Sahne-Füllung",
+  "category": "Backen",
+  "prepMinutes": 45,
+  "cookMinutes": 25,
+  "servings": 1,
+  "servingsLabel": "Torte",
+  "bakingPan": {
+    "type": "round",
+    "sizeA": 26,
+    "label": "Springform Ø 26 cm"
+  },
+  "image": "images/yummy/kaese-sahne-torte.jpg",
+  "aiGeneratedImage": false,
+  "sourceUrl": "https://www.zuckerzimtundliebe.de/2018/09/kaese-sahne-torte-rezept-kaesekuchen-quark/",
+  "tags": [
+    "Sahne"
+  ],
+  "veggie": false,
+  "ingredients": [
+    {
+      "name": "Mehl",
+      "amount": 175,
+      "unit": "g",
+      "group": "Boden und Deckel"
+    },
+    {
+      "name": "Zucker",
+      "amount": 175,
+      "unit": "g",
+      "group": "Boden und Deckel"
+    },
+    {
+      "name": "Butter",
+      "amount": 175,
+      "unit": "g",
+      "note": "weich",
+      "group": "Boden und Deckel"
+    },
+    {
+      "name": "Backpulver",
+      "amount": 1,
+      "unit": "Pck.",
+      "group": "Boden und Deckel"
+    },
+    {
+      "name": "Bourbon-Vanillezucker",
+      "amount": 1,
+      "unit": "Pck.",
+      "group": "Boden und Deckel"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise",
+      "group": "Boden und Deckel"
+    },
+    {
+      "name": "Eier",
+      "amount": 4,
+      "unit": "Stück",
+      "note": "Gr. M",
+      "group": "Boden und Deckel"
+    },
+    {
+      "name": "weiße Gelatine",
+      "amount": 2,
+      "unit": "Pck.",
+      "note": "gemahlen, jeweils für 500 ml Flüssigkeit",
+      "group": "Käsekuchen-Füllung"
+    },
+    {
+      "name": "Wasser",
+      "amount": 150,
+      "unit": "ml",
+      "group": "Käsekuchen-Füllung"
+    },
+    {
+      "name": "Quark",
+      "amount": 1,
+      "unit": "kg",
+      "note": "am besten 40 % Fettstufe",
+      "group": "Käsekuchen-Füllung"
+    },
+    {
+      "name": "Zucker",
+      "amount": 175,
+      "unit": "g",
+      "group": "Käsekuchen-Füllung"
+    },
+    {
+      "name": "Zitrone",
+      "amount": 0.5,
+      "unit": "Stück",
+      "note": "Saft",
+      "group": "Käsekuchen-Füllung"
+    },
+    {
+      "name": "unbehandelte Zitrone",
+      "amount": 0.5,
+      "unit": "Stück",
+      "note": "Zesten / abgeriebene Schale",
+      "group": "Käsekuchen-Füllung"
+    },
+    {
+      "name": "Schlagsahne",
+      "amount": 500,
+      "unit": "ml",
+      "group": "Käsekuchen-Füllung"
+    }
+  ],
+  "steps": [
+    "Zunächst den Käse-Sahne-Tortenboden zubereiten. Hierfür den Backofen auf 180 °C Ober- und Unterhitze vorheizen. Eine Springform mit 26 cm Durchmesser bereitstellen, deren Boden mit Backpapier auslegen und an den Seiten leicht fetten und mit Mehl auskleiden. Überschüssiges Mehl dabei ausklopfen.",
+    "Alle Zutaten für den Boden in einer Rührschüssel mehrere Minuten lang zu einem glatten Teig verrühren. Diesen dann in die vorbereitete Springform füllen, ein paar Mal auf dem Tisch auftipsen lassen (so verschwinden eventuelle Luftblasen im Teig), glatt streichen und 25 Minuten lang im unteren Ofendrittel backen.",
+    "Den gebackenen Boden aus dem Ofen holen, den Springformrand entfernen und den Kuchen sofort auf ein mit Backpapier versehenes Kuchenrost stürzen. Dann abkühlen lassen.",
+    "Nach dem Abkühlen wird der Boden horizontal halbiert (mit einem langen gezackten Messer, Faden oder Tortenschneider). Die obere Hälfte vorsichtig beiseite stellen, die untere Hälfte auf eine große Tortenplatte oder einen Teller geben und einen Tortenring darum legen.",
+    "Für die Käsekuchenfüllung zunächst das Gelatinepulver ins Wasser geben, gut durchrühren und ca. 5-7 Minuten lang quellen lassen. Dann wie auf der Packung beschrieben unter Erhitzen auflösen.",
+    "Unterdessen Quark, Zucker, Zitronensaft und Zitronenschale mit dem Handmixer verrühren. 3–4 Esslöffel davon in die aufgelöste Gelatine rühren, das Ganze dann wiederum zum Quarkmassen-Rest geben und mit einem Schneebesen verrühren.",
+    "Die Sahne mit unbedingt sauberen Rührstäben steif schlagen und zunächst nur ein Drittel unter die Quarkmasse heben. Dann den Rest unterheben und die gesamte Käsekuchenmasse auf den Boden füllen und glatt streichen. Den oberen Boden obenauf geben und die Käse-Sahne-Torte für mindestens 5 Stunden in den Kühlschrank stellen, damit die Füllung fest werden kann.",
+    "Den Kuchen vor dem Verzehr mit Puderzucker bestäuben."
+  ],
+  "tips": "Die Torte sollte mindestens 5 Stunden, am besten über Nacht, im Kühlschrank fest werden. Zum Abheben des halbierten Deckels eignen sich zwei große flache Pfannenwender."
+}

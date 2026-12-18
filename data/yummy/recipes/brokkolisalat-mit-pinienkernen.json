@@ -1,0 +1,81 @@
+{
+  "id": "brokkolisalat-mit-pinienkernen",
+  "world": "yummy",
+  "title": "Brokkolisalat mit Pinienkernen",
+  "subtitle": "Knackiger Brokkolisalat mit roter Paprika, Apfel und Pinienkernen im Honig-Senf-Dressing",
+  "category": "Salat",
+  "prepMinutes": 10,
+  "cookMinutes": 3,
+  "servings": 6,
+  "sourceNote": "Cookidoo",
+  "tags": [
+    "Äpfel",
+    "Brokkoli",
+    "Paprika",
+    "Pinienkerne",
+    "Thermomix",
+    "Schnell"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Brokkoli",
+      "amount": 250,
+      "unit": "g",
+      "note": "in Röschen"
+    },
+    {
+      "name": "Rote Paprika",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "in Stücken"
+    },
+    {
+      "name": "Apfel",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "groß, geviertelt"
+    },
+    {
+      "name": "Pinienkerne",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "name": "Heller Balsamico",
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "name": "Honig",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Senf",
+      "amount": 1.5,
+      "unit": "TL"
+    },
+    {
+      "name": "Kräutersalz",
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "name": "Pfeffer",
+      "amount": 0.5,
+      "unit": "TL"
+    }
+  ],
+  "steps": [
+    "Brokkoli blanchieren.",
+    "Brokkoli, Paprika, Apfel, Pinienkerne, Olivenöl, Balsamico, Honig, Senf, Kräutersalz und Pfeffer in den Mixtopf geben, 5 Sek./Stufe 4 zerkleinern und servieren."
+  ],
+  "image": "images/yummy/brokkolisalat-mit-pinienkernen.jpg",
+  "aiGeneratedImage": false
+}

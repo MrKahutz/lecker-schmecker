@@ -1,0 +1,14 @@
+{
+  "id": "wein-merkle-riesling-auslese",
+  "title": "Riesling Auslese",
+  "category": "Wein",
+  "winery": "Merkle",
+  "wineType": "Weißwein",
+  "subtitle": "Bester Weißwein von Merkle, wenn's mal teurer sein soll",
+  "vintageOrOrigin": "Weingut Merkle",
+  "tasteProfile": [
+    "Weißwein",
+    "Merkle"
+  ],
+  "tastingNotes": "Bester Weißwein von Merkle, wenn's mal teurer sein soll"
+}

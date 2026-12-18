@@ -1,0 +1,59 @@
+{
+  "id": "vanillesauce-a-la-schwaigerhof",
+  "world": "yummy",
+  "title": "Vanillesauce a la Schwaigerhof",
+  "subtitle": "Samtige, warme Vanillesauce mit echter Vanilleschote, Eigelb und einem Schuss Rum",
+  "category": "Sonstiges",
+  "prepMinutes": 10,
+  "cookMinutes": 10,
+  "servings": 4,
+  "sourceNote": "Schwaigerhof",
+  "tags": [
+    "Vanille",
+    "Schnell"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Milch",
+      "amount": 250,
+      "unit": "ml"
+    },
+    {
+      "name": "Sahne",
+      "amount": 250,
+      "unit": "ml"
+    },
+    {
+      "name": "Zucker",
+      "amount": 90,
+      "unit": "g"
+    },
+    {
+      "name": "Rum"
+    },
+    {
+      "name": "Eigelb",
+      "amount": 54,
+      "unit": "g"
+    },
+    {
+      "name": "Vanillepuddingpulver",
+      "amount": 12,
+      "unit": "g"
+    },
+    {
+      "name": "Vanilleschote",
+      "amount": 1
+    },
+    {
+      "name": "Vanillezucker"
+    }
+  ],
+  "steps": [
+    "Milch, Sahne, Zucker, Vanillezucker & Rum vermengen.",
+    "1/4 vom Milch-Sahne-Gemisch mit dem Puddingpulver & Eigelb glattrühren.",
+    "Milch-Sahne-Gemisch aufkochen, rasch das Dotter-Puddingpulver-Gemisch einrühren & 5 min leicht köcheln lassen.",
+    "Zum Schluss durch ein Sieb streichen und warm genießen."
+  ]
+}

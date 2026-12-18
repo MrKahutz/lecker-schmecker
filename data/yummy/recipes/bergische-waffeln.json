@@ -1,0 +1,69 @@
+{
+  "id": "bergische-waffeln",
+  "world": "yummy",
+  "title": "Bergische Waffeln",
+  "subtitle": "Locker-saftige Buttermilch-Herzwaffeln aus dem Thermomix",
+  "category": "Frühstück",
+  "prepMinutes": 10,
+  "cookMinutes": 20,
+  "servings": 8,
+  "servingsLabel": "Stück",
+  "sourceNote": "Cookidoo",
+  "tags": [
+    "Cookidoo",
+    "Thermomix",
+    "Schnell"
+  ],
+  "veggie": true,
+  "ingredients": [
+    {
+      "name": "Butter",
+      "amount": 120,
+      "unit": "g",
+      "note": "weich, in Stücken (und etwas mehr für das Waffeleisen)"
+    },
+    {
+      "name": "Zucker",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "name": "Vanillezucker",
+      "amount": 1,
+      "unit": "TL",
+      "note": "gehäuft"
+    },
+    {
+      "name": "Eier",
+      "amount": 2
+    },
+    {
+      "name": "Buttermilch",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "Mehl",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "Backpulver",
+      "amount": 0.5,
+      "unit": "TL",
+      "note": "gestrichen"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise"
+    }
+  ],
+  "steps": [
+    "Ein Herzchenwaffeleisen vorheizen und fetten.",
+    "Butter, Zucker, Vanillezucker und Eier in den Mixtopf geben und 30 Sek./Stufe 5 verrühren.",
+    "Buttermilch, Mehl, Backpulver und Salz zugeben und 10 Sek./Stufe 5 verrühren.",
+    "Teig in eine Schüssel umfüllen und nach und nach im vorgeheizten, gefetteten Waffeleisen goldbraun ausbacken.",
+    "Nach Wunsch mit Puderzucker, heißen Kirschen und Schlagsahne servieren."
+  ]
+}

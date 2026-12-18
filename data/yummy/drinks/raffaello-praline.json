@@ -1,0 +1,51 @@
+{
+  "id": "raffaello-praline",
+  "title": "Raffaello-Praline",
+  "category": "Cocktails",
+  "subtitle": "Cremiger Dessert-Drink mit Kokos, Mandel und Sahnelikör",
+  "tags": [
+    "Kokos",
+    "Baileys",
+    "Amaretto",
+    "Ungetestet",
+    "Sommer"
+  ],
+  "tasteProfile": [
+    "Cremig",
+    "Süß",
+    "Kokos"
+  ],
+  "ingredients": [
+    {
+      "name": "Malibu",
+      "amount": "3 cl"
+    },
+    {
+      "name": "Baileys",
+      "amount": "3 cl"
+    },
+    {
+      "name": "Amaretto",
+      "amount": "1–2 cl"
+    },
+    {
+      "name": "Monin Cocos Sirup (optional, falls extrem kokosnussig gewünscht)",
+      "amount": "1 kleiner Spritzer"
+    },
+    {
+      "name": "Milch oder Hafermilch",
+      "amount": "ca. 6–8 cl"
+    },
+    {
+      "name": "Eiswürfel"
+    },
+    {
+      "name": "Kakaopulver oder Kokosraspeln (optional zur Deko)"
+    }
+  ],
+  "steps": [
+    "Alle Zutaten einfach mit Eis im Glas verrühren oder kurz shaken.",
+    "Nach Wunsch mit Kakaopulver oder Kokosraspeln toppen."
+  ],
+  "tastingNotes": "Dessert-Drink mit dem Geschmack von Kokos-Mandel-Pralinen."
+}

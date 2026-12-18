@@ -18,24 +18,14 @@ export function loadGittiRecipes(): Recipe[] {
     .sort((a, b) => a.title.localeCompare(b.title, 'de'));
 }
 
-const YUMMY_FEATURED_ORDER = [
-  'ofen-blumenkohl-tahini',
-  'miso-butter-pasta',
-  'shakshuka-feta',
-  'knuspriger-lachs-bowl',
-  'zitronen-ricotta-kuchen',
-  'burrata-pfirsich-salat',
-];
-
 export function loadYummyRecipes(): Recipe[] {
   return Object.values(yummyModules)
     .map((m) => m.default)
     .sort((a, b) => {
-      const ia = YUMMY_FEATURED_ORDER.indexOf(a.id);
-      const ib = YUMMY_FEATURED_ORDER.indexOf(b.id);
-      if (ia !== -1 && ib !== -1) return ia - ib;
-      if (ia !== -1) return -1;
-      if (ib !== -1) return 1;
+      // Real user photos first, then AI-generated photos, then alphabetical
+      const rank = (r: Recipe) => (r.image && !r.aiGeneratedImage ? 0 : r.image ? 1 : 2);
+      const diff = rank(a) - rank(b);
+      if (diff !== 0) return diff;
       return a.title.localeCompare(b.title, 'de');
     });
 }
@@ -43,5 +33,10 @@ export function loadYummyRecipes(): Recipe[] {
 export function loadDrinks(): Drink[] {
   return Object.values(drinkModules)
     .map((m) => m.default)
-    .sort((a, b) => a.title.localeCompare(b.title, 'de'));
+    .sort((a, b) => {
+      const rank = (d: Drink) => (d.image && !d.aiGeneratedImage ? 0 : d.image ? 1 : 2);
+      const diff = rank(a) - rank(b);
+      if (diff !== 0) return diff;
+      return a.title.localeCompare(b.title, 'de');
+    });
 }
