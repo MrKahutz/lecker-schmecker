@@ -3,7 +3,11 @@
   "title": "Flamingorino",
   "category": "Aperitifs",
   "subtitle": "Fruchtig-herber Rosé-Wermut-Aperitif mit Grapefruitlikör, Limette und Tonic",
-  "tags": [],
+  "tags": [
+    "Aperitif",
+    "Sommer",
+    "Fruchtig"
+  ],
   "tasteProfile": [
     "Fruchtig",
     "Herb",

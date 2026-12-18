@@ -53,5 +53,8 @@
     "Mit Milch übergießen"
   ],
   "tips": "Hinweis: Das Rezept ist in Notion bisher nur mit der Zutatenliste und einem kurzen Zubereitungshinweis hinterlegt.",
-  "tags": []
+  "tags": [
+    "Hausmannskost",
+    "Kuchen"
+  ]
 }

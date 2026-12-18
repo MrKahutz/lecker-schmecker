@@ -10,22 +10,49 @@ interface PantryFinderProps {
 }
 
 const QUICK_STAPLES = [
-  'Zitrone',
-  'Knoblauch',
-  'Eier',
-  'Butter',
-  'Parmesan',
-  'Feta',
+  'Paprika',
   'Tomaten',
-  'Lachs',
-  'Avocado',
-  'Blumenkohl',
-  'Kichererbsen',
-  'Burrata',
-  'Ricotta',
   'Kartoffeln',
+  'Brokkoli',
+  'Karotten',
+  'Zwiebeln',
+  'Knoblauch',
+  'Sahne',
+  'Frischkäse',
+  'Eier',
+  'Parmesan',
+  'Mozzarella',
+  'Hackfleisch',
+  'Hähnchen',
+  'Reis',
+  'Nudeln',
+  'Kokosmilch',
+  'Zitrone',
   'Äpfel',
+  'Schokolade',
 ];
+
+const PANTRY_SYNONYMS: Record<string, string[]> = {
+  äpfel: ['äpfel', 'apfel'],
+  apfel: ['äpfel', 'apfel'],
+  karotten: ['karotte', 'möhre'],
+  möhren: ['karotte', 'möhre'],
+  kartoffeln: ['kartoffel'],
+  tomaten: ['tomate'],
+  zwiebeln: ['zwiebel'],
+  nudeln: ['nudel', 'pasta', 'spaghetti', 'penne', 'rigatoni', 'udon', 'fusilli', 'tagliatelle'],
+  pasta: ['nudel', 'pasta', 'spaghetti', 'penne', 'rigatoni', 'fusilli', 'tagliatelle'],
+  erdbeeren: ['erdbeer'],
+  blaubeeren: ['blaubeer', 'heidelbeer'],
+  zitrone: ['zitron'],
+  limette: ['limett'],
+  hähnchen: ['hähnchen', 'hühnchen', 'geflügel'],
+};
+
+function expandNeedles(term: string): string[] {
+  const low = term.toLowerCase();
+  return PANTRY_SYNONYMS[low] ?? [low];
+}
 
 export function PantryFinder({ recipes, onSelectRecipe, onClose }: PantryFinderProps) {
   const [selected, setSelected] = useState<string[]>([]);
@@ -50,7 +77,7 @@ export function PantryFinder({ recipes, onSelectRecipe, onClose }: PantryFinderP
 
   const ranked = useMemo(() => {
     if (selected.length === 0) return [];
-    const needles = selected.map((s) => s.toLowerCase());
+    const needleGroups = selected.map((s) => expandNeedles(s));
 
     return recipes
       .map((recipe) => {
@@ -59,7 +86,7 @@ export function PantryFinder({ recipes, onSelectRecipe, onClose }: PantryFinderP
 
         for (const ing of recipe.ingredients) {
           const lower = ing.name.toLowerCase();
-          if (needles.some((n) => lower.includes(n))) {
+          if (needleGroups.some((group) => group.some((n) => lower.includes(n)))) {
             matched.push(ing.name);
           } else {
             missing.push(ing.name);
