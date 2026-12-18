@@ -368,7 +368,7 @@ export function YummyRecipeDetail({
 
           {recipe.tips && (
             <aside className="y-tip-box">
-              <div className="y-tip-title">Notiz aus der Küche</div>
+              <div className="y-tip-title">Tipps &amp; Hinweise</div>
               <p className="y-tip-text">{recipe.tips}</p>
             </aside>
           )}
