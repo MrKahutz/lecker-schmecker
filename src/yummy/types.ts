@@ -27,8 +27,10 @@ export interface LiveTimer {
   recipeTitle: string;
   totalSeconds: number;
   remainingSeconds: number;
+  endsAt?: number;
   running: boolean;
   done: boolean;
+  muted?: boolean;
 }
 
 export interface CustomShoppingItem {

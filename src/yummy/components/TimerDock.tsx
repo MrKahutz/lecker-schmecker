@@ -1,10 +1,11 @@
-import { BellRing, Pause, Play, Plus, RotateCcw, X } from 'lucide-react';
+import { BellOff, BellRing, Pause, Play, Plus, RotateCcw, X } from 'lucide-react';
 import { formatCountdown } from '../../shared/timers';
 import type { LiveTimer } from '../types';
 
 interface TimerDockProps {
   timers: LiveTimer[];
   onToggle: (id: string) => void;
+  onMute: (id: string) => void;
   onAddMinute: (id: string) => void;
   onReset: (id: string) => void;
   onRemove: (id: string) => void;
@@ -13,6 +14,7 @@ interface TimerDockProps {
 export function TimerDock({
   timers,
   onToggle,
+  onMute,
   onAddMinute,
   onReset,
   onRemove,
@@ -40,6 +42,17 @@ export function TimerDock({
           </div>
 
           <div className="y-timer-actions">
+            {t.done && !t.muted && (
+              <button
+                type="button"
+                className="y-btn y-btn-sm y-btn-primary"
+                aria-label="Ton stumm schalten"
+                onClick={() => onMute(t.id)}
+              >
+                <BellOff size={14} strokeWidth={1.8} />
+                Stumm
+              </button>
+            )}
             {!t.done && (
               <button
                 type="button"

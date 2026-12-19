@@ -68,31 +68,115 @@ export function formatCountdown(totalSeconds: number): string {
   return `${pad(mins)}:${pad(secs)}`;
 }
 
+let sharedAudioCtx: AudioContext | null = null;
+
+function getAudioContext(): AudioContext | null {
+  try {
+    const AudioCtx =
+      window.AudioContext ||
+      (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+    if (!AudioCtx) return null;
+    if (!sharedAudioCtx || sharedAudioCtx.state === 'closed') {
+      sharedAudioCtx = new AudioCtx();
+    }
+    return sharedAudioCtx;
+  } catch {
+    return null;
+  }
+}
+
 /**
- * Plays a pleasant, gentle kitchen chime using Web Audio API (no external sound files required).
+ * Unlocks Web Audio synchronously inside a direct user tap/click gesture so that
+ * mobile Chrome (Android) and iOS Safari reliably play chimes minutes later.
+ */
+export function unlockTimerAudio(): void {
+  try {
+    const ctx = getAudioContext();
+    if (!ctx) return;
+    if (ctx.state === 'suspended') {
+      void ctx.resume();
+    }
+    // Silent 1-sample buffer unlocks iOS/Android audio pipelines reliably
+    const buf = ctx.createBuffer(1, 1, 22050);
+    const src = ctx.createBufferSource();
+    src.buffer = buf;
+    src.connect(ctx.destination);
+    src.start(0);
+  } catch {
+    // Ignore restricted environments
+  }
+}
+
+/**
+ * Plays a clear, pleasant double kitchen chime via Web Audio API and triggers
+ * haptic vibration on supported mobile devices (e.g. Android / Pixel).
  */
 export function playTimerChime(): void {
   try {
-    const AudioCtx = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
-    if (!AudioCtx) return;
-    const ctx = new AudioCtx();
-    const notes = [587.33, 880, 1174.66]; // D5, A5, D6
-    const now = ctx.currentTime;
+    if (typeof navigator !== 'undefined' && typeof navigator.vibrate === 'function') {
+      navigator.vibrate([220, 120, 220, 120, 320]);
+    }
+  } catch {
+    // Ignore vibration errors
+  }
 
-    notes.forEach((freq, i) => {
-      const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = 'sine';
-      osc.frequency.setValueAtTime(freq, now + i * 0.16);
-      gain.gain.setValueAtTime(0.001, now + i * 0.16);
-      gain.gain.exponentialRampToValueAtTime(0.22, now + i * 0.16 + 0.02);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.16 + 0.65);
-      osc.connect(gain);
-      gain.connect(ctx.destination);
-      osc.start(now + i * 0.16);
-      osc.stop(now + i * 0.16 + 0.7);
+  try {
+    const ctx = getAudioContext();
+    if (!ctx) return;
+    if (ctx.state === 'suspended') {
+      void ctx.resume();
+    }
+
+    const base = ctx.currentTime + 0.02;
+    // Two warm bright three-note chimes (D5 → A5 → D6) with a subtle overtone
+    const bursts = [0, 0.72];
+    const notes = [587.33, 880, 1174.66];
+
+    bursts.forEach((burstOffset) => {
+      notes.forEach((freq, i) => {
+        const start = base + burstOffset + i * 0.14;
+
+        const osc = ctx.createOscillator();
+        const overtone = ctx.createOscillator();
+        const gain = ctx.createGain();
+        const overGain = ctx.createGain();
+
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(freq, start);
+
+        overtone.type = 'sine';
+        overtone.frequency.setValueAtTime(freq * 2, start);
+
+        gain.gain.setValueAtTime(0.001, start);
+        gain.gain.exponentialRampToValueAtTime(0.36, start + 0.018);
+        gain.gain.exponentialRampToValueAtTime(0.001, start + 0.52);
+
+        overGain.gain.setValueAtTime(0.001, start);
+        overGain.gain.exponentialRampToValueAtTime(0.1, start + 0.015);
+        overGain.gain.exponentialRampToValueAtTime(0.001, start + 0.28);
+
+        osc.connect(gain);
+        overtone.connect(overGain);
+        gain.connect(ctx.destination);
+        overGain.connect(ctx.destination);
+
+        osc.start(start);
+        osc.stop(start + 0.56);
+        overtone.start(start);
+        overtone.stop(start + 0.32);
+      });
     });
   } catch {
     // Ignore audio errors on restricted devices
+  }
+}
+
+export function stopTimerVibration(): void {
+  try {
+    if (typeof navigator !== 'undefined' && typeof navigator.vibrate === 'function') {
+      navigator.vibrate(0);
+    }
+  } catch {
+    // Ignore
   }
 }

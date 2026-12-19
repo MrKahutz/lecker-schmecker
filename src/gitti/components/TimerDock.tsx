@@ -1,10 +1,11 @@
-import { BellRing, Pause, Play, Plus, RotateCcw, Timer, X } from 'lucide-react';
+import { BellOff, BellRing, Pause, Play, Plus, RotateCcw, Timer, X } from 'lucide-react';
 import { formatCountdown } from '../../shared/timers';
 import type { GittiLiveTimer } from '../types';
 
 interface GittiTimerDockProps {
   timers: GittiLiveTimer[];
   onToggle: (id: string) => void;
+  onMute: (id: string) => void;
   onAddMinute: (id: string) => void;
   onReset: (id: string) => void;
   onRemove: (id: string) => void;
@@ -13,6 +14,7 @@ interface GittiTimerDockProps {
 export function GittiTimerDock({
   timers,
   onToggle,
+  onMute,
   onAddMinute,
   onReset,
   onRemove,
@@ -50,6 +52,18 @@ export function GittiTimerDock({
             </span>
 
             <div className="gitti-timer-actions">
+              {t.done && !t.muted && (
+                <button
+                  type="button"
+                  className="gitti-btn gitti-btn-primary"
+                  style={{ minHeight: 40, padding: '0 14px', fontSize: '0.86rem' }}
+                  aria-label="Ton stumm schalten"
+                  onClick={() => onMute(t.id)}
+                >
+                  <BellOff size={16} strokeWidth={1.8} />
+                  Stumm
+                </button>
+              )}
               {!t.done && (
                 <button
                   type="button"

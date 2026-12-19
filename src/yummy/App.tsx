@@ -19,7 +19,7 @@ import {
 } from 'lucide-react';
 import { loadDrinks, loadGittiRecipes, loadIdeas, loadYummyRecipes } from '../shared/data';
 import { resolveAsset } from '../shared/pwa';
-import { playTimerChime } from '../shared/timers';
+import { playTimerChime, stopTimerVibration, unlockTimerAudio } from '../shared/timers';
 import type { Drink, MealIdea, Recipe, YummyCategory } from '../shared/types';
 import { aggregateIngredients, drinkToShoppingIngredients } from '../shared/units';
 import { DrinksView } from './components/DrinksView';
@@ -244,27 +244,59 @@ export default function App() {
   }, []);
 
   const hasRunningTimers = timers.some((t) => t.running && !t.done);
+  const hasRingingTimers = timers.some((t) => t.done && !t.muted);
+
   useEffect(() => {
     if (!hasRunningTimers) return;
-    const id = window.setInterval(() => {
+    const syncTimers = () => {
+      const now = Date.now();
       let chimeNeeded = false;
       setTimers((prev) =>
         prev.map((t) => {
           if (!t.running || t.done) return t;
-          const next = t.remainingSeconds - 1;
+          const next = t.endsAt
+            ? Math.max(0, Math.ceil((t.endsAt - now) / 1000))
+            : Math.max(0, t.remainingSeconds - 1);
           if (next <= 0) {
             chimeNeeded = true;
-            return { ...t, remainingSeconds: 0, running: false, done: true };
+            return {
+              ...t,
+              remainingSeconds: 0,
+              endsAt: undefined,
+              running: false,
+              done: true,
+              muted: false,
+            };
           }
-          return { ...t, remainingSeconds: next };
+          return next === t.remainingSeconds ? t : { ...t, remainingSeconds: next };
         })
       );
       if (chimeNeeded) playTimerChime();
-    }, 1000);
-    return () => window.clearInterval(id);
+    };
+    const id = window.setInterval(syncTimers, 500);
+    const onVis = () => {
+      if (document.visibilityState === 'visible') syncTimers();
+    };
+    document.addEventListener('visibilitychange', onVis);
+    return () => {
+      window.clearInterval(id);
+      document.removeEventListener('visibilitychange', onVis);
+    };
   }, [hasRunningTimers]);
 
+  useEffect(() => {
+    if (!hasRingingTimers) return;
+    const id = window.setInterval(() => {
+      playTimerChime();
+    }, 3500);
+    return () => {
+      window.clearInterval(id);
+      stopTimerVibration();
+    };
+  }, [hasRingingTimers]);
+
   const startTimer = (seconds: number, label: string, recipeTitle: string) => {
+    unlockTimerAudio();
     setTimers((prev) => [
       ...prev,
       {
@@ -273,8 +305,10 @@ export default function App() {
         recipeTitle,
         totalSeconds: seconds,
         remainingSeconds: seconds,
+        endsAt: Date.now() + seconds * 1000,
         running: true,
         done: false,
+        muted: false,
       },
     ]);
   };
@@ -1086,36 +1120,70 @@ export default function App() {
 
       <TimerDock
         timers={timers}
-        onToggle={(id) =>
+        onToggle={(id) => {
+          unlockTimerAudio();
+          const now = Date.now();
           setTimers((prev) =>
-            prev.map((t) => (t.id === id ? { ...t, running: !t.running } : t))
-          )
-        }
-        onAddMinute={(id) =>
+            prev.map((t) => {
+              if (t.id !== id) return t;
+              if (t.running) {
+                const rem = t.endsAt
+                  ? Math.max(1, Math.ceil((t.endsAt - now) / 1000))
+                  : t.remainingSeconds;
+                return { ...t, running: false, remainingSeconds: rem, endsAt: undefined };
+              }
+              return {
+                ...t,
+                running: true,
+                endsAt: now + t.remainingSeconds * 1000,
+              };
+            })
+          );
+        }}
+        onMute={(id) => {
+          stopTimerVibration();
+          setTimers((prev) => prev.map((t) => (t.id === id ? { ...t, muted: true } : t)));
+        }}
+        onAddMinute={(id) => {
+          unlockTimerAudio();
+          const now = Date.now();
+          setTimers((prev) =>
+            prev.map((t) => {
+              if (t.id !== id) return t;
+              const nextRem = t.remainingSeconds + 60;
+              return {
+                ...t,
+                totalSeconds: t.totalSeconds + 60,
+                remainingSeconds: nextRem,
+                endsAt: now + nextRem * 1000,
+                done: false,
+                muted: false,
+                running: true,
+              };
+            })
+          );
+        }}
+        onReset={(id) => {
+          stopTimerVibration();
           setTimers((prev) =>
             prev.map((t) =>
               t.id === id
                 ? {
                     ...t,
-                    totalSeconds: t.totalSeconds + 60,
-                    remainingSeconds: t.remainingSeconds + 60,
+                    remainingSeconds: t.totalSeconds,
+                    endsAt: undefined,
+                    running: false,
                     done: false,
-                    running: true,
+                    muted: false,
                   }
                 : t
             )
-          )
-        }
-        onReset={(id) =>
-          setTimers((prev) =>
-            prev.map((t) =>
-              t.id === id
-                ? { ...t, remainingSeconds: t.totalSeconds, running: false, done: false }
-                : t
-            )
-          )
-        }
-        onRemove={(id) => setTimers((prev) => prev.filter((t) => t.id !== id))}
+          );
+        }}
+        onRemove={(id) => {
+          stopTimerVibration();
+          setTimers((prev) => prev.filter((t) => t.id !== id));
+        }}
       />
 
       {pantryOpen && (
