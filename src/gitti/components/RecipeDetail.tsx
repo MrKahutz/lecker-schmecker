@@ -112,7 +112,7 @@ export function GittiRecipeDetail({
         </div>
       </div>
 
-      <header className="gitti-detail-hero">
+      <header className={`gitti-detail-hero ${recipe.image ? '' : 'no-photo'}`}>
         {recipe.image && (
           <img
             className="gitti-detail-photo"
@@ -134,7 +134,12 @@ export function GittiRecipeDetail({
             {recipe.cookMinutes ? (
               <>
                 <span className="gitti-meta-item">Vorbereitung {recipe.prepMinutes} Min</span>
-                <span className="gitti-meta-item">Kochen {recipe.cookMinutes} Min</span>
+                <span className="gitti-meta-item">
+                  {recipe.category === 'Kuchen & Gebäck' || recipe.category === 'Feste & Weihnachten'
+                    ? 'Backen'
+                    : 'Kochen'}{' '}
+                  {recipe.cookMinutes} Min
+                </span>
               </>
             ) : null}
             <span className="gitti-meta-item">
@@ -191,8 +196,8 @@ export function GittiRecipeDetail({
                 type="button"
                 className="gitti-scaler-btn"
                 aria-label="Mehr Portionen"
-                disabled={servings >= 30}
-                onClick={() => setServings((s) => Math.min(30, s + 1))}
+                disabled={servings >= 60}
+                onClick={() => setServings((s) => Math.min(60, s + 1))}
               >
                 <Plus size={18} strokeWidth={1.8} />
               </button>

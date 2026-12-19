@@ -1,0 +1,113 @@
+{
+  "id": "mini-stollen",
+  "world": "gitti",
+  "title": "Mini-Stollen",
+  "subtitle": "Kleine, saftige Weihnachtsstollen mit in Rum eingelegten Früchten, Mandeln und feiner Butter-Puderzucker-Kruste",
+  "category": "Feste & Weihnachten",
+  "prepMinutes": 45,
+  "cookMinutes": 15,
+  "servings": 20,
+  "servingsLabel": "Stück",
+  "veggie": true,
+  "sourceNote": "FürJedenTag 12/2022 · Geschenke aus der Küche (S. 114)",
+  "originalImages": [
+    "/images/gitti/originals/mini-stollen-original.jpg"
+  ],
+  "originalNote": "FürJedenTag 12/2022 · Geschenke aus der Küche, Seite 114",
+  "tags": [
+    "Weihnachten",
+    "Stollen",
+    "Gebäck",
+    "Geschenke aus der Küche"
+  ],
+  "ingredients": [
+    {
+      "name": "ganze Mandeln",
+      "amount": 50,
+      "unit": "g",
+      "note": "ohne Haut",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Rosinen",
+      "amount": 80,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Zitronat",
+      "amount": 40,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Orangeat",
+      "amount": 40,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Bio-Zitronenschale",
+      "amount": 3,
+      "unit": "g",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Rum",
+      "amount": 50,
+      "unit": "ml",
+      "aisle": "Getränke & Sonstiges"
+    },
+    {
+      "name": "Weizenmehl",
+      "amount": 250,
+      "unit": "g",
+      "note": "Type 405",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Milch",
+      "amount": 100,
+      "unit": "ml",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Trockenhefe",
+      "amount": 1,
+      "unit": "Pck.",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Zucker",
+      "amount": 3,
+      "unit": "EL",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Ei",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "Kl. M",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Butter",
+      "amount": 300,
+      "unit": "g",
+      "note": "200 g für den Teig, 100 g zum Bestreichen",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Puderzucker",
+      "note": "zum Bestäuben",
+      "aisle": "Backzutaten"
+    }
+  ],
+  "steps": [
+    "Mandeln grob hacken. Rosinen, Zitronat, Orangeat, Zitronenschale und Mandeln in einer Schüssel mit Rum übergießen und über Nacht ziehen lassen. Mehl in eine Schüssel sieben, in die Mitte eine Mulde drücken. Milch lauwarm erwärmen, 4 EL davon mit Hefe und 1 EL Zucker verrühren.",
+    "Hefemilch in die Mulde gießen, mit Mehl bestäuben und zugedeckt an einem warmen Ort 15 Min. gehen lassen. Dann die restliche Milch, 2 EL Zucker, Ei, 200 g Butter und die Rumfrüchte zugeben, mit den Knethaken des Handrührers zu einem glatten Teig verkneten. Teig zugedeckt an einem warmen Ort 30 Min. gehen lassen.",
+    "Teig in 20 Stücke teilen und zu kleinen Stollen formen. Stollen mit etwas Abstand zueinander auf ein mit Backpapier belegtes Blech legen und mit einem Tuch locker bedeckt an einem warmen Ort 15 Min. gehen lassen.",
+    "Inzwischen den Ofen auf 200 Grad (Umluft 180 Grad) vorheizen. Stollen im heißen Ofen auf der mittleren Schiene 15 Min. backen. Inzwischen 100 g Butter in einem Topf erwärmen, Stollen sofort nach dem Backen mit der flüssigen Butter bestreichen und mit Puderzucker bestäuben."
+  ],
+  "tips": "Zubereitungszeit ca. 1 Stunde plus Einweichzeit über Nacht und 60 Min. Gehzeit. Pro Stück ca. 230 kcal (964 kJ)."
+}

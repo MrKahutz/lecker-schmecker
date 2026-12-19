@@ -297,12 +297,17 @@ export default function App() {
                   onClick={() => openRecipe(recipe.id)}
                 >
                   <div className="gitti-card-media">
-                    {recipe.image && (
+                    {recipe.image ? (
                       <img
                         src={resolveAsset(recipe.image)}
                         alt={recipe.title}
                         loading="lazy"
                       />
+                    ) : (
+                      <div className="gitti-media-fallback">
+                        <BookOpen size={28} strokeWidth={1.4} />
+                        <span>{recipe.title}</span>
+                      </div>
                     )}
                   </div>
                   <div className="gitti-card-body">
