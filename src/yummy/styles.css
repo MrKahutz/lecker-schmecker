@@ -1981,10 +1981,12 @@ img {
   min-width: 0;
 }
 
-/* Rezepte / Ideen Segmented Switcher & Ideas Section */
+/* Rezepte / Ideen / Swipe Segmented Switcher & Ideas Section */
 .y-sub-tabs {
-  display: inline-flex;
-  align-items: center;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  width: 100%;
   gap: 4px;
   padding: 4px;
   margin-bottom: 18px;
@@ -1996,9 +1998,10 @@ img {
 .y-sub-tab {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 7px;
-  height: 36px;
-  padding: 0 14px;
+  height: 38px;
+  padding: 0 12px;
   border: none;
   border-radius: calc(var(--r-control) - 3px);
   background: transparent;
@@ -2006,6 +2009,7 @@ img {
   font-family: inherit;
   font-size: 0.88rem;
   font-weight: 500;
+  white-space: nowrap;
   cursor: pointer;
   transition: background var(--t-fast), color var(--t-fast), box-shadow var(--t-fast);
 }
@@ -2296,15 +2300,8 @@ img {
   text-decoration: underline;
 }
 
-@media (max-width: 420px) {
-  .y-sub-tabs {
-    width: 100%;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
+@media (max-width: 480px) {
   .y-sub-tab {
-    justify-content: center;
     padding: 0 8px;
     gap: 5px;
     font-size: 0.84rem;
