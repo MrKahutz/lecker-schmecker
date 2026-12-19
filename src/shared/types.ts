@@ -93,3 +93,12 @@ export interface Drink {
   tastingNotes: string;
   rating?: number;
 }
+
+export interface MealIdea {
+  id: string;
+  title: string;
+  category: YummyCategory;
+  veggie?: boolean;
+  tags?: string[];
+  sourceNote?: string;
+}

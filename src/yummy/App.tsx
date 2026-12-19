@@ -6,6 +6,7 @@ import {
   Check,
   Clock,
   Dices,
+  Lightbulb,
   Monitor,
   Moon,
   Refrigerator,
@@ -15,12 +16,13 @@ import {
   UtensilsCrossed,
   Wine,
 } from 'lucide-react';
-import { loadDrinks, loadGittiRecipes, loadYummyRecipes } from '../shared/data';
+import { loadDrinks, loadGittiRecipes, loadIdeas, loadYummyRecipes } from '../shared/data';
 import { resolveAsset } from '../shared/pwa';
 import { playTimerChime } from '../shared/timers';
-import type { Drink, Recipe, YummyCategory } from '../shared/types';
+import type { Drink, MealIdea, Recipe, YummyCategory } from '../shared/types';
 import { aggregateIngredients, drinkToShoppingIngredients } from '../shared/units';
 import { DrinksView } from './components/DrinksView';
+import { IdeasView } from './components/IdeasView';
 import { PantryFinder } from './components/PantryFinder';
 import { PlannerView } from './components/PlannerView';
 import { RandomDice } from './components/RandomDice';
@@ -75,12 +77,17 @@ function getSystemMode(): 'light' | 'dark' {
   return 'light';
 }
 
-function loadInitialPlan(validIds: Set<string>): PlannedMeal[] {
+function loadInitialPlan(
+  validRecipeIds: Set<string>,
+  validIdeaIds: Set<string>
+): PlannedMeal[] {
   try {
     const raw = localStorage.getItem(PLAN_KEY);
     if (raw) {
       const parsed = JSON.parse(raw) as PlannedMeal[];
-      return parsed.filter((p) => validIds.has(p.recipeId));
+      return parsed.filter((p) =>
+        p.kind === 'idea' ? validIdeaIds.has(p.recipeId) : validRecipeIds.has(p.recipeId)
+      );
     }
   } catch {
     // ignore
@@ -136,12 +143,15 @@ export default function App() {
   const validRecipeIds = useMemo(() => new Set(allRecipes.map((r) => r.id)), [allRecipes]);
   const drinks = useMemo(() => loadDrinks(), []);
   const validDrinkIds = useMemo(() => new Set(drinks.map((d) => d.id)), [drinks]);
+  const ideas = useMemo(() => loadIdeas(), []);
+  const validIdeaIds = useMemo(() => new Set(ideas.map((i) => i.id)), [ideas]);
 
   const [modePref, setModePref] = useState<ModePref>(() => readModePref());
   const [systemMode, setSystemMode] = useState<'light' | 'dark'>(() => getSystemMode());
   const resolvedMode = modePref === 'system' ? systemMode : modePref;
 
   const [tab, setTab] = useState<YummyTab>('rezepte');
+  const [recipeSection, setRecipeSection] = useState<'rezepte' | 'ideen'>('rezepte');
   const [selectedRecipeId, setSelectedRecipeId] = useState<string | null>(() => {
     const hash = window.location.hash.replace(/^#\/?/, '');
     return hash || null;
@@ -153,8 +163,11 @@ export default function App() {
 
   const [pantryOpen, setPantryOpen] = useState(false);
   const [diceOpen, setDiceOpen] = useState(false);
+  const [diceStartWithIdeas, setDiceStartWithIdeas] = useState(false);
 
-  const [plan, setPlan] = useState<PlannedMeal[]>(() => loadInitialPlan(validRecipeIds));
+  const [plan, setPlan] = useState<PlannedMeal[]>(() =>
+    loadInitialPlan(validRecipeIds, validIdeaIds)
+  );
   const [directShop, setDirectShop] = useState<DirectShoppingSource[]>(() =>
     loadInitialDirectSources(validRecipeIds, validDrinkIds)
   );
@@ -282,8 +295,22 @@ export default function App() {
       {
         entryId: `${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
         day,
+        kind: 'recipe',
         recipeId,
         servings,
+      },
+    ]);
+  };
+
+  const addIdeaToPlan = (day: WeekDay, ideaId: string) => {
+    setPlan((prev) => [
+      ...prev,
+      {
+        entryId: `idea-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+        day,
+        kind: 'idea',
+        recipeId: ideaId,
+        servings: 2,
       },
     ]);
   };
@@ -294,6 +321,12 @@ export default function App() {
     addToPlan(freeDay, recipe.id, recipe.servings);
     setQuickPlannedId(recipe.id);
     window.setTimeout(() => setQuickPlannedId(null), 1600);
+  };
+
+  const quickAddIdeaToNextFreeDay = (idea: MealIdea) => {
+    const usedDays = new Set(plan.map((p) => p.day));
+    const freeDay = WEEK_DAYS.find((d) => !usedDays.has(d)) ?? 'Montag';
+    addIdeaToPlan(freeDay, idea.id);
   };
 
   const autoFillWeek = () => {
@@ -407,6 +440,7 @@ export default function App() {
     const raw: { ingredient: Recipe['ingredients'][number]; factor: number; recipeTitle: string }[] =
       [];
     for (const p of plan) {
+      if (p.kind === 'idea') continue;
       const r = recipeMap.get(p.recipeId);
       if (!r) continue;
       for (const ing of r.ingredients) {
@@ -718,11 +752,17 @@ export default function App() {
             <div className="y-page-head">
               <div>
                 <p className="y-eyebrow">
-                  {filteredYummy.length} von {yummyRecipes.length} Rezepten
+                  {recipeSection === 'rezepte'
+                    ? `${filteredYummy.length} von ${yummyRecipes.length} Rezepten`
+                    : `${ideas.length} Inspirations-Ideen`}
                 </p>
-                <h1 className="y-page-title">Heute auf dem Tisch</h1>
+                <h1 className="y-page-title">
+                  {recipeSection === 'rezepte' ? 'Heute auf dem Tisch' : 'Ideen für die Woche'}
+                </h1>
                 <p className="y-page-sub">
-                  Hauptgerichte, Backen, Eis und Lieblingsrezepte
+                  {recipeSection === 'rezepte'
+                    ? 'Hauptgerichte, Backen, Eis und Lieblingsrezepte'
+                    : 'Gerichte ohne festes Rezept – zum Stöbern und direkten Einplanen'}
                 </p>
               </div>
               <div className="y-actions-row">
@@ -733,7 +773,10 @@ export default function App() {
                 <button
                   type="button"
                   className="y-btn y-btn-primary"
-                  onClick={() => setDiceOpen(true)}
+                  onClick={() => {
+                    setDiceStartWithIdeas(recipeSection === 'ideen');
+                    setDiceOpen(true);
+                  }}
                 >
                   <Dices size={16} strokeWidth={1.6} />
                   Zufalls-Würfel
@@ -741,50 +784,81 @@ export default function App() {
               </div>
             </div>
 
-            <div className="y-toolbar">
-              <div className="y-search-box">
-                <Search className="y-search-icon" size={16} strokeWidth={1.6} />
-                <input
-                  type="search"
-                  className="y-input"
-                  value={query}
-                  onChange={(e) => setQuery(e.target.value)}
-                  placeholder="Suche nach Gericht, Zutat, Quelle oder Tag"
-                />
-              </div>
+            <div className="y-sub-tabs" role="tablist" aria-label="Rezepte oder Ideen">
+              <button
+                type="button"
+                role="tab"
+                aria-selected={recipeSection === 'rezepte'}
+                className={`y-sub-tab ${recipeSection === 'rezepte' ? 'is-active' : ''}`}
+                onClick={() => setRecipeSection('rezepte')}
+              >
+                <UtensilsCrossed size={15} strokeWidth={1.6} />
+                Rezepte
+                <span className="y-count-quiet">{yummyRecipes.length}</span>
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={recipeSection === 'ideen'}
+                className={`y-sub-tab ${recipeSection === 'ideen' ? 'is-active' : ''}`}
+                onClick={() => setRecipeSection('ideen')}
+              >
+                <Lightbulb size={15} strokeWidth={1.6} />
+                Ideen
+                <span className="y-count-quiet">{ideas.length}</span>
+              </button>
             </div>
 
-            <div className="y-chips is-scroll-rail">
-              {availableFilters.map((f) => (
-                <button
-                  key={f}
-                  type="button"
-                  className={`y-chip ${activeFilter === f ? 'is-active' : ''}`}
-                  onClick={() => setActiveFilter(f)}
-                >
-                  {f === 'Schnell' ? 'Unter 30 Min' : f}
-                </button>
-              ))}
-            </div>
-
-            {filteredYummy.length === 0 ? (
-              <div className="y-panel y-empty-panel">
-                <p style={{ margin: '0 0 16px', color: 'var(--ink-secondary)' }}>
-                  Keine Treffer für diese Auswahl
-                </p>
-                <button
-                  type="button"
-                  className="y-btn"
-                  onClick={() => {
-                    setQuery('');
-                    setActiveFilter('Alle');
-                  }}
-                >
-                  Filter zurücksetzen
-                </button>
-              </div>
+            {recipeSection === 'ideen' ? (
+              <IdeasView ideas={ideas} onAddIdeaToPlan={addIdeaToPlan} />
             ) : (
-              renderRecipeCards(filteredYummy, !query && activeFilter === 'Alle')
+              <>
+                <div className="y-toolbar">
+                  <div className="y-search-box">
+                    <Search className="y-search-icon" size={16} strokeWidth={1.6} />
+                    <input
+                      type="search"
+                      className="y-input"
+                      value={query}
+                      onChange={(e) => setQuery(e.target.value)}
+                      placeholder="Suche nach Gericht, Zutat, Quelle oder Tag"
+                    />
+                  </div>
+                </div>
+
+                <div className="y-chips is-scroll-rail">
+                  {availableFilters.map((f) => (
+                    <button
+                      key={f}
+                      type="button"
+                      className={`y-chip ${activeFilter === f ? 'is-active' : ''}`}
+                      onClick={() => setActiveFilter(f)}
+                    >
+                      {f === 'Schnell' ? 'Unter 30 Min' : f}
+                    </button>
+                  ))}
+                </div>
+
+                {filteredYummy.length === 0 ? (
+                  <div className="y-panel y-empty-panel">
+                    <p style={{ margin: '0 0 16px', color: 'var(--ink-secondary)' }}>
+                      Keine Treffer für diese Auswahl
+                    </p>
+                    <button
+                      type="button"
+                      className="y-btn"
+                      onClick={() => {
+                        setQuery('');
+                        setActiveFilter('Alle');
+                      }}
+                    >
+                      Filter zurücksetzen
+                    </button>
+                  </div>
+                ) : (
+                  renderRecipeCards(filteredYummy, !query && activeFilter === 'Alle')
+                )}
+              </>
             )}
           </section>
         ) : tab === 'planer' ? (
@@ -792,7 +866,9 @@ export default function App() {
             <PlannerView
               plan={plan}
               allRecipes={allRecipes}
+              ideas={ideas}
               onAdd={addToPlan}
+              onAddIdea={addIdeaToPlan}
               onRemove={(entryId) => setPlan((prev) => prev.filter((p) => p.entryId !== entryId))}
               onUpdateServings={(entryId, servings) =>
                 setPlan((prev) =>
@@ -815,6 +891,7 @@ export default function App() {
               directSources={directShop}
               allRecipes={allRecipes}
               allDrinks={drinks}
+              allIdeas={ideas}
               checkedKeys={checkedShop}
               customItems={customShop}
               onToggleKey={(key) =>
@@ -973,9 +1050,12 @@ export default function App() {
         <RandomDice
           yummyRecipes={yummyRecipes}
           gittiRecipes={gittiRecipes}
+          ideas={ideas}
+          initialIncludeIdeas={diceStartWithIdeas}
           shoppingRecipeIds={shoppingRecipeIds}
           onOpenRecipe={openRecipe}
-          onAddToPlan={addToPlan}
+          onQuickPlanRecipe={quickAddToNextFreeDay}
+          onQuickPlanIdea={quickAddIdeaToNextFreeDay}
           onToggleRecipeShopping={toggleRecipeShopping}
           onClose={() => setDiceOpen(false)}
         />

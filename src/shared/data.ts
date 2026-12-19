@@ -1,4 +1,5 @@
-import type { Drink, Recipe } from './types';
+import type { Drink, MealIdea, Recipe } from './types';
+import ideasData from '../../data/yummy/ideas.json';
 
 const gittiModules = import.meta.glob<{ default: Recipe }>('../../data/gitti/recipes/*.json', {
   eager: true,
@@ -39,4 +40,10 @@ export function loadDrinks(): Drink[] {
       if (diff !== 0) return diff;
       return a.title.localeCompare(b.title, 'de');
     });
+}
+
+export function loadIdeas(): MealIdea[] {
+  return [...(ideasData as MealIdea[])].sort((a, b) =>
+    a.title.localeCompare(b.title, 'de')
+  );
 }

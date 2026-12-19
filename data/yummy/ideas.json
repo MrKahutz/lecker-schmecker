@@ -1,0 +1,800 @@
+[
+  {
+    "id": "idea-asiapfanne",
+    "title": "Asiapfanne",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Asiatisch",
+      "Pfannengericht",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-bandnudel-erbsen-karotten-auflauf-mit-bergkaese",
+    "title": "Bandnudel-Erbsen-Karotten-Auflauf mit Bergkäse",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Pasta",
+      "Ofengericht",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-big-mac-bowl",
+    "title": "Big Mac Bowl",
+    "category": "Hauptgericht",
+    "veggie": false,
+    "tags": [
+      "Bowl"
+    ]
+  },
+  {
+    "id": "idea-big-mac-rolle",
+    "title": "Big-Mac-Rolle",
+    "category": "Hauptgericht",
+    "veggie": false
+  },
+  {
+    "id": "idea-brotsalat",
+    "title": "Brotsalat",
+    "category": "Salat",
+    "veggie": true,
+    "tags": [
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-bruschetta",
+    "title": "Bruschetta",
+    "category": "Beilage",
+    "veggie": true,
+    "tags": [
+      "Italienisch",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-burger-ohne-brot",
+    "title": "Burger (ohne Brot)",
+    "category": "Hauptgericht",
+    "veggie": false,
+    "tags": [
+      "Streetfood"
+    ]
+  },
+  {
+    "id": "idea-burger-wraps",
+    "title": "Burger Wraps",
+    "category": "Hauptgericht",
+    "veggie": false,
+    "tags": [
+      "Wraps",
+      "Streetfood"
+    ]
+  },
+  {
+    "id": "idea-burrata-tomaten-mix",
+    "title": "Burrata-Tomaten-Mix",
+    "category": "Beilage",
+    "veggie": true,
+    "tags": [
+      "Italienisch",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-burrito",
+    "title": "Burrito",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Tex-Mex",
+      "Wraps",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-baerlauchpasta",
+    "title": "Bärlauchpasta",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Italienisch",
+      "Pasta",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-caesar-salad",
+    "title": "Caesar Salad",
+    "category": "Salat",
+    "veggie": false
+  },
+  {
+    "id": "idea-camembert-feigen-awesomeness",
+    "title": "Camembert-Feigen-Awesomeness",
+    "category": "Sonstiges",
+    "veggie": true,
+    "tags": [
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-cannelloni",
+    "title": "Cannelloni",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Italienisch",
+      "Pasta",
+      "Ofengericht",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-cheeseburger-bowl",
+    "title": "Cheeseburger Bowl",
+    "category": "Hauptgericht",
+    "veggie": false,
+    "tags": [
+      "Bowl",
+      "Streetfood"
+    ]
+  },
+  {
+    "id": "idea-currywurst-mit-bratkartoffeln",
+    "title": "Currywurst mit Bratkartoffeln",
+    "category": "Hauptgericht",
+    "veggie": false,
+    "tags": [
+      "Hausmannskost"
+    ]
+  },
+  {
+    "id": "idea-dumplingauflauf",
+    "title": "Dumplingauflauf",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Asiatisch",
+      "Ofengericht",
+      "Dumplings",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-fladenbrot-mit-veggie-chicken-krautsalat-tzatziki",
+    "title": "Fladenbrot mit Veggie Chicken, Krautsalat & Tzatziki",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Streetfood",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-flammkuchen",
+    "title": "Flammkuchen",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Hausmannskost",
+      "Ofengericht",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-focaccia-mega-alarm",
+    "title": "Focaccia MEGA ALARM",
+    "category": "Backen",
+    "veggie": true,
+    "tags": [
+      "Italienisch"
+    ]
+  },
+  {
+    "id": "idea-fruehlingsrollen",
+    "title": "Frühlingsrollen",
+    "category": "Hauptgericht",
+    "veggie": false,
+    "tags": [
+      "Asiatisch"
+    ]
+  },
+  {
+    "id": "idea-fruehlingszwiebel-quark-bergkaese-kuechle",
+    "title": "Frühlingszwiebel-Quark-Bergkäse-Küchle",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-gefuellte-eier",
+    "title": "Gefüllte Eier",
+    "category": "Beilage",
+    "veggie": true,
+    "tags": [
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-gefuellte-paprika",
+    "title": "Gefüllte Paprika",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-gefuellte-pilze",
+    "title": "Gefüllte Pilze",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-gefuellte-zucchini",
+    "title": "Gefüllte Zucchini",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-gemuesecurry",
+    "title": "Gemüsecurry",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Curry",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-gnocchi-in-spinatsauce",
+    "title": "Gnocchi in Spinatsauce",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Italienisch",
+      "Pasta",
+      "Veggie"
+    ],
+    "sourceNote": "HelloFresh"
+  },
+  {
+    "id": "idea-grilled-cheese",
+    "title": "Grilled Cheese",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Streetfood",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-gulasch",
+    "title": "Gulasch",
+    "category": "Hauptgericht",
+    "veggie": false,
+    "tags": [
+      "Hausmannskost"
+    ]
+  },
+  {
+    "id": "idea-gyros-doener",
+    "title": "Gyros-Döner",
+    "category": "Hauptgericht",
+    "veggie": false,
+    "tags": [
+      "Streetfood"
+    ]
+  },
+  {
+    "id": "idea-hackbraten-mit-pommes-spaetzle",
+    "title": "Hackbraten mit Pommes/Spätzle",
+    "category": "Hauptgericht",
+    "veggie": false,
+    "tags": [
+      "Hausmannskost",
+      "Pasta"
+    ]
+  },
+  {
+    "id": "idea-hackfleisch-zucchini-pfanne",
+    "title": "Hackfleisch-Zucchini-Pfanne",
+    "category": "Hauptgericht",
+    "veggie": false,
+    "tags": [
+      "Pfannengericht"
+    ]
+  },
+  {
+    "id": "idea-hotdogs",
+    "title": "Hotdogs",
+    "category": "Hauptgericht",
+    "veggie": false,
+    "tags": [
+      "Streetfood"
+    ]
+  },
+  {
+    "id": "idea-huehnchengeschnetzeltes-mit-tzatziki-und-ofenkartoffeln",
+    "title": "Hühnchengeschnetzeltes mit Tzatziki und Ofenkartoffeln",
+    "category": "Hauptgericht",
+    "veggie": false,
+    "tags": [
+      "Hausmannskost",
+      "Ofengericht"
+    ]
+  },
+  {
+    "id": "idea-huehnerfrikassee-mit-reis",
+    "title": "Hühnerfrikassee mit Reis",
+    "category": "Hauptgericht",
+    "veggie": false
+  },
+  {
+    "id": "idea-kaiserschmarrn",
+    "title": "Kaiserschmarrn",
+    "category": "Dessert",
+    "veggie": true,
+    "tags": [
+      "Hausmannskost"
+    ]
+  },
+  {
+    "id": "idea-kartoffel-gemuese-blech-mit-wuerstchen",
+    "title": "Kartoffel-Gemüse-Blech mit Würstchen",
+    "category": "Hauptgericht",
+    "veggie": false,
+    "tags": [
+      "Ofengericht"
+    ]
+  },
+  {
+    "id": "idea-kartoffelpufferroulade-auf-dem-blech-cookidoo",
+    "title": "Kartoffelpufferroulade auf dem Blech (Cookidoo)",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Cookidoo",
+      "Ofengericht",
+      "Veggie"
+    ],
+    "sourceNote": "Cookidoo"
+  },
+  {
+    "id": "idea-kinski-ramen",
+    "title": "Kinski Ramen",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Asiatisch",
+      "Pasta",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-kaesespaetzle-mit-pilzen",
+    "title": "Käsespätzle (mit Pilzen)",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Hausmannskost",
+      "Pasta",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-lachsfilet",
+    "title": "Lachsfilet",
+    "category": "Hauptgericht",
+    "veggie": false
+  },
+  {
+    "id": "idea-lasagne",
+    "title": "Lasagne",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Italienisch",
+      "Pasta",
+      "Ofengericht",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-lauchsuppe",
+    "title": "Lauchsuppe",
+    "category": "Suppe",
+    "veggie": true,
+    "tags": [
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-lettuce-wraps",
+    "title": "Lettuce Wraps",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Asiatisch",
+      "Wraps",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-linsen-spaetzle",
+    "title": "Linsen & Spätzle",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Hausmannskost",
+      "Pasta",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-linsen-burrata-goodness",
+    "title": "Linsen-Burrata-Goodness",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Italienisch",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-linsen-maultaschen-salat-mit-radieschen-lust-auf-genuss",
+    "title": "Linsen-Maultaschen-Salat mit Radieschen (Lust auf Genuss)",
+    "category": "Salat",
+    "veggie": false,
+    "tags": [
+      "Hausmannskost",
+      "Pasta"
+    ],
+    "sourceNote": "Lust auf Genuss"
+  },
+  {
+    "id": "idea-linsenauflauf-mit-braunen-champignons",
+    "title": "Linsenauflauf mit braunen Champignons",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Ofengericht",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-maispuffer",
+    "title": "Maispuffer",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-mexikanische-lasagne",
+    "title": "Mexikanische Lasagne",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Tex-Mex",
+      "Pasta",
+      "Ofengericht",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-ofenkartoffeln-mit-dips",
+    "title": "Ofenkartoffeln mit Dips",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Hausmannskost",
+      "Ofengericht",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-ofenkartoffeln-mit-fleischkaese-und-veggies",
+    "title": "Ofenkartoffeln mit Fleischkäse und Veggies",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Hausmannskost",
+      "Ofengericht",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-pfannkuchen",
+    "title": "Pfannkuchen",
+    "category": "Dessert",
+    "veggie": true,
+    "tags": [
+      "Hausmannskost"
+    ]
+  },
+  {
+    "id": "idea-pflaumen-joghurt-muffins-mit-walnuss-zimt-topping",
+    "title": "Pflaumen-Joghurt-Muffins mit Walnuss-Zimt-Topping",
+    "category": "Backen",
+    "veggie": true
+  },
+  {
+    "id": "idea-pizzabroetchen",
+    "title": "Pizzabrötchen",
+    "category": "Sonstiges",
+    "veggie": true,
+    "tags": [
+      "Italienisch",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-planted-wraps",
+    "title": "Planted Wraps",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Wraps",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-pulled-crockpot-chicken",
+    "title": "Pulled Crockpot Chicken",
+    "category": "Hauptgericht",
+    "veggie": false
+  },
+  {
+    "id": "idea-quiches",
+    "title": "Quiches",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Ofengericht",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-ratatouille",
+    "title": "Ratatouille",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-reispfanne",
+    "title": "Reispfanne",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Pfannengericht",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-schakshuka",
+    "title": "Schakshuka",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-schupfnudeln-mit-sauerkraut-und-bacon",
+    "title": "Schupfnudeln mit Sauerkraut und Bacon",
+    "category": "Hauptgericht",
+    "veggie": false,
+    "tags": [
+      "Hausmannskost",
+      "Pasta"
+    ]
+  },
+  {
+    "id": "idea-spaghetti-carbonara",
+    "title": "Spaghetti Carbonara",
+    "category": "Hauptgericht",
+    "veggie": false,
+    "tags": [
+      "Italienisch",
+      "Pasta"
+    ]
+  },
+  {
+    "id": "idea-spaghettimuffins",
+    "title": "Spaghettimuffins",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Pasta",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-spiegeleier-mit-tiefkuehlgemuese",
+    "title": "Spiegeleier mit Tiefkühlgemüse",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-spitzkohl-couscous-linsen",
+    "title": "Spitzkohl, Couscous & Linsen",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-steinpilzravioli",
+    "title": "Steinpilzravioli",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Italienisch",
+      "Pasta",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-subway-style-sandwiches",
+    "title": "Subway Style Sandwiches",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Streetfood",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-suppe-mit-maultaschen-und-kloessle",
+    "title": "Suppe mit Maultaschen und Klößle",
+    "category": "Suppe",
+    "veggie": false,
+    "tags": [
+      "Hausmannskost",
+      "Pasta"
+    ]
+  },
+  {
+    "id": "idea-sushi-salat",
+    "title": "Sushi Salat",
+    "category": "Salat",
+    "veggie": true,
+    "tags": [
+      "Asiatisch",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-suesskartoffel-hack-auflauf-mit-feta",
+    "title": "Süßkartoffel-Hack-Auflauf mit Feta",
+    "category": "Hauptgericht",
+    "veggie": false,
+    "tags": [
+      "Ofengericht"
+    ]
+  },
+  {
+    "id": "idea-taco-wrap",
+    "title": "Taco Wrap",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Tex-Mex",
+      "Wraps",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-tofu-reis-bowl",
+    "title": "Tofu-Reis-Bowl",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Asiatisch",
+      "Bowl",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-tomaten-ravioli",
+    "title": "Tomaten-Ravioli",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Italienisch",
+      "Pasta",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-tortellini-salat",
+    "title": "Tortellini-Salat",
+    "category": "Salat",
+    "veggie": true,
+    "tags": [
+      "Italienisch",
+      "Pasta",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-veggie-burger",
+    "title": "Veggie Burger",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Streetfood",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-veggie-hoernchennudelauflauf",
+    "title": "Veggie-Hörnchennudelauflauf",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Pasta",
+      "Ofengericht",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-weisse-bohnen-hummus-mit-grillgemuese",
+    "title": "Weiße Bohnen Hummus mit Grillgemüse",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-wikingerpfanne",
+    "title": "Wikingerpfanne",
+    "category": "Hauptgericht",
+    "veggie": false,
+    "tags": [
+      "Pfannengericht"
+    ]
+  },
+  {
+    "id": "idea-wraps-mit-gemischter-fuellung",
+    "title": "Wraps mit gemischter Füllung",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Wraps",
+      "Veggie"
+    ]
+  },
+  {
+    "id": "idea-ziegenkaese-pilz-quiche",
+    "title": "Ziegenkäse-Pilz-Quiche",
+    "category": "Hauptgericht",
+    "veggie": true,
+    "tags": [
+      "Ofengericht",
+      "Veggie"
+    ]
+  }
+]

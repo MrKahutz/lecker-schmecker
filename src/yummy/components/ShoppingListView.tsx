@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Calendar, Check, Copy, Plus, Send, Trash2, UtensilsCrossed, Wine, X } from 'lucide-react';
-import type { Drink, Recipe, SupermarketAisle } from '../../shared/types';
+import type { Drink, MealIdea, Recipe, SupermarketAisle } from '../../shared/types';
 import {
   AISLE_ORDER,
   aggregateIngredients,
@@ -14,6 +14,7 @@ interface ShoppingListViewProps {
   directSources: DirectShoppingSource[];
   allRecipes: Recipe[];
   allDrinks: Drink[];
+  allIdeas: MealIdea[];
   checkedKeys: Set<string>;
   customItems: CustomShoppingItem[];
   onToggleKey: (key: string) => void;
@@ -33,6 +34,7 @@ export function ShoppingListView({
   directSources,
   allRecipes,
   allDrinks,
+  allIdeas,
   checkedKeys,
   customItems,
   onToggleKey,
@@ -59,10 +61,16 @@ export function ShoppingListView({
     [allDrinks]
   );
 
+  const ideaMap = useMemo(
+    () => new Map(allIdeas.map((i) => [i.id, i])),
+    [allIdeas]
+  );
+
   const aggregated = useMemo(() => {
     const raw: { ingredient: Recipe['ingredients'][number]; factor: number; recipeTitle: string }[] =
       [];
     for (const entry of plan) {
+      if (entry.kind === 'idea') continue;
       const recipe = recipeMap.get(entry.recipeId);
       if (!recipe) continue;
       const factor = entry.servings / recipe.servings;
@@ -406,6 +414,15 @@ export function ShoppingListView({
                 }}
               >
                 {plan.map((p) => {
+                  if (p.kind === 'idea') {
+                    const idea = ideaMap.get(p.recipeId);
+                    if (!idea) return null;
+                    return (
+                      <li key={p.entryId}>
+                        {p.day}: {idea.title} (Idee)
+                      </li>
+                    );
+                  }
                   const r = recipeMap.get(p.recipeId);
                   if (!r) return null;
                   return (

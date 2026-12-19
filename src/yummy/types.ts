@@ -15,6 +15,8 @@ export type WeekDay = (typeof WEEK_DAYS)[number];
 export interface PlannedMeal {
   entryId: string;
   day: WeekDay;
+  /** Defaults to 'recipe' for backwards compatibility */
+  kind?: 'recipe' | 'idea';
   recipeId: string;
   servings: number;
 }

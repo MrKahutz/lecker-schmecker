@@ -1,13 +1,15 @@
 import { useMemo, useState } from 'react';
-import { Minus, Plus, Search, ShoppingBag, Shuffle, Trash2, X } from 'lucide-react';
-import type { Recipe } from '../../shared/types';
+import { Lightbulb, Minus, Plus, Search, ShoppingBag, Shuffle, Trash2, X } from 'lucide-react';
+import type { MealIdea, Recipe } from '../../shared/types';
 import { resolveAsset } from '../../shared/pwa';
 import { WEEK_DAYS, type PlannedMeal, type WeekDay } from '../types';
 
 interface PlannerViewProps {
   plan: PlannedMeal[];
   allRecipes: Recipe[];
+  ideas: MealIdea[];
   onAdd: (day: WeekDay, recipeId: string, servings: number) => void;
+  onAddIdea: (day: WeekDay, ideaId: string) => void;
   onRemove: (entryId: string) => void;
   onUpdateServings: (entryId: string, servings: number) => void;
   onClearAll: () => void;
@@ -19,7 +21,9 @@ interface PlannerViewProps {
 export function PlannerView({
   plan,
   allRecipes,
+  ideas,
   onAdd,
+  onAddIdea,
   onRemove,
   onUpdateServings,
   onClearAll,
@@ -28,11 +32,17 @@ export function PlannerView({
   onGoToShopping,
 }: PlannerViewProps) {
   const [pickerDay, setPickerDay] = useState<WeekDay | null>(null);
+  const [pickerTab, setPickerTab] = useState<'rezepte' | 'ideen'>('rezepte');
   const [pickerQuery, setPickerQuery] = useState('');
 
   const recipeMap = useMemo(
     () => new Map(allRecipes.map((r) => [r.id, r])),
     [allRecipes]
+  );
+
+  const ideaMap = useMemo(
+    () => new Map(ideas.map((i) => [i.id, i])),
+    [ideas]
   );
 
   const pickerResults = useMemo(() => {
@@ -45,6 +55,17 @@ export function PlannerView({
         r.ingredients.some((i) => i.name.toLowerCase().includes(q))
     );
   }, [allRecipes, pickerQuery]);
+
+  const pickerIdeaResults = useMemo(() => {
+    const q = pickerQuery.trim().toLowerCase();
+    if (!q) return ideas;
+    return ideas.filter(
+      (i) =>
+        i.title.toLowerCase().includes(q) ||
+        i.category.toLowerCase().includes(q) ||
+        (i.tags ?? []).some((t) => t.toLowerCase().includes(q))
+    );
+  }, [ideas, pickerQuery]);
 
   return (
     <section>
@@ -112,6 +133,38 @@ export function PlannerView({
                 </button>
               ) : (
                 entries.map((entry) => {
+                  if (entry.kind === 'idea') {
+                    const idea = ideaMap.get(entry.recipeId);
+                    if (!idea) return null;
+                    return (
+                      <div key={entry.entryId} className="y-plan-entry">
+                        <div className="y-plan-entry-top">
+                          <Lightbulb
+                            size={15}
+                            strokeWidth={1.6}
+                            style={{ flexShrink: 0, marginTop: 2, color: 'var(--accent)' }}
+                          />
+                          <div className="y-plan-title" style={{ cursor: 'default' }}>
+                            {idea.title}
+                          </div>
+                        </div>
+
+                        <div className="y-plan-controls">
+                          <span className="y-plan-idea-badge">Idee · {idea.category}</span>
+                          <button
+                            type="button"
+                            className="y-icon-btn y-icon-btn-ghost"
+                            style={{ width: 26, height: 26 }}
+                            aria-label="Aus Plan entfernen"
+                            onClick={() => onRemove(entry.entryId)}
+                          >
+                            <Trash2 size={14} strokeWidth={1.6} />
+                          </button>
+                        </div>
+                      </div>
+                    );
+                  }
+
                   const recipe = recipeMap.get(entry.recipeId);
                   if (!recipe) return null;
                   return (
@@ -202,6 +255,23 @@ export function PlannerView({
               </button>
             </div>
 
+            <div className="y-sub-tabs" style={{ marginBottom: 14 }}>
+              <button
+                type="button"
+                className={`y-sub-tab ${pickerTab === 'rezepte' ? 'is-active' : ''}`}
+                onClick={() => setPickerTab('rezepte')}
+              >
+                Rezepte <span className="y-count-quiet">{allRecipes.length}</span>
+              </button>
+              <button
+                type="button"
+                className={`y-sub-tab ${pickerTab === 'ideen' ? 'is-active' : ''}`}
+                onClick={() => setPickerTab('ideen')}
+              >
+                Ideen <span className="y-count-quiet">{ideas.length}</span>
+              </button>
+            </div>
+
             <div className="y-search-box" style={{ marginBottom: 16 }}>
               <Search className="y-search-icon" size={16} strokeWidth={1.6} />
               <input
@@ -209,34 +279,65 @@ export function PlannerView({
                 className="y-input"
                 value={pickerQuery}
                 onChange={(e) => setPickerQuery(e.target.value)}
-                placeholder="Rezept suchen (Yummy & Gitti)"
+                placeholder={
+                  pickerTab === 'rezepte'
+                    ? 'Rezept suchen (Yummy & Gitti)'
+                    : 'Essens-Idee suchen'
+                }
                 autoFocus
               />
             </div>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-              {pickerResults.map((r) => (
-                <button
-                  key={r.id}
-                  type="button"
-                  className="y-list-row-btn"
-                  onClick={() => {
-                    onAdd(pickerDay, r.id, r.servings);
-                    setPickerDay(null);
-                  }}
-                >
-                  {r.image && <img className="y-list-thumb" src={resolveAsset(r.image)} alt="" />}
-                  <div style={{ flex: 1 }}>
-                    <div style={{ fontWeight: 500, fontSize: '0.92rem' }}>{r.title}</div>
-                    <div className="y-tag-quiet">
-                      {r.category}
-                      {r.world === 'gitti' ? ' · Gittis Klassiker' : ''} · {r.servings}{' '}
-                      {r.servingsLabel ?? 'Port'}
-                    </div>
-                  </div>
-                  <Plus size={16} strokeWidth={1.6} color="var(--muted)" />
-                </button>
-              ))}
+              {pickerTab === 'rezepte'
+                ? pickerResults.map((r) => (
+                    <button
+                      key={r.id}
+                      type="button"
+                      className="y-list-row-btn"
+                      onClick={() => {
+                        onAdd(pickerDay, r.id, r.servings);
+                        setPickerDay(null);
+                      }}
+                    >
+                      {r.image && <img className="y-list-thumb" src={resolveAsset(r.image)} alt="" />}
+                      <div style={{ flex: 1 }}>
+                        <div style={{ fontWeight: 500, fontSize: '0.92rem' }}>{r.title}</div>
+                        <div className="y-tag-quiet">
+                          {r.category}
+                          {r.world === 'gitti' ? ' · Gittis Klassiker' : ''} · {r.servings}{' '}
+                          {r.servingsLabel ?? 'Port'}
+                        </div>
+                      </div>
+                      <Plus size={16} strokeWidth={1.6} color="var(--muted)" />
+                    </button>
+                  ))
+                : pickerIdeaResults.map((idea) => (
+                    <button
+                      key={idea.id}
+                      type="button"
+                      className="y-list-row-btn"
+                      onClick={() => {
+                        onAddIdea(pickerDay, idea.id);
+                        setPickerDay(null);
+                      }}
+                    >
+                      <Lightbulb
+                        size={16}
+                        strokeWidth={1.6}
+                        style={{ flexShrink: 0, color: 'var(--accent)' }}
+                      />
+                      <div style={{ flex: 1 }}>
+                        <div style={{ fontWeight: 500, fontSize: '0.92rem' }}>{idea.title}</div>
+                        <div className="y-tag-quiet">
+                          {idea.category}
+                          {idea.veggie ? ' · Veggie' : ''}
+                          {idea.sourceNote ? ` · ${idea.sourceNote}` : ''}
+                        </div>
+                      </div>
+                      <Plus size={16} strokeWidth={1.6} color="var(--muted)" />
+                    </button>
+                  ))}
             </div>
           </div>
         </div>
