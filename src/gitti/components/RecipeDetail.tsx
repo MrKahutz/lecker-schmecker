@@ -11,6 +11,8 @@ import {
   Minus,
   Plus,
   Printer,
+  ShoppingBag,
+  Timer,
   Users,
   X,
   ZoomIn,
@@ -19,18 +21,29 @@ import type { Ingredient, Recipe } from '../../shared/types';
 import { resolveAsset } from '../../shared/pwa';
 import { formatAmount, scaleAmount } from '../../shared/units';
 import { GittiCookMode } from './CookMode';
+import { GittiStepText } from './StepText';
 
 interface RecipeDetailProps {
   recipe: Recipe;
   isFavorite: boolean;
+  inShoppingList: boolean;
   onToggleFavorite: (id: string) => void;
+  onStartTimer: (seconds: number, label: string, recipeTitle: string) => void;
+  onAddToShopping: (servings: number, excludedIndices?: number[]) => void;
+  onRemoveFromShopping: () => void;
+  onGoToShopping: () => void;
   onBack: () => void;
 }
 
 export function GittiRecipeDetail({
   recipe,
   isFavorite,
+  inShoppingList,
   onToggleFavorite,
+  onStartTimer,
+  onAddToShopping,
+  onRemoveFromShopping,
+  onGoToShopping,
   onBack,
 }: RecipeDetailProps) {
   const [servings, setServings] = useState(recipe.servings);
@@ -211,6 +224,54 @@ export function GittiRecipeDetail({
             </div>
           </div>
 
+          <div className="gitti-shop-cta no-print">
+            {inShoppingList ? (
+              <div className="gitti-shop-cta-active">
+                <button
+                  type="button"
+                  className="gitti-btn gitti-btn-sage"
+                  style={{ flex: 1, justifyContent: 'center' }}
+                  onClick={onGoToShopping}
+                >
+                  <Check size={18} strokeWidth={2} />
+                  Auf der Einkaufsliste · Ansehen
+                </button>
+                <button
+                  type="button"
+                  className="gitti-btn"
+                  aria-label="Von Einkaufsliste entfernen"
+                  title="Von Einkaufsliste entfernen"
+                  onClick={onRemoveFromShopping}
+                >
+                  <X size={18} strokeWidth={1.7} />
+                </button>
+              </div>
+            ) : (
+              <button
+                type="button"
+                className="gitti-btn gitti-btn-primary"
+                style={{ width: '100%', justifyContent: 'center' }}
+                onClick={() => {
+                  const hasPartial =
+                    checked.size > 0 && checked.size < recipe.ingredients.length;
+                  onAddToShopping(servings, hasPartial ? Array.from(checked) : undefined);
+                }}
+              >
+                <ShoppingBag size={18} strokeWidth={1.6} />
+                {checked.size > 0 && checked.size < recipe.ingredients.length
+                  ? `Fehlende auf Einkaufsliste (${recipe.ingredients.length - checked.size})`
+                  : 'Zutaten auf Einkaufsliste'}
+              </button>
+            )}
+            {checked.size > 0 &&
+              checked.size < recipe.ingredients.length &&
+              !inShoppingList && (
+                <p className="gitti-shop-cta-hint">
+                  Abgehakte Zutaten werden übersprungen
+                </p>
+              )}
+          </div>
+
           {groupedIngredients.map((group, gIdx) => (
             <div key={gIdx}>
               {group.title && <h3 className="gitti-ing-group-title">{group.title}</h3>}
@@ -251,6 +312,10 @@ export function GittiRecipeDetail({
         <section aria-label="Zubereitung">
           <div className="gitti-section-head">
             <h2 className="gitti-section-title">Zubereitung</h2>
+            <span className="gitti-timer-hint no-print">
+              <Timer size={15} strokeWidth={1.7} />
+              Zeiten antippen für Timer
+            </span>
           </div>
 
           <ol className="gitti-steps">
@@ -263,7 +328,13 @@ export function GittiRecipeDetail({
                 <span className="gitti-step-num" aria-hidden="true">
                   {idx + 1}
                 </span>
-                <p className="gitti-step-text">{step}</p>
+                <p className="gitti-step-text">
+                  <GittiStepText
+                    text={step}
+                    recipeTitle={recipe.title}
+                    onStartTimer={onStartTimer}
+                  />
+                </p>
               </li>
             ))}
           </ol>
@@ -333,6 +404,7 @@ export function GittiRecipeDetail({
           servings={servings}
           checkedIngredients={checked}
           onToggleIngredient={toggleIngredient}
+          onStartTimer={onStartTimer}
           onClose={() => setCookModeOpen(false)}
         />
       )}

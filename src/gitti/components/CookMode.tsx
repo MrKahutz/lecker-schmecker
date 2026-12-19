@@ -3,12 +3,14 @@ import { Check, ChevronLeft, ChevronRight, ListChecks, Sun, X } from 'lucide-rea
 import type { Recipe } from '../../shared/types';
 import { formatAmount, scaleAmount } from '../../shared/units';
 import { useWakeLock } from '../../shared/wakeLock';
+import { GittiStepText } from './StepText';
 
 interface CookModeProps {
   recipe: Recipe;
   servings: number;
   checkedIngredients: Set<number>;
   onToggleIngredient: (idx: number) => void;
+  onStartTimer: (seconds: number, label: string, recipeTitle: string) => void;
   onClose: () => void;
 }
 
@@ -17,6 +19,7 @@ export function GittiCookMode({
   servings,
   checkedIngredients,
   onToggleIngredient,
+  onStartTimer,
   onClose,
 }: CookModeProps) {
   const [stepIndex, setStepIndex] = useState(0);
@@ -68,7 +71,13 @@ export function GittiCookMode({
         <div className="gitti-cook-step-meta">
           Schritt {stepIndex + 1} von {total}
         </div>
-        <p className="gitti-cook-step-text">{recipe.steps[stepIndex]}</p>
+        <p className="gitti-cook-step-text">
+          <GittiStepText
+            text={recipe.steps[stepIndex]}
+            recipeTitle={recipe.title}
+            onStartTimer={onStartTimer}
+          />
+        </p>
       </main>
 
       <footer className="gitti-cook-footer">

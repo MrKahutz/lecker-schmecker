@@ -1,9 +1,14 @@
 import { useEffect, useMemo, useState } from 'react';
-import { BookOpen, Clock, Heart, Search } from 'lucide-react';
+import { BookOpen, Clock, Heart, Search, ShoppingBag } from 'lucide-react';
 import { loadGittiRecipes } from '../shared/data';
 import { resolveAsset } from '../shared/pwa';
+import { playTimerChime } from '../shared/timers';
 import type { GittiCategory, Recipe } from '../shared/types';
+import { aggregateIngredients } from '../shared/units';
 import { GittiRecipeDetail } from './components/RecipeDetail';
+import { GittiShoppingListView } from './components/ShoppingListView';
+import { GittiTimerDock } from './components/TimerDock';
+import type { GittiCustomItem, GittiLiveTimer, GittiShoppingSource } from './types';
 
 type FilterTab = 'Alle' | 'Lieblinge' | GittiCategory | 'Register A–Z';
 
@@ -21,6 +26,9 @@ const CATEGORIES: FilterTab[] = [
 
 const ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
 const FAV_STORAGE_KEY = 'gitti-favorites-v1';
+const SHOP_SOURCES_KEY = 'gitti-shop-sources-v1';
+const SHOP_CHECKED_KEY = 'gitti-shop-checked-v1';
+const SHOP_CUSTOM_KEY = 'gitti-shop-custom-v1';
 
 function loadFavorites(validIds: Set<string>): Set<string> {
   try {
@@ -30,6 +38,37 @@ function loadFavorites(validIds: Set<string>): Set<string> {
     return new Set(parsed.filter((id) => validIds.has(id)));
   } catch {
     return new Set();
+  }
+}
+
+function loadShopSources(validIds: Set<string>): GittiShoppingSource[] {
+  try {
+    const raw = localStorage.getItem(SHOP_SOURCES_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw) as GittiShoppingSource[];
+    return parsed.filter((s) => validIds.has(s.recipeId));
+  } catch {
+    return [];
+  }
+}
+
+function loadShopChecked(): Set<string> {
+  try {
+    const raw = localStorage.getItem(SHOP_CHECKED_KEY);
+    if (!raw) return new Set();
+    return new Set(JSON.parse(raw) as string[]);
+  } catch {
+    return new Set();
+  }
+}
+
+function loadShopCustom(): GittiCustomItem[] {
+  try {
+    const raw = localStorage.getItem(SHOP_CUSTOM_KEY);
+    if (!raw) return [];
+    return JSON.parse(raw) as GittiCustomItem[];
+  } catch {
+    return [];
   }
 }
 
@@ -51,6 +90,13 @@ export default function App() {
     return hash || null;
   });
   const [favorites, setFavorites] = useState<Set<string>>(() => loadFavorites(validIds));
+  const [shoppingOpen, setShoppingOpen] = useState(false);
+  const [shopSources, setShopSources] = useState<GittiShoppingSource[]>(() =>
+    loadShopSources(validIds)
+  );
+  const [checkedShop, setCheckedShop] = useState<Set<string>>(() => loadShopChecked());
+  const [customShop, setCustomShop] = useState<GittiCustomItem[]>(() => loadShopCustom());
+  const [timers, setTimers] = useState<GittiLiveTimer[]>([]);
 
   useEffect(() => {
     try {
@@ -59,6 +105,116 @@ export default function App() {
       // Ignore storage errors
     }
   }, [favorites]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(SHOP_SOURCES_KEY, JSON.stringify(shopSources));
+    } catch {
+      // Ignore storage errors
+    }
+  }, [shopSources]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(SHOP_CHECKED_KEY, JSON.stringify(Array.from(checkedShop)));
+    } catch {
+      // Ignore storage errors
+    }
+  }, [checkedShop]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(SHOP_CUSTOM_KEY, JSON.stringify(customShop));
+    } catch {
+      // Ignore storage errors
+    }
+  }, [customShop]);
+
+  const hasRunningTimers = timers.some((t) => t.running && !t.done);
+  useEffect(() => {
+    if (!hasRunningTimers) return;
+    const id = window.setInterval(() => {
+      let chime = false;
+      setTimers((prev) =>
+        prev.map((t) => {
+          if (!t.running || t.done) return t;
+          const next = t.remainingSeconds - 1;
+          if (next <= 0) {
+            chime = true;
+            return { ...t, remainingSeconds: 0, running: false, done: true };
+          }
+          return { ...t, remainingSeconds: next };
+        })
+      );
+      if (chime) playTimerChime();
+    }, 1000);
+    return () => window.clearInterval(id);
+  }, [hasRunningTimers]);
+
+  const startTimer = (seconds: number, label: string, recipeTitle: string) => {
+    setTimers((prev) => [
+      ...prev,
+      {
+        id: `${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+        label,
+        recipeTitle,
+        totalSeconds: seconds,
+        remainingSeconds: seconds,
+        running: true,
+        done: false,
+      },
+    ]);
+  };
+
+  const addRecipeToShopping = (
+    recipeId: string,
+    servings: number,
+    excludedIndices?: number[]
+  ) => {
+    setShopSources((prev) => {
+      const rest = prev.filter((s) => s.recipeId !== recipeId);
+      return [
+        ...rest,
+        {
+          entryId: `gs-${recipeId}-${Date.now()}`,
+          recipeId,
+          servings,
+          excludedIndices:
+            excludedIndices && excludedIndices.length > 0 ? excludedIndices : undefined,
+        },
+      ];
+    });
+  };
+
+  const removeRecipeFromShopping = (recipeId: string) => {
+    setShopSources((prev) => prev.filter((s) => s.recipeId !== recipeId));
+  };
+
+  const shoppingRecipeIds = useMemo(
+    () => new Set(shopSources.map((s) => s.recipeId)),
+    [shopSources]
+  );
+
+  const openShoppingCount = useMemo(() => {
+    const map = new Map(recipes.map((r) => [r.id, r]));
+    const raw: { ingredient: Recipe['ingredients'][number]; factor: number; recipeTitle: string }[] =
+      [];
+    for (const src of shopSources) {
+      const r = map.get(src.recipeId);
+      if (!r) continue;
+      const factor = src.servings / r.servings;
+      const excluded = src.excludedIndices ? new Set(src.excludedIndices) : null;
+      r.ingredients.forEach((ing, idx) => {
+        if (excluded?.has(idx)) return;
+        raw.push({ ingredient: ing, factor, recipeTitle: r.title });
+      });
+    }
+    const agg = aggregateIngredients(raw);
+    return (
+      agg.filter((i) => !checkedShop.has(i.key)).length +
+      customShop.filter((c) => !c.checked).length
+    );
+  }, [recipes, shopSources, checkedShop, customShop]);
 
   useEffect(() => {
     const onHash = () => {
@@ -136,6 +292,7 @@ export default function App() {
           type="button"
           className="gitti-brand-btn"
           onClick={() => {
+            setShoppingOpen(false);
             if (selectedRecipe) {
               closeRecipe();
             } else {
@@ -154,12 +311,108 @@ export default function App() {
           <span className="gitti-brand-word">Gittis Rezepte</span>
         </button>
 
-        <span className="gitti-appbar-count">
-          {recipes.length} {recipes.length === 1 ? 'Rezept' : 'Rezepte'}
-        </span>
+        <button
+          type="button"
+          className={`gitti-appbar-shop-btn ${shoppingOpen ? 'is-active' : ''}`}
+          onClick={() => {
+            if (selectedRecipe) closeRecipe();
+            setShoppingOpen((open) => !open);
+          }}
+        >
+          <ShoppingBag size={17} strokeWidth={1.6} />
+          <span className="gitti-shop-label-full">Einkaufsliste</span>
+          <span className="gitti-shop-label-short">Einkauf</span>
+          {openShoppingCount > 0 && (
+            <span className="gitti-appbar-badge">{openShoppingCount}</span>
+          )}
+        </button>
       </div>
     </header>
   );
+
+  const timerDock = (
+    <GittiTimerDock
+      timers={timers}
+      onToggle={(id) =>
+        setTimers((prev) =>
+          prev.map((t) => (t.id === id ? { ...t, running: !t.running } : t))
+        )
+      }
+      onAddMinute={(id) =>
+        setTimers((prev) =>
+          prev.map((t) =>
+            t.id === id
+              ? {
+                  ...t,
+                  totalSeconds: t.totalSeconds + 60,
+                  remainingSeconds: t.remainingSeconds + 60,
+                  done: false,
+                  running: true,
+                }
+              : t
+          )
+        )
+      }
+      onReset={(id) =>
+        setTimers((prev) =>
+          prev.map((t) =>
+            t.id === id
+              ? { ...t, remainingSeconds: t.totalSeconds, running: false, done: false }
+              : t
+          )
+        )
+      }
+      onRemove={(id) => setTimers((prev) => prev.filter((t) => t.id !== id))}
+    />
+  );
+
+  if (shoppingOpen) {
+    return (
+      <>
+        {appBar}
+        <div className="gitti-shell gitti-fade" key="gitti-shopping">
+          <GittiShoppingListView
+            sources={shopSources}
+            recipes={recipes}
+            checkedKeys={checkedShop}
+            customItems={customShop}
+            onToggleKey={(key) =>
+              setCheckedShop((prev) => {
+                const next = new Set(prev);
+                if (next.has(key)) next.delete(key);
+                else next.add(key);
+                return next;
+              })
+            }
+            onAddCustom={(name) =>
+              setCustomShop((prev) => [
+                ...prev,
+                { id: `gc-${Date.now()}`, name, checked: false },
+              ])
+            }
+            onToggleCustom={(id) =>
+              setCustomShop((prev) =>
+                prev.map((c) => (c.id === id ? { ...c, checked: !c.checked } : c))
+              )
+            }
+            onRemoveCustom={(id) =>
+              setCustomShop((prev) => prev.filter((c) => c.id !== id))
+            }
+            onRemoveSource={(entryId) =>
+              setShopSources((prev) => prev.filter((s) => s.entryId !== entryId))
+            }
+            onClearSources={() => setShopSources([])}
+            onClearChecked={() => {
+              setCheckedShop(new Set());
+              setCustomShop((prev) => prev.map((c) => ({ ...c, checked: false })));
+            }}
+            onBack={() => setShoppingOpen(false)}
+          />
+        </div>
+        {timerDock}
+      </>
+    );
+  }
 
   if (selectedRecipe) {
     return (
@@ -169,10 +422,21 @@ export default function App() {
           <GittiRecipeDetail
             recipe={selectedRecipe}
             isFavorite={favorites.has(selectedRecipe.id)}
+            inShoppingList={shoppingRecipeIds.has(selectedRecipe.id)}
             onToggleFavorite={toggleFavorite}
+            onStartTimer={startTimer}
+            onAddToShopping={(servings, excluded) =>
+              addRecipeToShopping(selectedRecipe.id, servings, excluded)
+            }
+            onRemoveFromShopping={() => removeRecipeFromShopping(selectedRecipe.id)}
+            onGoToShopping={() => {
+              closeRecipe();
+              setShoppingOpen(true);
+            }}
             onBack={closeRecipe}
           />
         </div>
+        {timerDock}
       </>
     );
   }
@@ -375,6 +639,7 @@ export default function App() {
         </main>
       )}
       </div>
+      {timerDock}
     </>
   );
 }
