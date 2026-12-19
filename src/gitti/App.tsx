@@ -145,17 +145,41 @@ export default function App() {
   return (
     <div className="gitti-shell gitti-fade" key="gitti-home">
       <header className="gitti-header">
-        <div className="gitti-brand-row">
-          <img
-            className="gitti-brand-icon"
-            src={resolveAsset('gitti/icons/icon.svg')}
-            alt=""
+        <div className="gitti-masthead">
+          <svg
+            className="gitti-masthead-mark"
+            width="44"
+            height="26"
+            viewBox="0 0 44 26"
+            fill="none"
             aria-hidden="true"
-          />
+          >
+            <path
+              d="M22 22.5C17.5 19.8 10.5 19.6 4.5 21V6.5C10.5 5.2 17.5 5.5 22 8.8C26.5 5.5 33.5 5.2 39.5 6.5V21C33.5 19.6 26.5 19.8 22 22.5Z"
+              stroke="currentColor"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+            <path
+              d="M22 8.8V22.5"
+              stroke="currentColor"
+              strokeWidth="1.4"
+              strokeLinecap="round"
+            />
+            <path
+              d="M19.4 4.1C19.4 2.7 20.6 2 22 3.3C23.4 2 24.6 2.7 24.6 4.1C24.6 5.5 22 7 22 7C22 7 19.4 5.5 19.4 4.1Z"
+              fill="currentColor"
+            />
+          </svg>
           <h1 className="gitti-brand">Gittis Rezepte</h1>
-        </div>
-        <div className="gitti-count">
-          {recipes.length} {recipes.length === 1 ? 'Rezept' : 'Rezepte'}
+          <div className="gitti-count">
+            <span className="gitti-count-rule" aria-hidden="true" />
+            <span>
+              {recipes.length} {recipes.length === 1 ? 'Rezept' : 'Rezepte'}
+            </span>
+            <span className="gitti-count-rule" aria-hidden="true" />
+          </div>
         </div>
       </header>
 

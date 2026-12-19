@@ -185,30 +185,27 @@ img {
   animation: gittiFadeIn 150ms var(--ease-out);
 }
 
-/* Header */
+/* Header — Warm Archival Cookbook Masthead */
 .gitti-header {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px 24px;
-  padding-bottom: 18px;
-  margin-bottom: 20px;
+  justify-content: center;
+  padding: 6px 0 22px;
+  margin-bottom: 22px;
   border-bottom: 1px solid var(--line-strong);
 }
 
-.gitti-brand-row {
-  display: inline-flex;
+.gitti-masthead {
+  display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 11px;
+  text-align: center;
+  gap: 6px;
 }
 
-.gitti-brand-icon {
-  width: 36px;
-  height: 36px;
-  border-radius: 10px;
-  box-shadow: var(--shadow-sm);
-  flex-shrink: 0;
+.gitti-masthead-mark {
+  color: var(--accent);
+  opacity: 0.9;
+  margin-bottom: 2px;
 }
 
 .gitti-eyebrow {
@@ -221,18 +218,27 @@ img {
 .gitti-brand {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: clamp(1.35rem, 2.4vw, 1.55rem);
+  font-size: clamp(1.85rem, 3.8vw, 2.35rem);
   font-weight: 500;
-  line-height: 1;
+  line-height: 1.08;
   letter-spacing: -0.02em;
   color: var(--ink);
-  transform: translateY(-1px);
 }
 
 .gitti-count {
-  font-size: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 2px;
+  font-size: 0.86rem;
   color: var(--muted);
   font-variant-numeric: tabular-nums;
+}
+
+.gitti-count-rule {
+  width: 24px;
+  height: 1px;
+  background: var(--line-strong);
 }
 
 /* Search */
