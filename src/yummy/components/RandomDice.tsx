@@ -179,7 +179,7 @@ export function RandomDice({
         <div className="y-modal-head" style={{ marginBottom: 14 }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
             <Dices size={18} strokeWidth={1.6} color="var(--accent)" />
-            <h2 className="y-modal-title">Was kochen wir heute</h2>
+            <h2 className="y-modal-title">Was kochen wir heute?</h2>
           </div>
           <button type="button" className="y-icon-btn" aria-label="Schließen" onClick={onClose}>
             <X size={16} strokeWidth={1.6} />

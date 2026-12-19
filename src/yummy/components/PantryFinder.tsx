@@ -114,7 +114,7 @@ export function PantryFinder({ recipes, onSelectRecipe, onClose }: PantryFinderP
         <div className="y-modal-head">
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
             <Refrigerator size={18} strokeWidth={1.6} color="var(--muted)" />
-            <h2 className="y-modal-title">Was hab ich noch da</h2>
+            <h2 className="y-modal-title">Was hab ich noch da?</h2>
           </div>
           <button type="button" className="y-icon-btn" aria-label="Schließen" onClick={onClose}>
             <X size={16} strokeWidth={1.6} />
