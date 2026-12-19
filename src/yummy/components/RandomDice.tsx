@@ -1,14 +1,13 @@
 import { useMemo, useState } from 'react';
 import {
+  ArrowUpRight,
   CalendarPlus,
   Check,
   ChevronDown,
   Clock,
   Dices,
-  ExternalLink,
   Lightbulb,
   ShoppingBag,
-  SlidersHorizontal,
   X,
 } from 'lucide-react';
 import type { GittiCategory, MealIdea, Recipe, YummyCategory } from '../../shared/types';
@@ -159,9 +158,9 @@ export function RandomDice({
   const isPlanned = current !== null && plannedKey === current.key;
 
   const categorySummary = useMemo(() => {
-    if (selectedCats.size === availableCategories.length) return 'Alle';
-    if (selectedCats.size === 1) return Array.from(selectedCats)[0];
-    return `${selectedCats.size} gewählt`;
+    if (selectedCats.size === availableCategories.length) return 'Alle Rubriken';
+    if (selectedCats.size <= 2) return Array.from(selectedCats).join(', ');
+    return `${selectedCats.size} Rubriken`;
   }, [selectedCats, availableCategories.length]);
 
   const isDefaultCats = selectedCats.size === 1 && selectedCats.has('Hauptgericht');
@@ -176,10 +175,10 @@ export function RandomDice({
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="y-modal">
-        <div className="y-modal-head">
+      <div className="y-modal y-dice-modal">
+        <div className="y-modal-head" style={{ marginBottom: 14 }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-            <Dices size={18} strokeWidth={1.6} color="var(--muted)" />
+            <Dices size={18} strokeWidth={1.6} color="var(--accent)" />
             <h2 className="y-modal-title">Was kochen wir heute</h2>
           </div>
           <button type="button" className="y-icon-btn" aria-label="Schließen" onClick={onClose}>
@@ -187,59 +186,80 @@ export function RandomDice({
           </button>
         </div>
 
-        <div className="y-chips" style={{ marginBottom: catsOpen ? 10 : 18 }}>
+        {/* Always-visible quick toggles on one tidy row */}
+        <div className="y-dice-toggles" role="group" aria-label="Filter">
           <button
             type="button"
-            className={`y-chip ${maxMinutes === 30 ? 'is-active' : ''}`}
+            className={`y-dice-pill ${maxMinutes === 30 ? 'is-active' : ''}`}
+            aria-pressed={maxMinutes === 30}
             onClick={() => setMaxMinutes((m) => (m === 30 ? null : 30))}
           >
-            Unter 30 Min
+            ≤ 30 Min
           </button>
           <button
             type="button"
-            className={`y-chip ${onlyVeggie ? 'is-active' : ''}`}
+            className={`y-dice-pill ${onlyVeggie ? 'is-active' : ''}`}
+            aria-pressed={onlyVeggie}
             onClick={() => setOnlyVeggie((v) => !v)}
           >
             Veggie
           </button>
           <button
             type="button"
-            className={`y-chip ${includeIdeas ? 'is-active' : ''}`}
+            className={`y-dice-pill ${includeIdeas ? 'is-active' : ''}`}
+            aria-pressed={includeIdeas}
             onClick={() => setIncludeIdeas((i) => !i)}
           >
-            Inkl. Ideen
+            Ideen
           </button>
           <button
             type="button"
-            className={`y-chip ${includeGitti ? 'is-active' : ''}`}
+            className={`y-dice-pill ${includeGitti ? 'is-active' : ''}`}
+            aria-pressed={includeGitti}
             onClick={() => setIncludeGitti((g) => !g)}
           >
-            Inkl. Gitti
-          </button>
-          <button
-            type="button"
-            className={`y-chip y-chip-expand ${catsOpen || !isDefaultCats ? 'is-active' : ''}`}
-            aria-expanded={catsOpen}
-            onClick={() => setCatsOpen((o) => !o)}
-          >
-            <SlidersHorizontal size={13} strokeWidth={1.7} />
-            Rubriken: {categorySummary}
-            <ChevronDown
-              size={14}
-              strokeWidth={1.7}
-              style={{
-                transform: catsOpen ? 'rotate(180deg)' : 'none',
-                transition: 'transform 160ms ease',
-              }}
-            />
+            Gitti
           </button>
         </div>
 
-        {catsOpen && (
-          <div className="y-dice-cat-drawer">
-            <div className="y-dice-cat-head">
-              <span className="y-tag-quiet">Rubriken im Würfel-Pool</span>
-              <div style={{ display: 'inline-flex', gap: 10 }}>
+        {/* Quiet collapsible Rubriken row */}
+        <div className="y-dice-cat-section">
+          <button
+            type="button"
+            className="y-dice-cat-trigger"
+            aria-expanded={catsOpen}
+            onClick={() => setCatsOpen((o) => !o)}
+          >
+            <span className="y-dice-cat-summary">
+              <span className="y-dice-cat-label">Rubriken</span>
+              <span className="y-dice-cat-value">{categorySummary}</span>
+            </span>
+            <ChevronDown
+              size={15}
+              strokeWidth={1.7}
+              className={`y-dice-cat-chev ${catsOpen ? 'is-open' : ''}`}
+            />
+          </button>
+
+          {catsOpen && (
+            <div className="y-dice-cat-panel">
+              <div className="y-dice-cat-grid">
+                {availableCategories.map((cat) => {
+                  const active = selectedCats.has(cat);
+                  return (
+                    <button
+                      key={cat}
+                      type="button"
+                      className={`y-dice-pill ${active ? 'is-active' : ''}`}
+                      aria-pressed={active}
+                      onClick={() => toggleCategory(cat)}
+                    >
+                      {cat}
+                    </button>
+                  );
+                })}
+              </div>
+              <div className="y-dice-cat-links">
                 {!isDefaultCats && (
                   <button
                     type="button"
@@ -255,42 +275,33 @@ export function RandomDice({
                     className="y-text-link"
                     onClick={() => setSelectedCats(new Set(availableCategories))}
                   >
-                    Alle wählen
+                    Alle auswählen
                   </button>
                 )}
               </div>
             </div>
-            <div className="y-chips" style={{ marginBottom: 0 }}>
-              {availableCategories.map((cat) => {
-                const active = selectedCats.has(cat);
-                return (
-                  <button
-                    key={cat}
-                    type="button"
-                    className={`y-chip ${active ? 'is-active' : ''}`}
-                    aria-pressed={active}
-                    onClick={() => toggleCategory(cat)}
-                  >
-                    {cat}
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-        )}
+          )}
+        </div>
 
+        {/* Clean borderless editorial preview */}
         {!current ? (
-          <div style={{ padding: '20px 0', color: 'var(--muted)' }}>
-            Kein Gericht passt zu diesen Filtern
+          <div className="y-dice-empty">
+            Kein Gericht passt zu dieser Auswahl
           </div>
         ) : current.kind === 'recipe' ? (
-          <div className="y-card">
+          <div className="y-dice-result">
             {current.recipe.image && (
-              <div className="y-detail-photo-wrap">
+              <div
+                className="y-dice-photo-wrap"
+                onClick={() => {
+                  onOpenRecipe(current.recipe.id);
+                  onClose();
+                }}
+              >
                 <img
+                  className="y-dice-photo"
                   src={resolveAsset(current.recipe.image)}
                   alt={current.recipe.title}
-                  style={{ width: '100%', aspectRatio: '16 / 9', objectFit: 'cover' }}
                 />
                 {current.recipe.aiGeneratedImage && (
                   <span className="y-ai-badge" title="KI-generiertes Symbolbild">
@@ -299,116 +310,143 @@ export function RandomDice({
                 )}
               </div>
             )}
-            <div className="y-card-body">
-              <div className="y-card-meta">
-                <span>{current.recipe.category}</span>
-                <span>·</span>
-                <span className="y-mono" style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
-                  <Clock size={14} strokeWidth={1.6} />
-                  {current.recipe.prepMinutes + (current.recipe.cookMinutes ?? 0)} Min
-                </span>
-                {current.recipe.world === 'gitti' && <span>· Gittis Klassiker</span>}
-              </div>
-              <h3 className="y-card-title" style={{ fontSize: '1.45rem' }}>
-                {current.recipe.title}
-              </h3>
-              {current.recipe.subtitle && <p className="y-card-sub">{current.recipe.subtitle}</p>}
 
-              <div className="y-actions-row" style={{ marginTop: 8 }}>
-                <button type="button" className="y-btn y-btn-primary" onClick={roll}>
-                  <Dices size={16} strokeWidth={1.6} />
-                  Neu würfeln ({pool.length})
-                </button>
+            <div className="y-dice-meta">
+              <span>{current.recipe.category}</span>
+              <span>·</span>
+              <span className="y-mono" style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                <Clock size={13} strokeWidth={1.6} />
+                {current.recipe.prepMinutes + (current.recipe.cookMinutes ?? 0)} Min
+              </span>
+              {current.recipe.veggie && <span>· Veggie</span>}
+              {current.recipe.world === 'gitti' && <span>· Gitti</span>}
+            </div>
+
+            <button
+              type="button"
+              className="y-card-title-btn"
+              onClick={() => {
+                onOpenRecipe(current.recipe.id);
+                onClose();
+              }}
+            >
+              <h3 className="y-dice-title">{current.recipe.title}</h3>
+            </button>
+
+            {current.recipe.subtitle && (
+              <p className="y-dice-sub">{current.recipe.subtitle}</p>
+            )}
+
+            <div className="y-dice-actions">
+              <button
+                type="button"
+                className="y-btn y-btn-primary y-dice-roll-btn"
+                onClick={roll}
+              >
+                <Dices size={16} strokeWidth={1.6} />
+                Neu würfeln
+                <span className="y-dice-pool-count">{pool.length}</span>
+              </button>
+
+              <div className="y-dice-sub-actions">
                 <button
                   type="button"
-                  className={`y-btn ${shoppingRecipeIds.has(current.recipe.id) ? 'y-btn-confirm' : ''}`}
+                  className={`y-btn y-btn-sm ${shoppingRecipeIds.has(current.recipe.id) ? 'y-btn-confirm' : ''}`}
                   onClick={() => onToggleRecipeShopping(current.recipe)}
                 >
                   {shoppingRecipeIds.has(current.recipe.id) ? (
-                    <Check size={16} strokeWidth={2} />
+                    <Check size={14} strokeWidth={2} />
                   ) : (
-                    <ShoppingBag size={16} strokeWidth={1.6} />
+                    <ShoppingBag size={14} strokeWidth={1.6} />
                   )}
-                  {shoppingRecipeIds.has(current.recipe.id) ? 'Auf Liste' : 'Einkaufsliste'}
+                  {shoppingRecipeIds.has(current.recipe.id) ? 'Auf Liste' : 'Liste'}
                 </button>
                 <button
                   type="button"
-                  className={`y-btn ${isPlanned ? 'y-btn-confirm' : ''}`}
+                  className={`y-btn y-btn-sm ${isPlanned ? 'y-btn-confirm' : ''}`}
                   onClick={() => {
                     onQuickPlanRecipe(current.recipe);
                     setPlannedKey(current.key);
                   }}
                 >
                   {isPlanned ? (
-                    <Check size={16} strokeWidth={2} />
+                    <Check size={14} strokeWidth={2} />
                   ) : (
-                    <CalendarPlus size={16} strokeWidth={1.6} />
+                    <CalendarPlus size={14} strokeWidth={1.6} />
                   )}
-                  {isPlanned ? 'Eingeplant' : 'Einplanen'}
+                  {isPlanned ? 'Geplant' : 'Planen'}
                 </button>
                 <button
                   type="button"
-                  className="y-btn"
+                  className="y-btn y-btn-sm"
                   onClick={() => {
                     onOpenRecipe(current.recipe.id);
                     onClose();
                   }}
                 >
-                  <ExternalLink size={16} strokeWidth={1.6} />
+                  <ArrowUpRight size={14} strokeWidth={1.6} />
                   Öffnen
                 </button>
               </div>
             </div>
           </div>
         ) : (
-          <div className="y-card">
-            <div className="y-card-body">
-              <div className="y-card-meta">
-                <Lightbulb size={14} strokeWidth={1.6} color="var(--accent)" />
+          <div className="y-dice-result">
+            <div className="y-dice-idea-box">
+              <div className="y-dice-meta" style={{ marginTop: 0 }}>
+                <Lightbulb size={13} strokeWidth={1.7} color="var(--accent)" />
                 <span>Idee</span>
                 <span>·</span>
                 <span>{current.idea.category}</span>
                 {current.idea.veggie && <span>· Veggie</span>}
                 {current.idea.sourceNote && <span>· {current.idea.sourceNote}</span>}
               </div>
-              <h3 className="y-card-title" style={{ fontSize: '1.45rem' }}>
-                {current.idea.title}
-              </h3>
-              <p className="y-card-sub">
-                Inspirations-Idee ohne festes Rezept – direkt für die Essenswoche einplanbar
+
+              <h3 className="y-dice-title">{current.idea.title}</h3>
+              <p className="y-dice-sub">
+                Inspirations-Idee ohne festes Rezept – direkt für die Woche einplanbar
               </p>
 
               {current.idea.tags && current.idea.tags.length > 0 && (
-                <div className="y-idea-tags" style={{ marginTop: 2 }}>
-                  {current.idea.tags.map((tag) => (
-                    <span key={tag} className="y-featured-tag">
-                      {tag}
-                    </span>
-                  ))}
+                <div className="y-idea-tags" style={{ marginTop: 10 }}>
+                  {current.idea.tags
+                    .filter((t) => t !== 'Veggie')
+                    .map((tag) => (
+                      <span key={tag} className="y-featured-tag">
+                        {tag}
+                      </span>
+                    ))}
                 </div>
               )}
+            </div>
 
-              <div className="y-actions-row" style={{ marginTop: 12 }}>
-                <button type="button" className="y-btn y-btn-primary" onClick={roll}>
-                  <Dices size={16} strokeWidth={1.6} />
-                  Neu würfeln ({pool.length})
-                </button>
-                <button
-                  type="button"
-                  className={`y-btn ${isPlanned ? 'y-btn-confirm' : ''}`}
-                  onClick={() => {
-                    onQuickPlanIdea(current.idea);
-                    setPlannedKey(current.key);
-                  }}
-                >
-                  {isPlanned ? (
-                    <Check size={16} strokeWidth={2} />
-                  ) : (
-                    <CalendarPlus size={16} strokeWidth={1.6} />
-                  )}
-                  {isPlanned ? 'Eingeplant' : 'Für Woche einplanen'}
-                </button>
-              </div>
+            <div className="y-dice-actions">
+              <button
+                type="button"
+                className="y-btn y-btn-primary y-dice-roll-btn"
+                onClick={roll}
+              >
+                <Dices size={16} strokeWidth={1.6} />
+                Neu würfeln
+                <span className="y-dice-pool-count">{pool.length}</span>
+              </button>
+
+              <button
+                type="button"
+                className={`y-btn ${isPlanned ? 'y-btn-confirm' : ''}`}
+                style={{ width: '100%', justifyContent: 'center' }}
+                onClick={() => {
+                  onQuickPlanIdea(current.idea);
+                  setPlannedKey(current.key);
+                }}
+              >
+                {isPlanned ? (
+                  <Check size={16} strokeWidth={2} />
+                ) : (
+                  <CalendarPlus size={16} strokeWidth={1.6} />
+                )}
+                {isPlanned ? 'Für die Woche eingeplant' : 'Für die Woche einplanen'}
+              </button>
             </div>
           </div>
         )}
