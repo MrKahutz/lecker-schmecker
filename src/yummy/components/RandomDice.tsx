@@ -2,19 +2,53 @@ import { useMemo, useState } from 'react';
 import {
   CalendarPlus,
   Check,
+  ChevronDown,
   Clock,
   Dices,
   ExternalLink,
   Lightbulb,
   ShoppingBag,
+  SlidersHorizontal,
   X,
 } from 'lucide-react';
-import type { MealIdea, Recipe } from '../../shared/types';
+import type { GittiCategory, MealIdea, Recipe, YummyCategory } from '../../shared/types';
 import { resolveAsset } from '../../shared/pwa';
 
 type DiceCandidate =
   | { kind: 'recipe'; key: string; recipe: Recipe }
   | { kind: 'idea'; key: string; idea: MealIdea };
+
+const DICE_CATEGORIES: YummyCategory[] = [
+  'Hauptgericht',
+  'Suppe',
+  'Salat',
+  'Beilage',
+  'Frühstück',
+  'Backen',
+  'Plätzchen',
+  'Eis',
+  'Dessert',
+  'Sonstiges',
+];
+
+function normalizeDiceCategory(cat: GittiCategory | YummyCategory): YummyCategory {
+  switch (cat) {
+    case 'Hauptgerichte':
+      return 'Hauptgericht';
+    case 'Suppen & Eintöpfe':
+      return 'Suppe';
+    case 'Salate & Beilagen':
+      return 'Salat';
+    case 'Kuchen & Gebäck':
+      return 'Backen';
+    case 'Desserts & Süßes':
+      return 'Dessert';
+    case 'Feste & Weihnachten':
+      return 'Sonstiges';
+    default:
+      return cat;
+  }
+}
 
 interface RandomDiceProps {
   yummyRecipes: Recipe[];
@@ -45,14 +79,39 @@ export function RandomDice({
   const [onlyVeggie, setOnlyVeggie] = useState(false);
   const [includeGitti, setIncludeGitti] = useState(true);
   const [includeIdeas, setIncludeIdeas] = useState(initialIncludeIdeas);
+  const [selectedCats, setSelectedCats] = useState<Set<YummyCategory>>(
+    () => new Set<YummyCategory>(['Hauptgericht'])
+  );
+  const [catsOpen, setCatsOpen] = useState(false);
   const [pickedKey, setPickedKey] = useState<string | null>(null);
   const [plannedKey, setPlannedKey] = useState<string | null>(null);
+
+  const availableCategories = useMemo(() => {
+    const present = new Set<YummyCategory>();
+    for (const r of yummyRecipes) present.add(normalizeDiceCategory(r.category));
+    for (const r of gittiRecipes) present.add(normalizeDiceCategory(r.category));
+    for (const i of ideas) present.add(i.category);
+    return DICE_CATEGORIES.filter((c) => present.has(c));
+  }, [yummyRecipes, gittiRecipes, ideas]);
+
+  const toggleCategory = (cat: YummyCategory) => {
+    setSelectedCats((prev) => {
+      const next = new Set(prev);
+      if (next.has(cat)) {
+        if (next.size > 1) next.delete(cat);
+      } else {
+        next.add(cat);
+      }
+      return next;
+    });
+  };
 
   const pool = useMemo<DiceCandidate[]>(() => {
     const out: DiceCandidate[] = [];
     const baseRecipes = includeGitti ? [...yummyRecipes, ...gittiRecipes] : yummyRecipes;
 
     for (const r of baseRecipes) {
+      if (!selectedCats.has(normalizeDiceCategory(r.category))) continue;
       if (onlyVeggie && !r.veggie) continue;
       if (maxMinutes !== null && r.prepMinutes + (r.cookMinutes ?? 0) > maxMinutes) continue;
       out.push({ kind: 'recipe', key: `r:${r.id}`, recipe: r });
@@ -60,18 +119,29 @@ export function RandomDice({
 
     if (includeIdeas) {
       for (const idea of ideas) {
+        if (!selectedCats.has(idea.category)) continue;
         if (onlyVeggie && !idea.veggie) continue;
         out.push({ kind: 'idea', key: `i:${idea.id}`, idea });
       }
     }
 
     return out;
-  }, [yummyRecipes, gittiRecipes, ideas, includeGitti, includeIdeas, onlyVeggie, maxMinutes]);
+  }, [
+    yummyRecipes,
+    gittiRecipes,
+    ideas,
+    selectedCats,
+    includeGitti,
+    includeIdeas,
+    onlyVeggie,
+    maxMinutes,
+  ]);
 
   const current = useMemo(() => {
     if (pool.length === 0) return null;
     const found = pool.find((c) => c.key === pickedKey);
-    return found ?? pool[0];
+    if (found) return found;
+    return pool[Math.floor(Math.random() * pool.length)];
   }, [pool, pickedKey]);
 
   const roll = () => {
@@ -87,6 +157,14 @@ export function RandomDice({
   };
 
   const isPlanned = current !== null && plannedKey === current.key;
+
+  const categorySummary = useMemo(() => {
+    if (selectedCats.size === availableCategories.length) return 'Alle';
+    if (selectedCats.size === 1) return Array.from(selectedCats)[0];
+    return `${selectedCats.size} gewählt`;
+  }, [selectedCats, availableCategories.length]);
+
+  const isDefaultCats = selectedCats.size === 1 && selectedCats.has('Hauptgericht');
 
   return (
     <div
@@ -109,7 +187,7 @@ export function RandomDice({
           </button>
         </div>
 
-        <div className="y-chips" style={{ marginBottom: 18 }}>
+        <div className="y-chips" style={{ marginBottom: catsOpen ? 10 : 18 }}>
           <button
             type="button"
             className={`y-chip ${maxMinutes === 30 ? 'is-active' : ''}`}
@@ -126,6 +204,13 @@ export function RandomDice({
           </button>
           <button
             type="button"
+            className={`y-chip ${includeIdeas ? 'is-active' : ''}`}
+            onClick={() => setIncludeIdeas((i) => !i)}
+          >
+            Inkl. Ideen
+          </button>
+          <button
+            type="button"
             className={`y-chip ${includeGitti ? 'is-active' : ''}`}
             onClick={() => setIncludeGitti((g) => !g)}
           >
@@ -133,12 +218,66 @@ export function RandomDice({
           </button>
           <button
             type="button"
-            className={`y-chip ${includeIdeas ? 'is-active' : ''}`}
-            onClick={() => setIncludeIdeas((i) => !i)}
+            className={`y-chip y-chip-expand ${catsOpen || !isDefaultCats ? 'is-active' : ''}`}
+            aria-expanded={catsOpen}
+            onClick={() => setCatsOpen((o) => !o)}
           >
-            Inkl. Ideen ({ideas.length})
+            <SlidersHorizontal size={13} strokeWidth={1.7} />
+            Rubriken: {categorySummary}
+            <ChevronDown
+              size={14}
+              strokeWidth={1.7}
+              style={{
+                transform: catsOpen ? 'rotate(180deg)' : 'none',
+                transition: 'transform 160ms ease',
+              }}
+            />
           </button>
         </div>
+
+        {catsOpen && (
+          <div className="y-dice-cat-drawer">
+            <div className="y-dice-cat-head">
+              <span className="y-tag-quiet">Rubriken im Würfel-Pool</span>
+              <div style={{ display: 'inline-flex', gap: 10 }}>
+                {!isDefaultCats && (
+                  <button
+                    type="button"
+                    className="y-text-link"
+                    onClick={() => setSelectedCats(new Set<YummyCategory>(['Hauptgericht']))}
+                  >
+                    Nur Hauptgericht
+                  </button>
+                )}
+                {selectedCats.size < availableCategories.length && (
+                  <button
+                    type="button"
+                    className="y-text-link"
+                    onClick={() => setSelectedCats(new Set(availableCategories))}
+                  >
+                    Alle wählen
+                  </button>
+                )}
+              </div>
+            </div>
+            <div className="y-chips" style={{ marginBottom: 0 }}>
+              {availableCategories.map((cat) => {
+                const active = selectedCats.has(cat);
+                return (
+                  <button
+                    key={cat}
+                    type="button"
+                    className={`y-chip ${active ? 'is-active' : ''}`}
+                    aria-pressed={active}
+                    onClick={() => toggleCategory(cat)}
+                  >
+                    {cat}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        )}
 
         {!current ? (
           <div style={{ padding: '20px 0', color: 'var(--muted)' }}>
