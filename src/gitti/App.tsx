@@ -129,55 +129,58 @@ export default function App() {
 
   const availableLetters = useMemo(() => new Set(azGroups.map(([l]) => l)), [azGroups]);
 
+  const appBar = (
+    <header className="gitti-appbar no-print">
+      <div className="gitti-appbar-inner">
+        <button
+          type="button"
+          className="gitti-brand-btn"
+          onClick={() => {
+            if (selectedRecipe) {
+              closeRecipe();
+            } else {
+              setQuery('');
+              setActiveTab('Alle');
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+          }}
+        >
+          <img
+            className="gitti-brand-icon"
+            src={resolveAsset('gitti/icons/icon.svg')}
+            alt=""
+            aria-hidden="true"
+          />
+          <span className="gitti-brand-word">Gittis Rezepte</span>
+        </button>
+
+        <span className="gitti-appbar-count">
+          {recipes.length} {recipes.length === 1 ? 'Rezept' : 'Rezepte'}
+        </span>
+      </div>
+    </header>
+  );
+
   if (selectedRecipe) {
     return (
-      <div className="gitti-shell gitti-fade" key={`gitti-${selectedRecipe.id}`}>
-        <GittiRecipeDetail
-          recipe={selectedRecipe}
-          isFavorite={favorites.has(selectedRecipe.id)}
-          onToggleFavorite={toggleFavorite}
-          onBack={closeRecipe}
-        />
-      </div>
+      <>
+        {appBar}
+        <div className="gitti-shell gitti-fade" key={`gitti-${selectedRecipe.id}`}>
+          <GittiRecipeDetail
+            recipe={selectedRecipe}
+            isFavorite={favorites.has(selectedRecipe.id)}
+            onToggleFavorite={toggleFavorite}
+            onBack={closeRecipe}
+          />
+        </div>
+      </>
     );
   }
 
   return (
-    <div className="gitti-shell gitti-fade" key="gitti-home">
-      <header className="gitti-header">
-        <div className="gitti-brand-row">
-          <svg
-            className="gitti-brand-mark"
-            width="28"
-            height="19"
-            viewBox="0 0 44 26"
-            fill="none"
-            aria-hidden="true"
-          >
-            <path
-              d="M22 22.5C17.5 19.8 10.5 19.6 4.5 21V6.5C10.5 5.2 17.5 5.5 22 8.8C26.5 5.5 33.5 5.2 39.5 6.5V21C33.5 19.6 26.5 19.8 22 22.5Z"
-              stroke="currentColor"
-              strokeWidth="2.1"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-            <path
-              d="M22 8.8V22.5"
-              stroke="currentColor"
-              strokeWidth="1.9"
-              strokeLinecap="round"
-            />
-            <path
-              d="M19.4 4.1C19.4 2.7 20.6 2 22 3.3C23.4 2 24.6 2.7 24.6 4.1C24.6 5.5 22 7 22 7C22 7 19.4 5.5 19.4 4.1Z"
-              fill="currentColor"
-            />
-          </svg>
-          <h1 className="gitti-brand">Gittis Rezepte</h1>
-        </div>
-        <div className="gitti-count">
-          {recipes.length} {recipes.length === 1 ? 'Rezept' : 'Rezepte'}
-        </div>
-      </header>
+    <>
+      {appBar}
+      <div className="gitti-shell gitti-fade" key="gitti-home">
 
       <div className="gitti-search-wrap">
         <Search className="gitti-search-icon" size={20} strokeWidth={1.6} aria-hidden="true" />
@@ -371,6 +374,7 @@ export default function App() {
           })}
         </main>
       )}
-    </div>
+      </div>
+    </>
   );
 }
