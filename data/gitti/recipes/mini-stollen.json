@@ -8,6 +8,8 @@
   "cookMinutes": 15,
   "servings": 20,
   "servingsLabel": "Stück",
+  "image": "/images/gitti/mini-stollen.jpg",
+  "aiGeneratedImage": true,
   "veggie": true,
   "sourceNote": "FürJedenTag 12/2022 · Geschenke aus der Küche (S. 114)",
   "originalImages": [

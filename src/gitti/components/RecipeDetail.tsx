@@ -114,11 +114,18 @@ export function GittiRecipeDetail({
 
       <header className={`gitti-detail-hero ${recipe.image ? '' : 'no-photo'}`}>
         {recipe.image && (
-          <img
-            className="gitti-detail-photo"
-            src={resolveAsset(recipe.image)}
-            alt={recipe.title}
-          />
+          <div className="gitti-detail-photo-wrap">
+            <img
+              className="gitti-detail-photo"
+              src={resolveAsset(recipe.image)}
+              alt={recipe.title}
+            />
+            {recipe.aiGeneratedImage && (
+              <span className="gitti-ai-badge no-print" title="KI-generiertes Symbolbild">
+                KI-Bild
+              </span>
+            )}
+          </div>
         )}
 
         <div>

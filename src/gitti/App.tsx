@@ -300,11 +300,18 @@ export default function App() {
                 >
                   <div className="gitti-card-media">
                     {recipe.image ? (
-                      <img
-                        src={resolveAsset(recipe.image)}
-                        alt={recipe.title}
-                        loading="lazy"
-                      />
+                      <>
+                        <img
+                          src={resolveAsset(recipe.image)}
+                          alt={recipe.title}
+                          loading="lazy"
+                        />
+                        {recipe.aiGeneratedImage && (
+                          <span className="gitti-ai-badge" title="KI-generiertes Symbolbild">
+                            KI-Bild
+                          </span>
+                        )}
+                      </>
                     ) : (
                       <div className="gitti-media-fallback">
                         <BookOpen size={28} strokeWidth={1.4} />
