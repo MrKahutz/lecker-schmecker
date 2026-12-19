@@ -22,11 +22,12 @@ const CATEGORIES: FilterTab[] = [
 const ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
 const FAV_STORAGE_KEY = 'gitti-favorites-v1';
 
-function loadFavorites(): Set<string> {
+function loadFavorites(validIds: Set<string>): Set<string> {
   try {
     const raw = localStorage.getItem(FAV_STORAGE_KEY);
     if (!raw) return new Set();
-    return new Set(JSON.parse(raw) as string[]);
+    const parsed = JSON.parse(raw) as string[];
+    return new Set(parsed.filter((id) => validIds.has(id)));
   } catch {
     return new Set();
   }
@@ -42,13 +43,14 @@ function normalizeLetter(title: string): string {
 
 export default function App() {
   const recipes = useMemo(() => loadGittiRecipes(), []);
+  const validIds = useMemo(() => new Set(recipes.map((r) => r.id)), [recipes]);
   const [activeTab, setActiveTab] = useState<FilterTab>('Alle');
   const [query, setQuery] = useState('');
   const [selectedId, setSelectedId] = useState<string | null>(() => {
     const hash = window.location.hash.replace(/^#\/?/, '');
     return hash || null;
   });
-  const [favorites, setFavorites] = useState<Set<string>>(() => loadFavorites());
+  const [favorites, setFavorites] = useState<Set<string>>(() => loadFavorites(validIds));
 
   useEffect(() => {
     try {
