@@ -1,36 +1,49 @@
 import { useMemo, useState } from 'react';
-import { Calendar, Check, Copy, Plus, Send, Trash2 } from 'lucide-react';
-import type { Recipe, SupermarketAisle } from '../../shared/types';
+import { Calendar, Check, Copy, Plus, Send, Trash2, UtensilsCrossed, Wine, X } from 'lucide-react';
+import type { Drink, Recipe, SupermarketAisle } from '../../shared/types';
 import {
   AISLE_ORDER,
   aggregateIngredients,
+  drinkToShoppingIngredients,
   formatAggregatedAmount,
 } from '../../shared/units';
-import type { CustomShoppingItem, PlannedMeal } from '../types';
+import type { CustomShoppingItem, DirectShoppingSource, PlannedMeal } from '../types';
 
 interface ShoppingListViewProps {
   plan: PlannedMeal[];
+  directSources: DirectShoppingSource[];
   allRecipes: Recipe[];
+  allDrinks: Drink[];
   checkedKeys: Set<string>;
   customItems: CustomShoppingItem[];
   onToggleKey: (key: string) => void;
   onAddCustom: (name: string) => void;
   onToggleCustom: (id: string) => void;
   onRemoveCustom: (id: string) => void;
+  onRemoveDirectSource: (entryId: string) => void;
+  onClearDirectSources: () => void;
   onClearChecked: () => void;
+  onGoToRecipes: () => void;
+  onGoToDrinks: () => void;
   onGoToPlanner: () => void;
 }
 
 export function ShoppingListView({
   plan,
+  directSources,
   allRecipes,
+  allDrinks,
   checkedKeys,
   customItems,
   onToggleKey,
   onAddCustom,
   onToggleCustom,
   onRemoveCustom,
+  onRemoveDirectSource,
+  onClearDirectSources,
   onClearChecked,
+  onGoToRecipes,
+  onGoToDrinks,
   onGoToPlanner,
 }: ShoppingListViewProps) {
   const [extraInput, setExtraInput] = useState('');
@@ -39,6 +52,11 @@ export function ShoppingListView({
   const recipeMap = useMemo(
     () => new Map(allRecipes.map((r) => [r.id, r])),
     [allRecipes]
+  );
+
+  const drinkMap = useMemo(
+    () => new Map(allDrinks.map((d) => [d.id, d])),
+    [allDrinks]
   );
 
   const aggregated = useMemo(() => {
@@ -52,8 +70,27 @@ export function ShoppingListView({
         raw.push({ ingredient: ing, factor, recipeTitle: recipe.title });
       }
     }
+    for (const src of directSources) {
+      if (src.kind === 'recipe') {
+        const recipe = recipeMap.get(src.itemId);
+        if (!recipe) continue;
+        const excluded = src.excludedIndices ? new Set(src.excludedIndices) : null;
+        recipe.ingredients.forEach((ing, idx) => {
+          if (excluded?.has(idx)) return;
+          raw.push({ ingredient: ing, factor: src.factor, recipeTitle: recipe.title });
+        });
+      } else {
+        const drink = drinkMap.get(src.itemId);
+        if (!drink) continue;
+        const ings = drinkToShoppingIngredients(drink, src.excludedIndices);
+        const factor = drink.category === 'Wein' ? 1 : src.factor;
+        for (const ing of ings) {
+          raw.push({ ingredient: ing, factor, recipeTitle: drink.title });
+        }
+      }
+    }
     return aggregateIngredients(raw);
-  }, [plan, recipeMap]);
+  }, [plan, directSources, recipeMap, drinkMap]);
 
   const groupedByAisle = useMemo(() => {
     const map = new Map<SupermarketAisle, typeof aggregated>();
@@ -112,16 +149,18 @@ export function ShoppingListView({
     aggregated.filter((i) => !checkedKeys.has(i.key)).length +
     customItems.filter((c) => !c.checked).length;
 
+  const sourceCount = plan.length + directSources.length;
+
   return (
     <section>
       <div className="y-page-head">
         <div>
           <p className="y-eyebrow">
-            {openCount} offen · {plan.length} {plan.length === 1 ? 'Gericht' : 'Gerichte'}
+            {openCount} offen · {sourceCount} {sourceCount === 1 ? 'Eintrag' : 'Einträge'}
           </p>
           <h1 className="y-page-title">Einkaufsliste</h1>
           <p className="y-page-sub">
-            Addierte Mengen, nach Supermarkt-Abteilung sortiert
+            Addierte Mengen aus Rezepten, Drinks und Wochenplan – nach Abteilung sortiert
           </p>
         </div>
 
@@ -157,12 +196,22 @@ export function ShoppingListView({
           {groupedByAisle.length === 0 && customItems.length === 0 ? (
             <div className="y-panel y-empty-panel">
               <p style={{ margin: '0 0 16px', color: 'var(--ink-secondary)' }}>
-                Noch keine Positionen – plane zuerst Gerichte im Wochenplaner
+                Noch keine Positionen – tippe bei Rezepten oder Drinks auf „Liste“ oder plane im Wochenplaner
               </p>
-              <button type="button" className="y-btn y-btn-primary" onClick={onGoToPlanner}>
-                <Calendar size={16} strokeWidth={1.6} />
-                Zum Wochenplaner
-              </button>
+              <div className="y-actions-row" style={{ justifyContent: 'center' }}>
+                <button type="button" className="y-btn y-btn-primary" onClick={onGoToRecipes}>
+                  <UtensilsCrossed size={16} strokeWidth={1.6} />
+                  Rezepte
+                </button>
+                <button type="button" className="y-btn" onClick={onGoToDrinks}>
+                  <Wine size={16} strokeWidth={1.6} />
+                  Drinks
+                </button>
+                <button type="button" className="y-btn y-btn-ghost" onClick={onGoToPlanner}>
+                  <Calendar size={16} strokeWidth={1.6} />
+                  Planer
+                </button>
+              </div>
             </div>
           ) : (
             <>
@@ -274,6 +323,71 @@ export function ShoppingListView({
               <Plus size={16} strokeWidth={1.6} />
             </button>
           </form>
+
+          {directSources.length > 0 && (
+            <div style={{ marginTop: 20, paddingTop: 16, borderTop: '1px solid var(--line)' }}>
+              <div
+                style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
+                  gap: 8,
+                  marginBottom: 8,
+                }}
+              >
+                <div style={{ fontSize: '0.82rem', fontWeight: 600, color: 'var(--ink-secondary)' }}>
+                  Direkt hinzugefügt ({directSources.length})
+                </div>
+                <button
+                  type="button"
+                  className="y-btn y-btn-sm y-btn-ghost"
+                  style={{ height: 26, padding: '0 8px', fontSize: '0.76rem' }}
+                  onClick={onClearDirectSources}
+                >
+                  Alle entfernen
+                </button>
+              </div>
+              <ul className="y-direct-list">
+                {directSources.map((src) => {
+                  const title =
+                    src.kind === 'recipe'
+                      ? recipeMap.get(src.itemId)?.title
+                      : drinkMap.get(src.itemId)?.title;
+                  if (!title) return null;
+                  return (
+                    <li key={src.entryId} className="y-direct-row">
+                      <span className="y-direct-label">
+                        {src.kind === 'drink' ? (
+                          <Wine size={13} strokeWidth={1.6} style={{ flexShrink: 0, color: 'var(--muted)' }} />
+                        ) : (
+                          <UtensilsCrossed
+                            size={13}
+                            strokeWidth={1.6}
+                            style={{ flexShrink: 0, color: 'var(--muted)' }}
+                          />
+                        )}
+                        <span>
+                          {title}
+                          {src.scaleLabel && (
+                            <span style={{ color: 'var(--muted)' }}> ({src.scaleLabel})</span>
+                          )}
+                        </span>
+                      </span>
+                      <button
+                        type="button"
+                        className="y-icon-btn y-icon-btn-ghost"
+                        style={{ width: 26, height: 26, flexShrink: 0 }}
+                        aria-label={`${title} von Einkaufsliste entfernen`}
+                        onClick={() => onRemoveDirectSource(src.entryId)}
+                      >
+                        <X size={13} strokeWidth={1.6} />
+                      </button>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          )}
 
           {plan.length > 0 && (
             <div style={{ marginTop: 20, paddingTop: 16, borderTop: '1px solid var(--line)' }}>

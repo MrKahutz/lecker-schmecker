@@ -1,4 +1,4 @@
-import type { BakingPanSpec, Ingredient, SupermarketAisle } from './types';
+import type { BakingPanSpec, Drink, Ingredient, SupermarketAisle } from './types';
 
 export const AISLE_ORDER: SupermarketAisle[] = [
   'Obst & Gemüse',
@@ -115,32 +115,151 @@ export function inferAisle(ingredient: Ingredient): SupermarketAisle {
   const n = ingredient.name.toLowerCase();
 
   if (
-    /(kartoffel|zwiebel|knoblauch|möhre|karotte|lauch|porree|sellerie|gurke|tomate|zitrone|limette|apfel|pfirsich|beeren|kirsch|blumenkohl|rotkohl|petersilie|dill|basilikum|koriander|schnittlauch|spinat|avocado|ingwer|paprika|salat|rucola|frühlingszwiebel|minze|rosmarin|thymian|chili)/.test(
+    /(wein|prosecco|champagner|sekt|gin|campari|vermouth|vermut|espresso|saft|nektar|brühe|fond|wasser|wodka|vodka|rum|tequila|whiskey|bourbon|cachaça|cachaca|pitú|pitu|malibu|passoã|passoa|lillet|likör|liqueur|licor|amaretto|baileys|southern comfort|pampelle|aperol|curaçao|curacao|sirup|grenadine|tonic|ginger beer|limonade|sprudel|kokoswasser|eiswürfel|crushed ice)/.test(
+      n
+    )
+  ) {
+    return 'Getränke & Sonstiges';
+  }
+  if (
+    /(kartoffel|zwiebel|knoblauch|möhre|karotte|lauch|porree|sellerie|gurke|tomate|zitrone|limette|apfel|äpfel|birne|orange|ananas|passionsfrucht|pfirsich|beeren|erdbeer|himbeer|blaubeer|kirsch|blumenkohl|rotkohl|weißkohl|brokkoli|kürbis|petersilie|dill|basilikum|koriander|schnittlauch|spinat|avocado|ingwer|paprika|salat|rucola|frühlingszwiebel|minze|rosmarin|thymian|chili|pak choi|champignon|pilze|spargel|kohlrabi|aubergine|zucchini|banane)/.test(
       n
     )
   ) {
     return 'Obst & Gemüse';
   }
   if (
-    /(butter|sahne|milch|schmand|joghurt|quark|ricotta|feta|burrata|parmesan|käse|ei|eier|eigelb|crème fraîche|mascarpone|mozzarella)/.test(
+    /(butter|sahne|milch|schmand|joghurt|skyr|quark|ricotta|feta|burrata|parmesan|käse|gouda|mozzarella|frischkäse|crème fraîche|mascarpone|\bei(er|gelb|weiß)?\b)/.test(
       n
     )
   ) {
     return 'Kühlregal & Milch';
   }
-  if (/(hackfleisch|rind|schwein|hähnchen|lachs|fisch|speck|wurst|würstchen|schinken|sardelle)/.test(n)) {
+  if (
+    /(hackfleisch|rind|schwein|hähnchen|hühnchen|lachs|fisch|speck|wurst|würstchen|schinken|sardelle|bündnerfleisch)/.test(
+      n
+    )
+  ) {
     return 'Fleisch & Fisch';
   }
-  if (/(mehl|zucker|backpulver|vanille|hefe|speisestärke|stärke|kakao|mandeln|nüsse|rosinen|puderzucker|zimt|nelke)/.test(n)) {
+  if (
+    /(mehl|zucker|kandis|backpulver|vanille|hefe|speisestärke|stärke|kakao|schokolade|kuvertüre|mandeln|nüsse|haselnuss|haselnüsse|macadamia|rosinen|puderzucker|zimt|nelke|sternanis|kokosraspel|spekulatius)/.test(
+      n
+    )
+  ) {
     return 'Backzutaten';
   }
-  if (/(öl|olivenöl|sesamöl|essig|salz|pfeffer|muskat|paprikapulver|kreuzkümmel|cumin|lorbeer|piment|sojasauce|miso|tahini|senf|honig|ahornsirup|kapern)/.test(n)) {
+  if (
+    /(öl|olivenöl|sesamöl|essig|salz|pfeffer|muskat|paprikapulver|curry|kreuzkümmel|cumin|lorbeer|piment|sojasauce|miso|tahini|senf|honig|ahornsirup|kapern)/.test(
+      n
+    )
+  ) {
     return 'Gewürze & Öle';
   }
-  if (/(wein|prosecco|gin|campari|vermouth|espresso|saft|brühe|fond|wasser)/.test(n)) {
-    return 'Getränke & Sonstiges';
-  }
   return 'Vorrat & Trockenes';
+}
+
+const FRACTION_GLYPHS: Record<string, number> = {
+  '⅛': 0.125,
+  '¼': 0.25,
+  '⅓': 1 / 3,
+  '½': 0.5,
+  '⅔': 2 / 3,
+  '¾': 0.75,
+};
+
+function parseLeadingNumber(raw: string): { value: number; rest: string } | null {
+  const s = raw.replace(/^ca\.?\s*/i, '').replace(/^je\s+/i, '').trim();
+  if (!s) return null;
+
+  // Range like "1–2 cl" or "8-10 cl": take upper value so you don't buy too little
+  const rangeMatch = s.match(/^(\d+(?:[.,]\d+)?)\s*[–-]\s*(\d+(?:[.,]\d+)?)\s*(.*)$/);
+  if (rangeMatch) {
+    const high = parseFloat(rangeMatch[2].replace(',', '.'));
+    return { value: high, rest: rangeMatch[3].trim() };
+  }
+
+  // Slash fraction like "1/2 Scheibe"
+  const slashMatch = s.match(/^(\d+)\s*\/\s*(\d+)\s*(.*)$/);
+  if (slashMatch) {
+    const num = parseFloat(slashMatch[1]);
+    const den = parseFloat(slashMatch[2]);
+    if (den > 0) return { value: num / den, rest: slashMatch[3].trim() };
+  }
+
+  // Unicode fraction like "⅛ Flasche"
+  const firstChar = s[0];
+  if (firstChar && FRACTION_GLYPHS[firstChar] !== undefined) {
+    return { value: FRACTION_GLYPHS[firstChar], rest: s.slice(1).trim() };
+  }
+
+  // Standard number like "5 cl", "120 ml", "1,5 EL"
+  const numMatch = s.match(/^(\d+(?:[.,]\d+)?)\s*(.*)$/);
+  if (numMatch) {
+    const val = parseFloat(numMatch[1].replace(',', '.'));
+    return { value: val, rest: numMatch[2].trim() };
+  }
+
+  return null;
+}
+
+/**
+ * Converts a Drink ingredient entry ({ name, amount? }) into a structured Ingredient
+ * compatible with aggregateIngredients (including cl → ml conversion).
+ */
+export function parseDrinkIngredient(item: { name: string; amount?: string }): Ingredient {
+  const rawAmt = item.amount?.trim();
+  if (!rawAmt) {
+    return { name: item.name };
+  }
+
+  const parsed = parseLeadingNumber(rawAmt);
+  if (!parsed) {
+    return { name: item.name, unit: rawAmt };
+  }
+
+  let amount = parsed.value;
+  let unit = parsed.rest.replace(/\(.*?\)/g, '').trim();
+
+  // Convert cl → ml so drink quantities aggregate cleanly with ml/l
+  if (unit.toLowerCase() === 'cl') {
+    amount = amount * 10;
+    unit = 'ml';
+  }
+
+  return {
+    name: item.name,
+    amount,
+    unit: unit || undefined,
+  };
+}
+
+/**
+ * Produces structured Ingredient items for a Drink (or a Wine bottle).
+ */
+export function drinkToShoppingIngredients(
+  drink: Drink,
+  excludedIndices?: number[]
+): Ingredient[] {
+  if (drink.category === 'Wein' || !drink.ingredients || drink.ingredients.length === 0) {
+    const label = drink.winery ? `${drink.title} (${drink.winery})` : drink.title;
+    return [
+      {
+        name: label,
+        amount: 1,
+        unit: 'Flasche',
+        aisle: 'Getränke & Sonstiges',
+      },
+    ];
+  }
+
+  const excluded = excludedIndices && excludedIndices.length > 0 ? new Set(excludedIndices) : null;
+  const out: Ingredient[] = [];
+  drink.ingredients.forEach((item, idx) => {
+    if (excluded?.has(idx)) return;
+    out.push(parseDrinkIngredient(item));
+  });
+  return out;
 }
 
 export interface AggregatedShoppingItem {
@@ -160,7 +279,9 @@ function normalizeUnit(unit?: string): string {
   if (u === 'g' || u === 'gramm') return 'g';
   if (u === 'kg') return 'kg';
   if (u === 'ml') return 'ml';
+  if (u === 'cl') return 'cl';
   if (u === 'l' || u === 'liter') return 'l';
+  if (u === 'flasche' || u === 'flaschen') return 'Flasche';
   if (u === 'prise' || u === 'prisen') return 'Prise';
   if (u === 'bund') return 'Bund';
   if (u === 'dose' || u === 'dosen') return 'Dose';
@@ -188,10 +309,13 @@ export function aggregateIngredients(
     let amount = ingredient.amount !== undefined ? ingredient.amount * factor : undefined;
     let unit = normalizeUnit(ingredient.unit);
 
-    // Convert kg → g and l → ml so they sum cleanly
+    // Convert kg → g, cl → ml, and l → ml so they sum cleanly
     if (amount !== undefined && unit === 'kg') {
       amount = amount * 1000;
       unit = 'g';
+    } else if (amount !== undefined && unit === 'cl') {
+      amount = amount * 10;
+      unit = 'ml';
     } else if (amount !== undefined && unit === 'l') {
       amount = amount * 1000;
       unit = 'ml';

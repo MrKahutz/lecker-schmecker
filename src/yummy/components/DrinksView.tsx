@@ -1,10 +1,19 @@
 import { useMemo, useState } from 'react';
-import { ExternalLink, Search, Star, Wine, X } from 'lucide-react';
+import { Check, ExternalLink, Minus, Plus, Search, ShoppingBag, Star, Wine, X } from 'lucide-react';
 import type { Drink, DrinkCategory } from '../../shared/types';
 import { resolveAsset } from '../../shared/pwa';
+import { formatAmount, parseDrinkIngredient, scaleAmount } from '../../shared/units';
 
 interface DrinksViewProps {
   drinks: Drink[];
+  shoppingDrinkIds: Set<string>;
+  onAddDrinkToShopping: (
+    drink: Drink,
+    glasses: number,
+    excludedIndices?: number[]
+  ) => void;
+  onRemoveDrinkFromShopping: (drinkId: string) => void;
+  onGoToShopping: () => void;
 }
 
 const DRINK_CATS: ('Alle' | DrinkCategory)[] = [
@@ -15,10 +24,44 @@ const DRINK_CATS: ('Alle' | DrinkCategory)[] = [
   'Wein',
 ];
 
-export function DrinksView({ drinks }: DrinksViewProps) {
+export function DrinksView({
+  drinks,
+  shoppingDrinkIds,
+  onAddDrinkToShopping,
+  onRemoveDrinkFromShopping,
+  onGoToShopping,
+}: DrinksViewProps) {
   const [cat, setCat] = useState<'Alle' | DrinkCategory>('Alle');
   const [query, setQuery] = useState('');
   const [selected, setSelected] = useState<Drink | null>(null);
+  const [glasses, setGlasses] = useState(1);
+  const [checkedIngs, setCheckedIngs] = useState<Set<number>>(() => new Set());
+
+  const isBatchDrink = (drink: Drink) =>
+    drink.title.toLowerCase().includes('likör') ||
+    (drink.tags ?? []).includes('Likör');
+
+  const formatDrinkScale = (drink: Drink, count: number) => {
+    if (isBatchDrink(drink)) {
+      return count === 1 ? '1 Rezept' : `${count}× Rezept`;
+    }
+    return `${count} ${count === 1 ? 'Glas' : 'Gläser'}`;
+  };
+
+  const openDrink = (drink: Drink) => {
+    setSelected(drink);
+    setGlasses(1);
+    setCheckedIngs(new Set());
+  };
+
+  const toggleDrinkIng = (idx: number) => {
+    setCheckedIngs((prev) => {
+      const next = new Set(prev);
+      if (next.has(idx)) next.delete(idx);
+      else next.add(idx);
+      return next;
+    });
+  };
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -94,7 +137,7 @@ export function DrinksView({ drinks }: DrinksViewProps) {
             <div className="y-grid">
               {mixedDrinks.map((drink) => (
                 <article key={drink.id} className="y-card">
-                  <div className="y-card-media" onClick={() => setSelected(drink)}>
+                  <div className="y-card-media" onClick={() => openDrink(drink)}>
                     {drink.image ? (
                       <img src={resolveAsset(drink.image)} alt={drink.title} loading="lazy" />
                     ) : (
@@ -123,7 +166,7 @@ export function DrinksView({ drinks }: DrinksViewProps) {
                     <button
                       type="button"
                       className="y-card-title-btn"
-                      onClick={() => setSelected(drink)}
+                      onClick={() => openDrink(drink)}
                     >
                       <h2 className="y-card-title">{drink.title}</h2>
                     </button>
@@ -132,15 +175,35 @@ export function DrinksView({ drinks }: DrinksViewProps) {
 
                     <div className="y-card-foot">
                       <span className="y-tag-quiet">
-                        {(drink.tasteProfile ?? []).slice(0, 3).join(' · ')}
+                        {(drink.tasteProfile ?? []).slice(0, 2).join(' · ')}
                       </span>
-                      <button
-                        type="button"
-                        className="y-btn y-btn-sm"
-                        onClick={() => setSelected(drink)}
-                      >
-                        Details
-                      </button>
+                      <div className="y-card-actions">
+                        <button
+                          type="button"
+                          className={`y-btn y-btn-sm ${shoppingDrinkIds.has(drink.id) ? 'y-btn-confirm' : ''}`}
+                          onClick={() => {
+                            if (shoppingDrinkIds.has(drink.id)) {
+                              onRemoveDrinkFromShopping(drink.id);
+                            } else {
+                              onAddDrinkToShopping(drink, 1);
+                            }
+                          }}
+                        >
+                          {shoppingDrinkIds.has(drink.id) ? (
+                            <Check size={14} strokeWidth={2} />
+                          ) : (
+                            <ShoppingBag size={14} strokeWidth={1.6} />
+                          )}
+                          {shoppingDrinkIds.has(drink.id) ? 'Auf Liste' : 'Liste'}
+                        </button>
+                        <button
+                          type="button"
+                          className="y-btn y-btn-sm y-btn-ghost"
+                          onClick={() => openDrink(drink)}
+                        >
+                          Details
+                        </button>
+                      </div>
                     </div>
                   </div>
                 </article>
@@ -156,18 +219,44 @@ export function DrinksView({ drinks }: DrinksViewProps) {
                     Weißwein <span className="y-count-quiet">{winesByType.white.length}</span>
                   </h2>
                   <div className="y-wine-list">
-                    {winesByType.white.map((w) => (
-                      <div key={w.id} className="y-wine-card">
-                        <div style={{ display: 'flex', gap: 10, minWidth: 0 }}>
-                          <span className="y-wine-dot is-white" aria-hidden="true" />
-                          <div style={{ minWidth: 0 }}>
-                            <div className="y-wine-name">{w.title}</div>
-                            {w.tastingNotes && <div className="y-wine-note">{w.tastingNotes}</div>}
+                    {winesByType.white.map((w) => {
+                      const inList = shoppingDrinkIds.has(w.id);
+                      return (
+                        <div key={w.id} className="y-wine-card">
+                          <div style={{ display: 'flex', gap: 10, minWidth: 0 }}>
+                            <span className="y-wine-dot is-white" aria-hidden="true" />
+                            <div style={{ minWidth: 0 }}>
+                              <div className="y-wine-name">{w.title}</div>
+                              {w.tastingNotes && <div className="y-wine-note">{w.tastingNotes}</div>}
+                            </div>
+                          </div>
+                          <div className="y-wine-right">
+                            {w.winery && <span className="y-wine-winery">{w.winery}</span>}
+                            <button
+                              type="button"
+                              className={`y-icon-btn ${inList ? 'y-btn-confirm' : ''}`}
+                              style={{ width: 34, height: 34 }}
+                              aria-label={
+                                inList
+                                  ? `${w.title} von Einkaufsliste entfernen`
+                                  : `${w.title} auf Einkaufsliste`
+                              }
+                              title={inList ? 'Auf der Einkaufsliste' : 'Flasche auf Einkaufsliste'}
+                              onClick={() => {
+                                if (inList) onRemoveDrinkFromShopping(w.id);
+                                else onAddDrinkToShopping(w, 1);
+                              }}
+                            >
+                              {inList ? (
+                                <Check size={15} strokeWidth={2} />
+                              ) : (
+                                <ShoppingBag size={15} strokeWidth={1.6} />
+                              )}
+                            </button>
                           </div>
                         </div>
-                        {w.winery && <span className="y-wine-winery">{w.winery}</span>}
-                      </div>
-                    ))}
+                      );
+                    })}
                   </div>
                 </div>
               )}
@@ -178,18 +267,44 @@ export function DrinksView({ drinks }: DrinksViewProps) {
                     Rotwein <span className="y-count-quiet">{winesByType.red.length}</span>
                   </h2>
                   <div className="y-wine-list">
-                    {winesByType.red.map((w) => (
-                      <div key={w.id} className="y-wine-card">
-                        <div style={{ display: 'flex', gap: 10, minWidth: 0 }}>
-                          <span className="y-wine-dot is-red" aria-hidden="true" />
-                          <div style={{ minWidth: 0 }}>
-                            <div className="y-wine-name">{w.title}</div>
-                            {w.tastingNotes && <div className="y-wine-note">{w.tastingNotes}</div>}
+                    {winesByType.red.map((w) => {
+                      const inList = shoppingDrinkIds.has(w.id);
+                      return (
+                        <div key={w.id} className="y-wine-card">
+                          <div style={{ display: 'flex', gap: 10, minWidth: 0 }}>
+                            <span className="y-wine-dot is-red" aria-hidden="true" />
+                            <div style={{ minWidth: 0 }}>
+                              <div className="y-wine-name">{w.title}</div>
+                              {w.tastingNotes && <div className="y-wine-note">{w.tastingNotes}</div>}
+                            </div>
+                          </div>
+                          <div className="y-wine-right">
+                            {w.winery && <span className="y-wine-winery">{w.winery}</span>}
+                            <button
+                              type="button"
+                              className={`y-icon-btn ${inList ? 'y-btn-confirm' : ''}`}
+                              style={{ width: 34, height: 34 }}
+                              aria-label={
+                                inList
+                                  ? `${w.title} von Einkaufsliste entfernen`
+                                  : `${w.title} auf Einkaufsliste`
+                              }
+                              title={inList ? 'Auf der Einkaufsliste' : 'Flasche auf Einkaufsliste'}
+                              onClick={() => {
+                                if (inList) onRemoveDrinkFromShopping(w.id);
+                                else onAddDrinkToShopping(w, 1);
+                              }}
+                            >
+                              {inList ? (
+                                <Check size={15} strokeWidth={2} />
+                              ) : (
+                                <ShoppingBag size={15} strokeWidth={1.6} />
+                              )}
+                            </button>
                           </div>
                         </div>
-                        {w.winery && <span className="y-wine-winery">{w.winery}</span>}
-                      </div>
-                    ))}
+                      );
+                    })}
                   </div>
                 </div>
               )}
@@ -299,23 +414,118 @@ export function DrinksView({ drinks }: DrinksViewProps) {
 
             {selected.ingredients && selected.ingredients.length > 0 && (
               <div style={{ marginTop: 16 }}>
-                <h3 style={{ margin: '0 0 8px', fontSize: '0.94rem' }}>Zutaten</h3>
-                <ul className="y-ing-list">
-                  {selected.ingredients.map((i, idx) => (
-                    <li
-                      key={idx}
-                      className="y-ing-row"
-                      style={{
-                        padding: '8px 0',
-                        display: 'flex',
-                        justifyContent: 'space-between',
-                        gap: 12,
+                <div className="y-panel-head" style={{ marginBottom: 10 }}>
+                  <h3 style={{ margin: 0, fontSize: '0.94rem' }}>Zutaten</h3>
+                  <div className="y-stepper-btns">
+                    <button
+                      type="button"
+                      className="y-icon-btn"
+                      style={{ width: 32, height: 32 }}
+                      aria-label="Weniger Gläser"
+                      disabled={glasses <= 1}
+                      onClick={() => setGlasses((g) => Math.max(1, g - 1))}
+                    >
+                      <Minus size={14} strokeWidth={1.6} />
+                    </button>
+                    <span className="y-mono" style={{ minWidth: 74, textAlign: 'center', fontSize: '0.84rem' }}>
+                      {formatDrinkScale(selected, glasses)}
+                    </span>
+                    <button
+                      type="button"
+                      className="y-icon-btn"
+                      style={{ width: 32, height: 32 }}
+                      aria-label="Mehr Gläser"
+                      disabled={glasses >= 24}
+                      onClick={() => setGlasses((g) => Math.min(24, g + 1))}
+                    >
+                      <Plus size={14} strokeWidth={1.6} />
+                    </button>
+                  </div>
+                </div>
+
+                <div className="y-shop-cta" style={{ marginBottom: 12 }}>
+                  {shoppingDrinkIds.has(selected.id) ? (
+                    <div className="y-shop-cta-active">
+                      <button
+                        type="button"
+                        className="y-btn y-btn-confirm"
+                        style={{ flex: 1 }}
+                        onClick={() => {
+                          setSelected(null);
+                          onGoToShopping();
+                        }}
+                      >
+                        <Check size={16} strokeWidth={2} />
+                        Auf der Einkaufsliste · Ansehen
+                      </button>
+                      <button
+                        type="button"
+                        className="y-icon-btn"
+                        aria-label="Von Einkaufsliste entfernen"
+                        title="Von Einkaufsliste entfernen"
+                        onClick={() => onRemoveDrinkFromShopping(selected.id)}
+                      >
+                        <X size={16} strokeWidth={1.6} />
+                      </button>
+                    </div>
+                  ) : (
+                    <button
+                      type="button"
+                      className="y-btn y-btn-primary y-shop-cta-btn"
+                      onClick={() => {
+                        const hasPartial =
+                          checkedIngs.size > 0 && checkedIngs.size < selected.ingredients!.length;
+                        onAddDrinkToShopping(
+                          selected,
+                          glasses,
+                          hasPartial ? Array.from(checkedIngs) : undefined
+                        );
                       }}
                     >
-                      <span>{i.name}</span>
-                      {i.amount && <span className="y-mono">{i.amount}</span>}
-                    </li>
-                  ))}
+                      <ShoppingBag size={16} strokeWidth={1.6} />
+                      {checkedIngs.size > 0 && checkedIngs.size < selected.ingredients.length
+                        ? `Fehlende auf Einkaufsliste (${selected.ingredients.length - checkedIngs.size})`
+                        : 'Zutaten auf Einkaufsliste'}
+                    </button>
+                  )}
+                  {checkedIngs.size > 0 &&
+                    checkedIngs.size < selected.ingredients.length &&
+                    !shoppingDrinkIds.has(selected.id) && (
+                      <p className="y-shop-cta-hint">
+                        Abgehakte Zutaten werden übersprungen
+                      </p>
+                    )}
+                </div>
+
+                <ul className="y-ing-list">
+                  {selected.ingredients.map((i, idx) => {
+                    const isChecked = checkedIngs.has(idx);
+                    const parsed = parseDrinkIngredient(i);
+                    const scaled = scaleAmount(parsed.amount, glasses);
+                    const displayAmt =
+                      scaled !== undefined
+                        ? [formatAmount(scaled, parsed.unit), parsed.unit]
+                            .filter(Boolean)
+                            .join(' ')
+                        : i.amount ?? '';
+                    return (
+                      <li key={idx} className="y-ing-row">
+                        <button
+                          type="button"
+                          className={`y-ing-btn ${isChecked ? 'is-checked' : ''}`}
+                          onClick={() => toggleDrinkIng(idx)}
+                        >
+                          <span className="y-check">
+                            {isChecked && <Check size={12} strokeWidth={2.4} />}
+                          </span>
+                          <span className="y-ing-label" style={{ flex: 1 }}>
+                            {displayAmt && <span className="y-ing-amt">{displayAmt}</span>}
+                            {i.name}
+                          </span>
+                        </button>
+                      </li>
+                    );
+                  })}
                 </ul>
               </div>
             )}

@@ -18,8 +18,8 @@ import {
 import { loadDrinks, loadGittiRecipes, loadYummyRecipes } from '../shared/data';
 import { resolveAsset } from '../shared/pwa';
 import { playTimerChime } from '../shared/timers';
-import type { Recipe, YummyCategory } from '../shared/types';
-import { aggregateIngredients } from '../shared/units';
+import type { Drink, Recipe, YummyCategory } from '../shared/types';
+import { aggregateIngredients, drinkToShoppingIngredients } from '../shared/units';
 import { DrinksView } from './components/DrinksView';
 import { PantryFinder } from './components/PantryFinder';
 import { PlannerView } from './components/PlannerView';
@@ -30,6 +30,7 @@ import { TimerDock } from './components/TimerDock';
 import {
   WEEK_DAYS,
   type CustomShoppingItem,
+  type DirectShoppingSource,
   type LiveTimer,
   type PlannedMeal,
   type WeekDay,
@@ -40,6 +41,7 @@ type ModePref = 'light' | 'dark' | 'system';
 
 const MODE_KEY = 'yummy-mode-pref-v2';
 const PLAN_KEY = 'yummy-week-plan-v2';
+const SHOP_SOURCES_KEY = 'yummy-shop-sources-v1';
 const SHOP_CHECKED_KEY = 'yummy-shop-checked-v2';
 const SHOP_CUSTOM_KEY = 'yummy-shop-custom-v2';
 
@@ -106,6 +108,24 @@ function loadInitialCustom(): CustomShoppingItem[] {
   return [];
 }
 
+function loadInitialDirectSources(
+  validRecipeIds: Set<string>,
+  validDrinkIds: Set<string>
+): DirectShoppingSource[] {
+  try {
+    const raw = localStorage.getItem(SHOP_SOURCES_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw) as DirectShoppingSource[];
+      return parsed.filter((s) =>
+        s.kind === 'recipe' ? validRecipeIds.has(s.itemId) : validDrinkIds.has(s.itemId)
+      );
+    }
+  } catch {
+    // ignore
+  }
+  return [];
+}
+
 export default function App() {
   const yummyRecipes = useMemo(() => loadYummyRecipes(), []);
   const gittiRecipes = useMemo(() => loadGittiRecipes(), []);
@@ -115,6 +135,7 @@ export default function App() {
   );
   const validRecipeIds = useMemo(() => new Set(allRecipes.map((r) => r.id)), [allRecipes]);
   const drinks = useMemo(() => loadDrinks(), []);
+  const validDrinkIds = useMemo(() => new Set(drinks.map((d) => d.id)), [drinks]);
 
   const [modePref, setModePref] = useState<ModePref>(() => readModePref());
   const [systemMode, setSystemMode] = useState<'light' | 'dark'>(() => getSystemMode());
@@ -134,6 +155,9 @@ export default function App() {
   const [diceOpen, setDiceOpen] = useState(false);
 
   const [plan, setPlan] = useState<PlannedMeal[]>(() => loadInitialPlan(validRecipeIds));
+  const [directShop, setDirectShop] = useState<DirectShoppingSource[]>(() =>
+    loadInitialDirectSources(validRecipeIds, validDrinkIds)
+  );
   const [checkedShop, setCheckedShop] = useState<Set<string>>(() => loadInitialChecked());
   const [customShop, setCustomShop] = useState<CustomShoppingItem[]>(() => loadInitialCustom());
   const [timers, setTimers] = useState<LiveTimer[]>([]);
@@ -186,6 +210,14 @@ export default function App() {
       // ignore
     }
   }, [customShop]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(SHOP_SOURCES_KEY, JSON.stringify(directShop));
+    } catch {
+      // ignore
+    }
+  }, [directShop]);
 
   useEffect(() => {
     const onHash = () => {
@@ -282,6 +314,88 @@ export default function App() {
     setCheckedShop(new Set());
   };
 
+  const addRecipeToShopping = (
+    recipe: Recipe,
+    factor = 1,
+    scaleLabel?: string,
+    excludedIndices?: number[]
+  ) => {
+    setDirectShop((prev) => {
+      const rest = prev.filter((s) => !(s.kind === 'recipe' && s.itemId === recipe.id));
+      return [
+        ...rest,
+        {
+          entryId: `r-${recipe.id}-${Date.now()}`,
+          kind: 'recipe',
+          itemId: recipe.id,
+          factor,
+          scaleLabel:
+            scaleLabel ??
+            `${Math.max(1, Math.round(recipe.servings * factor))} ${recipe.servingsLabel ?? 'Port'}`,
+          excludedIndices:
+            excludedIndices && excludedIndices.length > 0 ? excludedIndices : undefined,
+        },
+      ];
+    });
+  };
+
+  const removeRecipeFromShopping = (recipeId: string) => {
+    setDirectShop((prev) => prev.filter((s) => !(s.kind === 'recipe' && s.itemId === recipeId)));
+  };
+
+  const toggleRecipeShopping = (recipe: Recipe) => {
+    const exists = directShop.some((s) => s.kind === 'recipe' && s.itemId === recipe.id);
+    if (exists) removeRecipeFromShopping(recipe.id);
+    else addRecipeToShopping(recipe, 1);
+  };
+
+  const addDrinkToShopping = (
+    drink: Drink,
+    glasses = 1,
+    excludedIndices?: number[]
+  ) => {
+    setDirectShop((prev) => {
+      const rest = prev.filter((s) => !(s.kind === 'drink' && s.itemId === drink.id));
+      const isBatch =
+        drink.title.toLowerCase().includes('likör') ||
+        (drink.tags ?? []).includes('Likör');
+      const scaleLabel =
+        drink.category === 'Wein'
+          ? '1 Flasche'
+          : isBatch
+            ? glasses === 1
+              ? '1 Rezept'
+              : `${glasses}× Rezept`
+            : `${glasses} ${glasses === 1 ? 'Glas' : 'Gläser'}`;
+      return [
+        ...rest,
+        {
+          entryId: `d-${drink.id}-${Date.now()}`,
+          kind: 'drink',
+          itemId: drink.id,
+          factor: drink.category === 'Wein' ? 1 : glasses,
+          scaleLabel,
+          excludedIndices:
+            excludedIndices && excludedIndices.length > 0 ? excludedIndices : undefined,
+        },
+      ];
+    });
+  };
+
+  const removeDrinkFromShopping = (drinkId: string) => {
+    setDirectShop((prev) => prev.filter((s) => !(s.kind === 'drink' && s.itemId === drinkId)));
+  };
+
+  const shoppingRecipeIds = useMemo(
+    () => new Set(directShop.filter((s) => s.kind === 'recipe').map((s) => s.itemId)),
+    [directShop]
+  );
+
+  const shoppingDrinkIds = useMemo(
+    () => new Set(directShop.filter((s) => s.kind === 'drink').map((s) => s.itemId)),
+    [directShop]
+  );
+
   const selectedRecipe = useMemo(
     () => allRecipes.find((r) => r.id === selectedRecipeId) ?? null,
     [allRecipes, selectedRecipeId]
@@ -289,6 +403,7 @@ export default function App() {
 
   const openShoppingCount = useMemo(() => {
     const recipeMap = new Map(allRecipes.map((r) => [r.id, r]));
+    const drinkMap = new Map(drinks.map((d) => [d.id, d]));
     const raw: { ingredient: Recipe['ingredients'][number]; factor: number; recipeTitle: string }[] =
       [];
     for (const p of plan) {
@@ -298,12 +413,31 @@ export default function App() {
         raw.push({ ingredient: ing, factor: p.servings / r.servings, recipeTitle: r.title });
       }
     }
+    for (const src of directShop) {
+      if (src.kind === 'recipe') {
+        const r = recipeMap.get(src.itemId);
+        if (!r) continue;
+        const excluded = src.excludedIndices ? new Set(src.excludedIndices) : null;
+        r.ingredients.forEach((ing, idx) => {
+          if (excluded?.has(idx)) return;
+          raw.push({ ingredient: ing, factor: src.factor, recipeTitle: r.title });
+        });
+      } else {
+        const d = drinkMap.get(src.itemId);
+        if (!d) continue;
+        const ings = drinkToShoppingIngredients(d, src.excludedIndices);
+        const factor = d.category === 'Wein' ? 1 : src.factor;
+        for (const ing of ings) {
+          raw.push({ ingredient: ing, factor, recipeTitle: d.title });
+        }
+      }
+    }
     const agg = aggregateIngredients(raw);
     return (
       agg.filter((i) => !checkedShop.has(i.key)).length +
       customShop.filter((c) => !c.checked).length
     );
-  }, [allRecipes, plan, checkedShop, customShop]);
+  }, [allRecipes, drinks, plan, directShop, checkedShop, customShop]);
 
   const availableFilters = useMemo(() => {
     const presentCats = new Set(yummyRecipes.map((r) => r.category));
@@ -430,18 +564,34 @@ export default function App() {
                   {recipe.servings} {recipe.servingsLabel ?? 'Port'}
                   {recipe.bakingPan ? ' · Backform' : ''}
                 </span>
-                <button
-                  type="button"
-                  className={`y-btn y-btn-sm ${justAdded ? 'y-btn-confirm' : ''}`}
-                  onClick={() => quickAddToNextFreeDay(recipe)}
-                >
-                  {justAdded ? (
-                    <Check size={14} strokeWidth={2} />
-                  ) : (
-                    <CalendarPlus size={14} strokeWidth={1.6} />
-                  )}
-                  {justAdded ? 'Eingeplant' : 'Planen'}
-                </button>
+                <div className="y-card-actions">
+                  <button
+                    type="button"
+                    className={`y-btn y-btn-sm ${shoppingRecipeIds.has(recipe.id) ? 'y-btn-confirm' : ''}`}
+                    onClick={() => toggleRecipeShopping(recipe)}
+                  >
+                    {shoppingRecipeIds.has(recipe.id) ? (
+                      <Check size={14} strokeWidth={2} />
+                    ) : (
+                      <ShoppingBag size={14} strokeWidth={1.6} />
+                    )}
+                    {shoppingRecipeIds.has(recipe.id) ? 'Auf Liste' : 'Liste'}
+                  </button>
+                  <button
+                    type="button"
+                    className={`y-icon-btn ${justAdded ? 'y-btn-confirm' : ''}`}
+                    style={{ width: 32, height: 32 }}
+                    aria-label={justAdded ? 'Im Wochenplan' : `${recipe.title} in Wochenplan`}
+                    title={justAdded ? 'Eingeplant' : 'In Wochenplan'}
+                    onClick={() => quickAddToNextFreeDay(recipe)}
+                  >
+                    {justAdded ? (
+                      <Check size={14} strokeWidth={2} />
+                    ) : (
+                      <CalendarPlus size={14} strokeWidth={1.6} />
+                    )}
+                  </button>
+                </div>
               </div>
             </div>
           </article>
@@ -549,9 +699,18 @@ export default function App() {
           <div className="y-view-fade" key={`recipe-${selectedRecipe.id}`}>
             <YummyRecipeDetail
               recipe={selectedRecipe}
+              inShoppingList={shoppingRecipeIds.has(selectedRecipe.id)}
               onBack={closeRecipe}
               onStartTimer={startTimer}
               onAddToPlan={addToPlan}
+              onAddToShopping={(factor, scaleLabel, excludedIndices) =>
+                addRecipeToShopping(selectedRecipe, factor, scaleLabel, excludedIndices)
+              }
+              onRemoveFromShopping={() => removeRecipeFromShopping(selectedRecipe.id)}
+              onGoToShopping={() => {
+                closeRecipe();
+                setTab('einkauf');
+              }}
             />
           </div>
         ) : tab === 'rezepte' ? (
@@ -653,7 +812,9 @@ export default function App() {
           <div className="y-view-fade" key="tab-einkauf">
             <ShoppingListView
               plan={plan}
+              directSources={directShop}
               allRecipes={allRecipes}
+              allDrinks={drinks}
               checkedKeys={checkedShop}
               customItems={customShop}
               onToggleKey={(key) =>
@@ -678,16 +839,28 @@ export default function App() {
               onRemoveCustom={(id) =>
                 setCustomShop((prev) => prev.filter((c) => c.id !== id))
               }
+              onRemoveDirectSource={(entryId) =>
+                setDirectShop((prev) => prev.filter((s) => s.entryId !== entryId))
+              }
+              onClearDirectSources={() => setDirectShop([])}
               onClearChecked={() => {
                 setCheckedShop(new Set());
                 setCustomShop((prev) => prev.map((c) => ({ ...c, checked: false })));
               }}
+              onGoToRecipes={() => setTab('rezepte')}
+              onGoToDrinks={() => setTab('drinks')}
               onGoToPlanner={() => setTab('planer')}
             />
           </div>
         ) : tab === 'drinks' ? (
           <div className="y-view-fade" key="tab-drinks">
-            <DrinksView drinks={drinks} />
+            <DrinksView
+              drinks={drinks}
+              shoppingDrinkIds={shoppingDrinkIds}
+              onAddDrinkToShopping={addDrinkToShopping}
+              onRemoveDrinkFromShopping={removeDrinkFromShopping}
+              onGoToShopping={() => setTab('einkauf')}
+            />
           </div>
         ) : (
           <section className="y-view-fade" key="tab-gitti">
@@ -800,8 +973,10 @@ export default function App() {
         <RandomDice
           yummyRecipes={yummyRecipes}
           gittiRecipes={gittiRecipes}
+          shoppingRecipeIds={shoppingRecipeIds}
           onOpenRecipe={openRecipe}
           onAddToPlan={addToPlan}
+          onToggleRecipeShopping={toggleRecipeShopping}
           onClose={() => setDiceOpen(false)}
         />
       )}

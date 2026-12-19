@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { CalendarPlus, Check, Clock, Dices, ExternalLink, X } from 'lucide-react';
+import { CalendarPlus, Check, Clock, Dices, ExternalLink, ShoppingBag, X } from 'lucide-react';
 import type { Recipe } from '../../shared/types';
 import { resolveAsset } from '../../shared/pwa';
 import type { WeekDay } from '../types';
@@ -7,16 +7,20 @@ import type { WeekDay } from '../types';
 interface RandomDiceProps {
   yummyRecipes: Recipe[];
   gittiRecipes: Recipe[];
+  shoppingRecipeIds: Set<string>;
   onOpenRecipe: (id: string) => void;
   onAddToPlan: (day: WeekDay, recipeId: string, servings: number) => void;
+  onToggleRecipeShopping: (recipe: Recipe) => void;
   onClose: () => void;
 }
 
 export function RandomDice({
   yummyRecipes,
   gittiRecipes,
+  shoppingRecipeIds,
   onOpenRecipe,
   onAddToPlan,
+  onToggleRecipeShopping,
   onClose,
 }: RandomDiceProps) {
   const [maxMinutes, setMaxMinutes] = useState<number | null>(null);
@@ -152,6 +156,18 @@ export function RandomDice({
                 <button type="button" className="y-btn y-btn-primary" onClick={roll}>
                   <Dices size={16} strokeWidth={1.6} />
                   Neu würfeln ({pool.length})
+                </button>
+                <button
+                  type="button"
+                  className={`y-btn ${shoppingRecipeIds.has(current.id) ? 'y-btn-confirm' : ''}`}
+                  onClick={() => onToggleRecipeShopping(current)}
+                >
+                  {shoppingRecipeIds.has(current.id) ? (
+                    <Check size={16} strokeWidth={2} />
+                  ) : (
+                    <ShoppingBag size={16} strokeWidth={1.6} />
+                  )}
+                  {shoppingRecipeIds.has(current.id) ? 'Auf Liste' : 'Einkaufsliste'}
                 </button>
                 <button
                   type="button"

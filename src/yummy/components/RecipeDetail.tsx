@@ -9,9 +9,11 @@ import {
   Minus,
   Plus,
   Scale,
+  ShoppingBag,
   Timer,
   Users,
   UtensilsCrossed,
+  X,
 } from 'lucide-react';
 import type { Ingredient, Recipe } from '../../shared/types';
 import { resolveAsset } from '../../shared/pwa';
@@ -28,16 +30,24 @@ import { YummyCookMode } from './CookMode';
 
 interface RecipeDetailProps {
   recipe: Recipe;
+  inShoppingList: boolean;
   onBack: () => void;
   onStartTimer: (seconds: number, label: string, recipeTitle: string) => void;
   onAddToPlan: (day: WeekDay, recipeId: string, servings: number) => void;
+  onAddToShopping: (factor: number, scaleLabel: string, excludedIndices?: number[]) => void;
+  onRemoveFromShopping: () => void;
+  onGoToShopping: () => void;
 }
 
 export function YummyRecipeDetail({
   recipe,
+  inShoppingList,
   onBack,
   onStartTimer,
   onAddToPlan,
+  onAddToShopping,
+  onRemoveFromShopping,
+  onGoToShopping,
 }: RecipeDetailProps) {
   const [mode, setMode] = useState<'portions' | 'pan'>('portions');
   const [servings, setServings] = useState(recipe.servings);
@@ -307,6 +317,55 @@ export function YummyRecipeDetail({
                   ))}
                 </div>
               </>
+            )}
+          </div>
+
+          <div className="y-shop-cta">
+            {inShoppingList ? (
+              <div className="y-shop-cta-active">
+                <button
+                  type="button"
+                  className="y-btn y-btn-confirm"
+                  style={{ flex: 1 }}
+                  onClick={onGoToShopping}
+                >
+                  <Check size={16} strokeWidth={2} />
+                  Auf der Einkaufsliste · Ansehen
+                </button>
+                <button
+                  type="button"
+                  className="y-icon-btn"
+                  aria-label="Von Einkaufsliste entfernen"
+                  title="Von Einkaufsliste entfernen"
+                  onClick={onRemoveFromShopping}
+                >
+                  <X size={16} strokeWidth={1.6} />
+                </button>
+              </div>
+            ) : (
+              <button
+                type="button"
+                className="y-btn y-btn-primary y-shop-cta-btn"
+                onClick={() => {
+                  const hasPartialChecks =
+                    checked.size > 0 && checked.size < recipe.ingredients.length;
+                  onAddToShopping(
+                    factor,
+                    scaleSummary,
+                    hasPartialChecks ? Array.from(checked) : undefined
+                  );
+                }}
+              >
+                <ShoppingBag size={16} strokeWidth={1.6} />
+                {checked.size > 0 && checked.size < recipe.ingredients.length
+                  ? `Fehlende auf Einkaufsliste (${recipe.ingredients.length - checked.size})`
+                  : 'Zutaten auf Einkaufsliste'}
+              </button>
+            )}
+            {checked.size > 0 && checked.size < recipe.ingredients.length && !inShoppingList && (
+              <p className="y-shop-cta-hint">
+                Abgehakte Zutaten werden übersprungen
+              </p>
             )}
           </div>
 

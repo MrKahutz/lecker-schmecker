@@ -34,3 +34,15 @@ export interface CustomShoppingItem {
   name: string;
   checked: boolean;
 }
+
+export interface DirectShoppingSource {
+  entryId: string;
+  kind: 'recipe' | 'drink';
+  itemId: string;
+  /** Portion multiplier for recipes (servings / baseServings or pan factor) or glass count for drinks */
+  factor: number;
+  /** Human-readable scale note, e.g. "4 Portionen", "2 Gläser", "1 Flasche" */
+  scaleLabel?: string;
+  /** Optional 0-based ingredient indices already at home and excluded from shopping */
+  excludedIndices?: number[];
+}

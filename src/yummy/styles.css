@@ -1918,3 +1918,64 @@ img {
   color: var(--muted);
   white-space: nowrap;
 }
+
+.y-wine-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.y-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.y-shop-cta {
+  margin-bottom: 14px;
+}
+
+.y-shop-cta-btn {
+  width: 100%;
+  justify-content: center;
+}
+
+.y-shop-cta-active {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.y-shop-cta-hint {
+  margin: 6px 0 0;
+  font-size: 0.78rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+.y-direct-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.y-direct-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.84rem;
+  color: var(--ink-secondary);
+}
+
+.y-direct-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
