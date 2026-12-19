@@ -6,6 +6,7 @@ import {
   Check,
   Clock,
   Dices,
+  Layers,
   Lightbulb,
   Monitor,
   Moon,
@@ -28,6 +29,7 @@ import { PlannerView } from './components/PlannerView';
 import { RandomDice } from './components/RandomDice';
 import { YummyRecipeDetail } from './components/RecipeDetail';
 import { ShoppingListView } from './components/ShoppingListView';
+import { SwipeView, type SwipeItem } from './components/SwipeView';
 import { TimerDock } from './components/TimerDock';
 import {
   WEEK_DAYS,
@@ -151,7 +153,7 @@ export default function App() {
   const resolvedMode = modePref === 'system' ? systemMode : modePref;
 
   const [tab, setTab] = useState<YummyTab>('rezepte');
-  const [recipeSection, setRecipeSection] = useState<'rezepte' | 'ideen'>('rezepte');
+  const [recipeSection, setRecipeSection] = useState<'rezepte' | 'ideen' | 'swipe'>('rezepte');
   const [selectedRecipeId, setSelectedRecipeId] = useState<string | null>(() => {
     const hash = window.location.hash.replace(/^#\/?/, '');
     return hash || null;
@@ -327,6 +329,49 @@ export default function App() {
     const usedDays = new Set(plan.map((p) => p.day));
     const freeDay = WEEK_DAYS.find((d) => !usedDays.has(d)) ?? 'Montag';
     addIdeaToPlan(freeDay, idea.id);
+  };
+
+  const planManySwipeItems = (items: SwipeItem[]) => {
+    setPlan((prev) => {
+      const usedDays = new Set(prev.map((p) => p.day));
+      const freeDays = WEEK_DAYS.filter((d) => !usedDays.has(d));
+      const additions: PlannedMeal[] = items.map((item, idx) => {
+        const day = freeDays[idx] ?? WEEK_DAYS[idx % WEEK_DAYS.length];
+        if (item.kind === 'recipe') {
+          return {
+            entryId: `swipe-r-${Date.now()}-${idx}`,
+            day,
+            kind: 'recipe',
+            recipeId: item.recipe.id,
+            servings: item.recipe.servings,
+          };
+        }
+        return {
+          entryId: `swipe-i-${Date.now()}-${idx}`,
+          day,
+          kind: 'idea',
+          recipeId: item.idea.id,
+          servings: 2,
+        };
+      });
+      return [...prev, ...additions];
+    });
+  };
+
+  const addManyRecipesToShopping = (recipesToAdd: Recipe[]) => {
+    setDirectShop((prev) => {
+      const addIds = new Set(recipesToAdd.map((r) => r.id));
+      const rest = prev.filter((s) => !(s.kind === 'recipe' && addIds.has(s.itemId)));
+      const now = Date.now();
+      const nextEntries: DirectShoppingSource[] = recipesToAdd.map((r, idx) => ({
+        entryId: `r-${r.id}-${now}-${idx}`,
+        kind: 'recipe',
+        itemId: r.id,
+        factor: 1,
+        scaleLabel: `${r.servings} ${r.servingsLabel ?? 'Port'}`,
+      }));
+      return [...rest, ...nextEntries];
+    });
   };
 
   const autoFillWeek = () => {
@@ -754,37 +799,47 @@ export default function App() {
                 <p className="y-eyebrow">
                   {recipeSection === 'rezepte'
                     ? `${filteredYummy.length} von ${yummyRecipes.length} Rezepten`
-                    : `${ideas.length} Inspirations-Ideen`}
+                    : recipeSection === 'ideen'
+                      ? `${ideas.length} Inspirations-Ideen`
+                      : 'Rechts merken · Links weiter'}
                 </p>
                 <h1 className="y-page-title">
-                  {recipeSection === 'rezepte' ? 'Heute auf dem Tisch' : 'Ideen für die Woche'}
-                </h1>
-                <p className="y-page-sub">
                   {recipeSection === 'rezepte'
-                    ? 'Hauptgerichte, Backen, Eis und Lieblingsrezepte'
-                    : 'Gerichte ohne festes Rezept – zum Stöbern und direkten Einplanen'}
-                </p>
+                    ? 'Heute auf dem Tisch'
+                    : recipeSection === 'ideen'
+                      ? 'Ideen für die Woche'
+                      : 'Rezept-Swipe'}
+                </h1>
+                {recipeSection !== 'swipe' && (
+                  <p className="y-page-sub">
+                    {recipeSection === 'rezepte'
+                      ? 'Hauptgerichte, Backen, Eis und Lieblingsrezepte'
+                      : 'Gerichte ohne festes Rezept – zum Stöbern und direkten Einplanen'}
+                  </p>
+                )}
               </div>
-              <div className="y-actions-row">
-                <button type="button" className="y-btn" onClick={() => setPantryOpen(true)}>
-                  <Refrigerator size={16} strokeWidth={1.6} />
-                  Zutaten-Finder
-                </button>
-                <button
-                  type="button"
-                  className="y-btn y-btn-primary"
-                  onClick={() => {
-                    setDiceStartWithIdeas(recipeSection === 'ideen');
-                    setDiceOpen(true);
-                  }}
-                >
-                  <Dices size={16} strokeWidth={1.6} />
-                  Zufalls-Würfel
-                </button>
-              </div>
+              {recipeSection !== 'swipe' && (
+                <div className="y-actions-row">
+                  <button type="button" className="y-btn" onClick={() => setPantryOpen(true)}>
+                    <Refrigerator size={16} strokeWidth={1.6} />
+                    Zutaten-Finder
+                  </button>
+                  <button
+                    type="button"
+                    className="y-btn y-btn-primary"
+                    onClick={() => {
+                      setDiceStartWithIdeas(recipeSection === 'ideen');
+                      setDiceOpen(true);
+                    }}
+                  >
+                    <Dices size={16} strokeWidth={1.6} />
+                    Zufalls-Würfel
+                  </button>
+                </div>
+              )}
             </div>
 
-            <div className="y-sub-tabs" role="tablist" aria-label="Rezepte oder Ideen">
+            <div className="y-sub-tabs" role="tablist" aria-label="Bereich wählen">
               <button
                 type="button"
                 role="tab"
@@ -807,9 +862,34 @@ export default function App() {
                 Ideen
                 <span className="y-count-quiet">{ideas.length}</span>
               </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={recipeSection === 'swipe'}
+                className={`y-sub-tab ${recipeSection === 'swipe' ? 'is-active' : ''}`}
+                onClick={() => setRecipeSection('swipe')}
+              >
+                <Layers size={15} strokeWidth={1.6} />
+                Swipe
+              </button>
             </div>
 
-            {recipeSection === 'ideen' ? (
+            {recipeSection === 'swipe' ? (
+              <SwipeView
+                yummyRecipes={yummyRecipes}
+                gittiRecipes={gittiRecipes}
+                ideas={ideas}
+                shoppingRecipeIds={shoppingRecipeIds}
+                onOpenRecipe={openRecipe}
+                onQuickPlanRecipe={quickAddToNextFreeDay}
+                onQuickPlanIdea={quickAddIdeaToNextFreeDay}
+                onToggleRecipeShopping={toggleRecipeShopping}
+                onPlanMany={planManySwipeItems}
+                onAddManyToShopping={addManyRecipesToShopping}
+                onGoToPlanner={() => setTab('planer')}
+                onGoToShopping={() => setTab('einkauf')}
+              />
+            ) : recipeSection === 'ideen' ? (
               <IdeasView ideas={ideas} onAddIdeaToPlan={addIdeaToPlan} />
             ) : (
               <>
