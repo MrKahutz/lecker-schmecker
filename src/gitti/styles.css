@@ -232,6 +232,7 @@ img {
   letter-spacing: -0.02em;
   line-height: 1;
   color: var(--ink);
+  transform: translateY(2.5px);
 }
 
 .gitti-appbar-count {

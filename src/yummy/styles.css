@@ -313,6 +313,7 @@ img {
   letter-spacing: -0.02em;
   line-height: 1;
   color: var(--ink);
+  transform: translateY(2px);
 }
 
 /* Desktop Segmented Navigation (Orbit Mode Tabs pattern) */
