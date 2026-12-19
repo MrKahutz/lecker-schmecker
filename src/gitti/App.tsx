@@ -145,11 +145,11 @@ export default function App() {
   return (
     <div className="gitti-shell gitti-fade" key="gitti-home">
       <header className="gitti-header">
-        <div className="gitti-masthead">
+        <div className="gitti-brand-row">
           <svg
-            className="gitti-masthead-mark"
-            width="44"
-            height="26"
+            className="gitti-brand-mark"
+            width="28"
+            height="19"
             viewBox="0 0 44 26"
             fill="none"
             aria-hidden="true"
@@ -157,14 +157,14 @@ export default function App() {
             <path
               d="M22 22.5C17.5 19.8 10.5 19.6 4.5 21V6.5C10.5 5.2 17.5 5.5 22 8.8C26.5 5.5 33.5 5.2 39.5 6.5V21C33.5 19.6 26.5 19.8 22 22.5Z"
               stroke="currentColor"
-              strokeWidth="1.5"
+              strokeWidth="2.1"
               strokeLinecap="round"
               strokeLinejoin="round"
             />
             <path
               d="M22 8.8V22.5"
               stroke="currentColor"
-              strokeWidth="1.4"
+              strokeWidth="1.9"
               strokeLinecap="round"
             />
             <path
@@ -173,13 +173,9 @@ export default function App() {
             />
           </svg>
           <h1 className="gitti-brand">Gittis Rezepte</h1>
-          <div className="gitti-count">
-            <span className="gitti-count-rule" aria-hidden="true" />
-            <span>
-              {recipes.length} {recipes.length === 1 ? 'Rezept' : 'Rezepte'}
-            </span>
-            <span className="gitti-count-rule" aria-hidden="true" />
-          </div>
+        </div>
+        <div className="gitti-count">
+          {recipes.length} {recipes.length === 1 ? 'Rezept' : 'Rezepte'}
         </div>
       </header>
 
