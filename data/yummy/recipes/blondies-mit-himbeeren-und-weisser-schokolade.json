@@ -1,0 +1,86 @@
+{
+  "id": "blondies-mit-himbeeren-und-weisser-schokolade",
+  "world": "yummy",
+  "title": "Blondies mit Himbeeren und weißer Schokolade",
+  "subtitle": "Saftig-buttrige helle Brownies aus einer Schüssel mit weißer Schokolade und fruchtigen Himbeeren",
+  "category": "Backen",
+  "prepMinutes": 10,
+  "cookMinutes": 30,
+  "servings": 12,
+  "servingsLabel": "Stück",
+  "image": "/images/yummy/blondies-mit-himbeeren-und-weisser-schokolade.jpg",
+  "aiGeneratedImage": false,
+  "veggie": true,
+  "bakingPan": {
+    "type": "rect",
+    "sizeA": 20,
+    "sizeB": 20,
+    "label": "Eckige Form 20 × 20 cm"
+  },
+  "sourceNote": "Marry Kotter",
+  "sourceUrl": "https://www.marrykotter.de/essen-trinken/blondies-mit-himbeeren-und-weisser-schokolade",
+  "tags": [
+    "Ofengericht",
+    "Kuchen",
+    "Sommer"
+  ],
+  "ingredients": [
+    {
+      "name": "Butter",
+      "amount": 150,
+      "unit": "g",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Ei",
+      "amount": 1,
+      "unit": "Stück",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "brauner Zucker",
+      "amount": 200,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Backpulver",
+      "amount": 0.5,
+      "unit": "TL",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Mehl",
+      "amount": 200,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "weiße Schokolade",
+      "amount": 150,
+      "unit": "g",
+      "note": "gehackt",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "TK-Himbeeren",
+      "amount": 100,
+      "unit": "g",
+      "note": "im Sommer gern frische Beeren",
+      "aisle": "Obst & Gemüse"
+    }
+  ],
+  "steps": [
+    "Eine viereckige Form (20 × 20 cm) mit Backpapier auslegen und den Ofen auf 180 °C Ober-/Unterhitze vorheizen.",
+    "Butter in einer großen Schüssel schmelzen und den braunen Zucker ordentlich einrühren. Sobald die Butter nicht mehr heiß ist, das Ei unterrühren (sonst gerinnt es).",
+    "Mehl, Backpulver und Salz einrühren und anschließend die gehackte weiße Schokolade unterheben.",
+    "Teig in der Form verstreichen, Himbeeren hineindrücken und 25–30 Minuten backen, bis der Rand leicht gebräunt ist und bei der Stäbchenprobe kein Teig mehr klebt."
+  ],
+  "tips": "Alles klappt in einer einzigen Schüssel ohne Mixer. Bei frischen Beeren vorher mit einem Löffel kleine Mulden in den Teig drücken, damit sie nicht zerdrückt werden. Statt Himbeeren passen auch rote Johannisbeeren oder Brombeeren."
+}
