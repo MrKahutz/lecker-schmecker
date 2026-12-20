@@ -1,0 +1,143 @@
+{
+  "id": "schoko-muffins-mit-trockenfruechten",
+  "world": "gitti",
+  "title": "Schoko-Muffins mit Trockenfrüchten",
+  "subtitle": "Saftige Baileys-Schokomuffins mit fein gewürfelten Aprikosen, Pflaumen, Rosinen und zweifacher Schokoglasur",
+  "category": "Kuchen & Gebäck",
+  "prepMinutes": 35,
+  "cookMinutes": 25,
+  "servings": 12,
+  "servingsLabel": "Stück",
+  "veggie": true,
+  "originalImages": [
+    "/images/gitti/originals/schoko-muffins-mit-trockenfruechten-original.jpg"
+  ],
+  "originalNote": "Original-Rezeptausschnitt aus Gittis Sammlung – handschriftliche Notiz am Rand: „sehr lecker!“",
+  "tags": [
+    "Muffins",
+    "Backen",
+    "Schokolade"
+  ],
+  "ingredients": [
+    {
+      "group": "Teig",
+      "name": "Dörraprikosen",
+      "amount": 30,
+      "unit": "g",
+      "note": "fein gewürfelt",
+      "aisle": "Backzutaten"
+    },
+    {
+      "group": "Teig",
+      "name": "Dörrpflaumen",
+      "amount": 30,
+      "unit": "g",
+      "note": "fein gewürfelt",
+      "aisle": "Backzutaten"
+    },
+    {
+      "group": "Teig",
+      "name": "Mehl",
+      "amount": 280,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "group": "Teig",
+      "name": "Lindt Choco-Röllchen",
+      "amount": 1,
+      "unit": "Packung",
+      "aisle": "Backzutaten"
+    },
+    {
+      "group": "Teig",
+      "name": "Backpulver",
+      "amount": 2,
+      "unit": "TL",
+      "aisle": "Backzutaten"
+    },
+    {
+      "group": "Teig",
+      "name": "Natron",
+      "amount": 0.5,
+      "unit": "TL",
+      "aisle": "Backzutaten"
+    },
+    {
+      "group": "Teig",
+      "name": "Rosinen",
+      "amount": 30,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "group": "Teig",
+      "name": "Ei",
+      "amount": 1,
+      "unit": "Stück",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "group": "Teig",
+      "name": "Zucker",
+      "amount": 100,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "group": "Teig",
+      "name": "Pflanzenöl",
+      "amount": 80,
+      "unit": "ml",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "group": "Teig",
+      "name": "Baileys",
+      "amount": 100,
+      "unit": "ml",
+      "aisle": "Getränke & Sonstiges"
+    },
+    {
+      "group": "Teig",
+      "name": "Milch",
+      "amount": 200,
+      "unit": "ml",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "group": "Verzierung",
+      "name": "Lindt Glasur Feinherb",
+      "amount": 1,
+      "unit": "Flasche",
+      "aisle": "Backzutaten"
+    },
+    {
+      "group": "Verzierung",
+      "name": "Lindt Glasur Vollmilch",
+      "amount": 1,
+      "unit": "Flasche",
+      "aisle": "Backzutaten"
+    },
+    {
+      "group": "Verzierung",
+      "name": "Lindt Dekor-Schrift Weiß",
+      "amount": 1,
+      "unit": "Tube",
+      "aisle": "Backzutaten"
+    },
+    {
+      "group": "Verzierung",
+      "name": "Lindt Choco-Dekor Blüten und Blätter",
+      "amount": 1,
+      "unit": "Packung",
+      "aisle": "Backzutaten"
+    }
+  ],
+  "steps": [
+    "Den Ofen auf 180 °C (160 °C Umluft) vorheizen. Die Vertiefungen eines Muffin-Blechs einfetten. Mehl, Choco-Röllchen, Backpulver, Natron, gewürfelte Trockenfrüchte und Rosinen miteinander mischen.",
+    "Das Ei in einer großen Schüssel verquirlen. Zucker, Pflanzenöl, Baileys und Milch zufügen und gut miteinander verrühren. Die Mehlmischung nach und nach zugeben und alles glatt rühren. Die Masse in die Vertiefungen des Blechs geben und 20–25 Minuten backen. Anschließend abkühlen lassen.",
+    "Die Muffins mit der Glasur überziehen und mit Dekor-Schrift Weiß und den Choco-Dekoren verzieren."
+  ],
+  "tips": "Gittis handschriftliche Notiz am Rezept: „sehr lecker!“ · Zubereitungszeit ca. 1 Std., Schwierigkeitsgrad: mittel."
+}

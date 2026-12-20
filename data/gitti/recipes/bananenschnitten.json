@@ -1,0 +1,101 @@
+{
+  "id": "bananenschnitten",
+  "world": "gitti",
+  "title": "Bananenschnitten",
+  "subtitle": "Biskuitschnitten mit Rum-Aprikosenmarmelade, Marzipandecke, halbierten Bananen und Schokoladenguss",
+  "category": "Kuchen & Gebäck",
+  "prepMinutes": 35,
+  "cookMinutes": 20,
+  "servings": 12,
+  "servingsLabel": "Stück",
+  "veggie": true,
+  "originalImages": [
+    "/images/gitti/originals/bananenschnitten-original.jpg"
+  ],
+  "originalNote": "Original-Rezeptausschnitt aus Gittis Sammlung",
+  "tags": [
+    "Kuchen",
+    "Backen",
+    "Bananen",
+    "Marzipan",
+    "Schokolade"
+  ],
+  "ingredients": [
+    {
+      "name": "Biskuitteig",
+      "amount": 1,
+      "unit": "Paket",
+      "note": "350 g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Eier",
+      "amount": 3,
+      "unit": "Stück",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Fett",
+      "note": "für das Blech",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Aprikosenmarmelade",
+      "amount": 1,
+      "unit": "Glas",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Rum",
+      "amount": 125,
+      "unit": "ml",
+      "note": "⅛ l",
+      "aisle": "Getränke & Sonstiges"
+    },
+    {
+      "name": "Marzipanrohmasse",
+      "amount": 150,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Puderzucker",
+      "amount": 150,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Orangenlikör",
+      "amount": 3,
+      "unit": "EL",
+      "note": "2–3 EL",
+      "aisle": "Getränke & Sonstiges"
+    },
+    {
+      "name": "Bananen",
+      "amount": 7,
+      "unit": "Stück",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Schokoladenguss",
+      "amount": 3,
+      "unit": "Becher",
+      "note": "à 100 g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Zitronensaft",
+      "amount": 1,
+      "unit": "EL",
+      "aisle": "Obst & Gemüse"
+    }
+  ],
+  "steps": [
+    "Teig mit Eiern und Wasser nach Anweisung auf dem Paket zubereiten. Auf einem mit gefettetem Pergamentpapier ausgelegten Backblech im vorgeheizten Backofen bei 175 Grad etwa 15–20 Minuten backen. Stürzen, Papier abziehen.",
+    "Marmelade mit Rum glattrühren und den Biskuit damit bestreichen. Marzipan, Puderzucker und Orangenlikör verkneten, dünn ausrollen und auf den Biskuit legen.",
+    "Sechs Bananen schälen, der Länge nach halbieren, auf der Teigplatte verteilen und 12 Bananenschnitten ausschneiden. Schokoladenguss im Wasserbad schmelzen und die Bananenschnitten damit übergießen.",
+    "Die übrige Banane in dünne Scheibchen schneiden, mit Zitronensaft beträufeln und kurz vor dem Servieren auf die Bananenschnitten legen."
+  ],
+  "tips": "Abfallende Kuchenreste mit dem übrigen Schokoladenguss überziehen und später als Konfekt reichen. Pro Stück etwa 545 Kalorien."
+}
