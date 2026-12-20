@@ -1,0 +1,88 @@
+{
+  "id": "quarkkuechlein-mit-haferflocken",
+  "world": "gitti",
+  "title": "Quarkküchlein mit Haferflocken (süß)",
+  "subtitle": "Klassische, in der Pfanne goldbraun ausgebackene Quarkküchlein mit Haferflocken und feiner Zitronenschale",
+  "category": "Desserts & Süßes",
+  "prepMinutes": 15,
+  "cookMinutes": 15,
+  "servings": 4,
+  "servingsLabel": "Portionen",
+  "veggie": true,
+  "originalImages": [
+    "/images/gitti/originals/quarkkuechlein-mit-haferflocken-original.jpg"
+  ],
+  "originalNote": "Aus dem Kapitel „Sauermilchspeisen“ · Rezept Nr. 1331",
+  "tags": [
+    "Hausmannskost",
+    "Süßspeise",
+    "Schnell"
+  ],
+  "ingredients": [
+    {
+      "name": "feine Haferflocken",
+      "amount": 125,
+      "unit": "g",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Milch",
+      "amount": 250,
+      "unit": "ml",
+      "note": "¼ l",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Mager- oder Sahnequark",
+      "amount": 125,
+      "unit": "g",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Mehl",
+      "amount": 125,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Ei",
+      "amount": 1,
+      "unit": "Stück",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Backpulver",
+      "amount": 0.5,
+      "unit": "Pck.",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Zucker",
+      "amount": 2,
+      "unit": "EL",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Zitrone",
+      "amount": 0.25,
+      "unit": "Stück",
+      "note": "abgeriebene Schale",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Backfett",
+      "note": "zum Ausbacken",
+      "aisle": "Gewürze & Öle"
+    }
+  ],
+  "steps": [
+    "Die Haferflocken mit der Milch übergießen und aufquellen lassen.",
+    "Die übrigen Zutaten untermischen, von der Teigmasse kleine Küchlein mit einem Schöpflöffel abstechen und im heißen Fett auf beiden Seiten hellbraun backen."
+  ]
+}
