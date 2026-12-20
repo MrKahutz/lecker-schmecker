@@ -1,0 +1,84 @@
+{
+  "id": "barbecue-sosse",
+  "world": "yummy",
+  "title": "Barbecue-Soße",
+  "subtitle": "Würzig-scharfe hausgemachte BBQ-Soße mit Peperoni, Honig, Tabasco und Worcestersauce",
+  "category": "Sonstiges",
+  "prepMinutes": 10,
+  "cookMinutes": 10,
+  "servings": 1,
+  "servingsLabel": "Glas",
+  "veggie": false,
+  "tags": [
+    "Grillen",
+    "Schnell"
+  ],
+  "ingredients": [
+    {
+      "name": "Zwiebel",
+      "amount": 1,
+      "unit": "Stück",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Knoblauch",
+      "amount": 2,
+      "unit": "Zehen",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "eingelegte Peperoni",
+      "amount": 2,
+      "unit": "Stück",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Öl",
+      "amount": 2,
+      "unit": "EL",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Tomatenketchup",
+      "amount": 200,
+      "unit": "g",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "flüssiger Honig",
+      "amount": 50,
+      "unit": "g",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Tabasco-Sauce",
+      "amount": 2,
+      "unit": "TL",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Weißweinessig",
+      "amount": 2,
+      "unit": "TL",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "brauner Zucker",
+      "amount": 2,
+      "unit": "EL",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Worcestersauce",
+      "amount": 50,
+      "unit": "ml",
+      "aisle": "Gewürze & Öle"
+    }
+  ],
+  "steps": [
+    "Zwiebel und Knoblauch fein würfeln, Peperoni klein schneiden und alles zusammen in Öl andünsten.",
+    "Die übrigen Zutaten zufügen und 10 Min. kochen lassen.",
+    "Die Soße heiß in ein sauberes Schraubglas füllen."
+  ],
+  "tips": "Hält sich im Schraubglas gekühlt etwa eine Woche."
+}
