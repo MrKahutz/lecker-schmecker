@@ -1,0 +1,186 @@
+{
+  "id": "punsch-schoko-dessert",
+  "world": "yummy",
+  "title": "Punsch-Schoko-Dessert",
+  "subtitle": "Schichtdessert im Glas mit Schoko-Nougat-Creme, weißer Schoko-Mascarpone-Creme und gewürzten Punschkirschen",
+  "category": "Dessert",
+  "prepMinutes": 30,
+  "cookMinutes": 15,
+  "servings": 6,
+  "servingsLabel": "Gläser",
+  "image": "/images/yummy/punsch-schoko-dessert.jpg",
+  "aiGeneratedImage": false,
+  "veggie": true,
+  "sourceNote": "Das Knusperstübchen",
+  "sourceUrl": "https://knusperstuebchen.net/rezepte/punsch-schoko-dessert",
+  "tags": [
+    "Weihnachten"
+  ],
+  "ingredients": [
+    {
+      "group": "Schoko-Nougat-Creme",
+      "name": "Milch",
+      "amount": 300,
+      "unit": "ml",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "group": "Schoko-Nougat-Creme",
+      "name": "Sahne",
+      "amount": 150,
+      "unit": "ml",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "group": "Schoko-Nougat-Creme",
+      "name": "Zucker",
+      "amount": 120,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "group": "Schoko-Nougat-Creme",
+      "name": "Eigelb",
+      "amount": 4,
+      "unit": "Stück",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "group": "Schoko-Nougat-Creme",
+      "name": "Speisestärke",
+      "amount": 40,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "group": "Schoko-Nougat-Creme",
+      "name": "Backnougat",
+      "amount": 100,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "group": "Schoko-Nougat-Creme",
+      "name": "Schokolade",
+      "amount": 50,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "group": "Schoko-Nougat-Creme",
+      "name": "Backkakao",
+      "amount": 30,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "group": "Weiße-Schokolade-Mascarpone-Creme",
+      "name": "Sahne",
+      "amount": 200,
+      "unit": "ml",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "group": "Weiße-Schokolade-Mascarpone-Creme",
+      "name": "weiße Schokolade",
+      "amount": 150,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "group": "Weiße-Schokolade-Mascarpone-Creme",
+      "name": "Vanillezucker",
+      "amount": 1,
+      "unit": "EL",
+      "aisle": "Backzutaten"
+    },
+    {
+      "group": "Weiße-Schokolade-Mascarpone-Creme",
+      "name": "Bio-Orange",
+      "note": "Abrieb",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "group": "Weiße-Schokolade-Mascarpone-Creme",
+      "name": "Mascarpone",
+      "amount": 250,
+      "unit": "g",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "group": "Punschkirschen",
+      "name": "Sauerkirschen",
+      "amount": 250,
+      "unit": "g",
+      "note": "gerne TK",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "group": "Punschkirschen",
+      "name": "Traubensaft",
+      "amount": 200,
+      "unit": "ml",
+      "aisle": "Getränke & Sonstiges"
+    },
+    {
+      "group": "Punschkirschen",
+      "name": "Orangensaft",
+      "amount": 50,
+      "unit": "ml",
+      "aisle": "Getränke & Sonstiges"
+    },
+    {
+      "group": "Punschkirschen",
+      "name": "Zimt",
+      "amount": 1,
+      "unit": "TL",
+      "note": "gemahlen",
+      "aisle": "Backzutaten"
+    },
+    {
+      "group": "Punschkirschen",
+      "name": "Nelken",
+      "amount": 1,
+      "unit": "Msp.",
+      "note": "gemahlen",
+      "aisle": "Backzutaten"
+    },
+    {
+      "group": "Punschkirschen",
+      "name": "Kardamom",
+      "amount": 1,
+      "unit": "Msp.",
+      "note": "gemahlen",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "group": "Punschkirschen",
+      "name": "Muskat",
+      "amount": 1,
+      "unit": "Msp.",
+      "note": "gemahlen",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "group": "Punschkirschen",
+      "name": "brauner Zucker",
+      "amount": 50,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "group": "Punschkirschen",
+      "name": "Speisestärke",
+      "amount": 2,
+      "unit": "TL",
+      "aisle": "Backzutaten"
+    }
+  ],
+  "steps": [
+    "Schoko-Nougat-Creme: Milch, Sahne, Zucker, Eigelb, Speisestärke und Backkakao in einen Topf geben, gut verrühren und unter Rühren erhitzen. Wenn die Masse eindickt, Nougat und Schokolade einrühren. Die Creme in eine Schüssel füllen, Frischhaltefolie direkt auf die Oberfläche legen und abkühlen lassen.",
+    "Weiße-Schokolade-Mascarpone-Creme: In einem zweiten Topf die weiße Schokolade mit der Sahne erhitzen, bis sie geschmolzen ist. Orangenabrieb und Vanillezucker hinzufügen. Abkühlen lassen und dann die Mascarpone unterheben.",
+    "Punschkirschen: In einem dritten Topf Trauben- und Orangensaft mit den Gewürzen und dem braunen Zucker aufkochen. Speisestärke mit etwas Wasser glatt rühren und in die kochende Masse einrühren. Zum Schluss die Kirschen hinzugeben und 5 Minuten ohne weitere Hitze ziehen lassen. Abkühlen lassen.",
+    "Beide Cremes jeweils in einen Spritzbeutel füllen und abwechselnd mit den Kirschen in die Gläser schichten. Bis zum Servieren kühl stellen."
+  ],
+  "tips": "Ergibt 6–8 Gläser (je nach Größe). Alkoholfreie Variante, lässt sich perfekt vorbereiten – inklusive Abkühl- und Kühlzeit ca. 1 Std. 45 Min. einplanen."
+}
