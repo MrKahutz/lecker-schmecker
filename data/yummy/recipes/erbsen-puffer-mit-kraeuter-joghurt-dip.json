@@ -1,0 +1,126 @@
+{
+  "id": "erbsen-puffer-mit-kraeuter-joghurt-dip",
+  "world": "yummy",
+  "title": "Erbsen-Puffer mit Kräuter-Joghurt-Dip",
+  "subtitle": "Knusprige, proteinreiche Erbsen-Puffer mit frischer Petersilie, Minze und Hefeflocken – dazu ein zitroniger Kräuter-Joghurt-Dip",
+  "category": "Hauptgericht",
+  "prepMinutes": 15,
+  "cookMinutes": 10,
+  "servings": 10,
+  "servingsLabel": "Puffer",
+  "image": "/images/yummy/erbsen-puffer-mit-kraeuter-joghurt-dip.jpg",
+  "aiGeneratedImage": false,
+  "veggie": true,
+  "sourceNote": "Instagram (@jacobking)",
+  "sourceUrl": "https://www.instagram.com/reel/DRclk9jDNax/",
+  "tags": [
+    "Pfannengericht",
+    "Schnell",
+    "Veggie",
+    "Vegan"
+  ],
+  "ingredients": [
+    {
+      "name": "TK-Erbsen",
+      "amount": 300,
+      "unit": "g",
+      "note": "gekocht und abgetropft",
+      "group": "Erbsen-Puffer",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Knoblauch",
+      "amount": 1,
+      "unit": "Zehe",
+      "group": "Erbsen-Puffer",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Hefeflocken",
+      "amount": 2,
+      "unit": "EL",
+      "note": "2–3 EL nach Geschmack",
+      "group": "Erbsen-Puffer",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "frische Petersilie",
+      "amount": 1,
+      "unit": "Bund",
+      "note": "fein gehackt",
+      "group": "Erbsen-Puffer",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "frische Minze",
+      "amount": 0.5,
+      "unit": "Bund",
+      "note": "kleines Bund, fein gehackt",
+      "group": "Erbsen-Puffer",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Weizenmehl",
+      "amount": 65,
+      "unit": "g",
+      "note": "½ Cup; bei Bedarf mehr, falls zu feucht",
+      "group": "Erbsen-Puffer",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Wasser",
+      "amount": 60,
+      "unit": "ml",
+      "note": "¼ Cup; bei Bedarf mehr, falls zu trocken",
+      "group": "Erbsen-Puffer"
+    },
+    {
+      "name": "Salz & Pfeffer",
+      "note": "nach Geschmack",
+      "group": "Erbsen-Puffer",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Öl",
+      "note": "etwas zum Braten",
+      "group": "Erbsen-Puffer",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Joghurt",
+      "amount": 150,
+      "unit": "g",
+      "note": "Natur- oder pflanzlicher Joghurt (nach Gefühl)",
+      "group": "Kräuter-Joghurt-Dip",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Zitronensaft",
+      "amount": 1,
+      "unit": "EL",
+      "note": "frisch gepresst, nach Geschmack",
+      "group": "Kräuter-Joghurt-Dip",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Minze & Petersilie",
+      "note": "frisch, fein gehackt",
+      "group": "Kräuter-Joghurt-Dip",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Salz",
+      "note": "nach Geschmack",
+      "group": "Kräuter-Joghurt-Dip",
+      "aisle": "Gewürze & Öle"
+    }
+  ],
+  "steps": [
+    "Die TK-Erbsen nach Packungsanleitung kurz garen und gut abtropfen lassen.",
+    "Die Hälfte der gegarten Erbsen zusammen mit Knoblauch, Hefeflocken und Wasser fein pürieren oder mit einer Gabel zerdrücken.",
+    "Die restlichen Erbsen, fein gehackte Petersilie und Minze, Mehl sowie Salz und Pfeffer dazugeben und alles zu einer formbaren Masse vermengen. Ist der Teig zu feucht, etwas mehr Mehl unterrühren; ist er zu trocken, etwas Wasser ergänzen.",
+    "Für den Dip Joghurt mit Zitronensaft, fein gehackter Minze und Petersilie sowie Salz abschmecken.",
+    "Kleine Puffer formen (oder löffelweise in eine leicht geölte Pfanne geben und mit dem Löffelrücken flach drücken) und von beiden Seiten goldbraun und knusprig braten – alternativ im Ofen knusprig backen. Mit dem Kräuter-Joghurt-Dip servieren."
+  ],
+  "tips": "Mit pflanzlichem Joghurt komplett vegan. Die Puffer lassen sich statt in der Pfanne auch im Ofen knusprig backen."
+}
