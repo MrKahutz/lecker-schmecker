@@ -1,0 +1,132 @@
+{
+  "id": "asiatischer-gurkensalat-mit-geriebenem-tofu-und-tahin",
+  "world": "yummy",
+  "title": "Gurkensalat mit geriebenem Tofu, Avocado & Tahin",
+  "subtitle": "Cremig-knackiger Asia-Gurkensalat mit roh geriebenem Naturtofu, Avocado, geröstetem Sesam, Sonnenblumenkernen, Hefeflocken und Tahin-Sesam-Dressing",
+  "category": "Salat",
+  "prepMinutes": 10,
+  "cookMinutes": 3,
+  "servings": 2,
+  "image": "/images/yummy/asiatischer-gurkensalat-mit-geriebenem-tofu-und-tahin.jpg",
+  "aiGeneratedImage": false,
+  "veggie": true,
+  "sourceNote": "Instagram (@juleslw)",
+  "sourceUrl": "https://www.instagram.com/reel/DELJtcvxBvJ/",
+  "tags": [
+    "Asiatisch",
+    "Schnell",
+    "Sommer",
+    "Vegan"
+  ],
+  "ingredients": [
+    {
+      "name": "Salatgurke",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "in dünne Scheiben geschnitten",
+      "group": "Salat & geröstete Kerne",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "kleine Frühlingszwiebel",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "in dünne Ringe geschnitten",
+      "group": "Salat & geröstete Kerne",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Naturtofu",
+      "amount": 100,
+      "unit": "g",
+      "note": "½ Block (kein Räuchertofu), roh grob gerieben",
+      "group": "Salat & geröstete Kerne",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Avocado",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "gewürfelt",
+      "group": "Salat & geröstete Kerne",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Sesam",
+      "amount": 2,
+      "unit": "EL",
+      "note": "trocken geröstet",
+      "group": "Salat & geröstete Kerne",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Sonnenblumenkerne",
+      "amount": 2,
+      "unit": "EL",
+      "note": "trocken geröstet",
+      "group": "Salat & geröstete Kerne",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Hefeflocken",
+      "amount": 2,
+      "unit": "EL",
+      "note": "plus etwas extra zum Toppen",
+      "group": "Dressing & Würze",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Knoblauchpulver",
+      "amount": 0.5,
+      "unit": "TL",
+      "note": "nach Geschmack",
+      "group": "Dressing & Würze",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Reisessig",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Dressing & Würze",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Sojasauce",
+      "amount": 2.5,
+      "unit": "EL",
+      "note": "2–3 EL",
+      "group": "Dressing & Würze",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Sesamöl",
+      "amount": 1.5,
+      "unit": "EL",
+      "group": "Dressing & Würze",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Agavendicksaft",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Dressing & Würze",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Tahin",
+      "amount": 1.5,
+      "unit": "EL",
+      "note": "1–2 EL (wichtig für die Cremigkeit)",
+      "group": "Dressing & Würze",
+      "aisle": "Vorrat & Trockenes"
+    }
+  ],
+  "steps": [
+    "Die Gurke in dünne Scheiben und die Frühlingszwiebel in feine Ringe schneiden und in eine große Schüssel geben.",
+    "Den halben Block Naturtofu direkt roh mit einer Vierkantreibe über die Gurken raspeln.",
+    "Sesam und Sonnenblumenkerne in einer trockenen Pfanne ca. 3 Minuten goldbraun und duftend anrösten.",
+    "Hefeflocken, Knoblauchpulver, Reisessig, Sojasauce, Sesamöl und Agavendicksaft zu Gurke und Tofu geben.",
+    "Die gerösteten Kerne (kurz abgekühlt oder direkt warm) und die gewürfelte Avocado dazugeben, nach Belieben noch etwas Hefeflocken darüberstreuen, 1–2 EL Tahin hinzufügen und alles gründlich vermengen. Direkt genießen."
+  ],
+  "tips": "Unbedingt ungeräucherten Naturtofu verwenden – durch das grobe Reiben nimmt er das Tahin-Soja-Sesam-Dressing super auf und macht den Salat richtig cremig und proteinreich."
+}

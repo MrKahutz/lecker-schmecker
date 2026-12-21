@@ -1,4 +1,4 @@
-const CACHE_NAME = 'yummy-app-v41';
+const CACHE_NAME = 'yummy-app-v42';
 const CORE_URLS = [
   '/lecker-schmecker/yummy/',
   '/lecker-schmecker/yummy/index.html',
