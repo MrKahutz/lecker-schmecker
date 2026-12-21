@@ -2,11 +2,12 @@
   "id": "reisnudeln-in-cremiger-erdnusssauce-mit-planted-chicken",
   "world": "yummy",
   "title": "Reisnudeln in cremiger Erdnusssauce mit Planted Chicken",
-  "subtitle": "Dicke Reisbandnudeln mit knackigem Gemüse in samtiger Kokos-Erdnuss-Limetten-Sauce",
+  "subtitle": "Dicke Reisbandnudeln mit knackigem Gemüse, Sesamtofu oder Planted Chicken in samtiger Kokos-Erdnuss-Limetten-Sauce",
   "category": "Hauptgericht",
   "prepMinutes": 15,
   "cookMinutes": 15,
   "servings": 3,
+  "sourceNote": "Marry Kotter / Instagram (@marrykotter)",
   "sourceUrl": "https://www.marrykotter.de/essen-trinken/reisnudeln-in-cremiger-erdnusssauce-mit-sesamtofu",
   "tags": [
     "Asiatisch",
@@ -19,78 +20,144 @@
     {
       "amount": 250,
       "unit": "g",
-      "name": "dicke Reisbandnudeln"
+      "name": "dicke Reisbandnudeln",
+      "group": "Nudeln & Gemüse",
+      "aisle": "Vorrat & Trockenes"
     },
     {
       "amount": 400,
       "unit": "g",
       "name": "Gemüse",
-      "note": "Karotten, Sprossen, Pak Choi, Paprika, Edamame etc."
+      "note": "Karotten, Sprossen, Pak Choi, Paprika, Edamame etc.",
+      "group": "Nudeln & Gemüse",
+      "aisle": "Obst & Gemüse"
     },
     {
       "amount": 250,
       "unit": "ml",
-      "name": "Kokosmilch"
+      "name": "Kokosmilch",
+      "group": "Erdnusssauce",
+      "aisle": "Vorrat & Trockenes"
     },
     {
       "amount": 3,
       "unit": "gehäufte EL",
-      "name": "Erdnussbutter"
+      "name": "Erdnussbutter",
+      "group": "Erdnusssauce",
+      "aisle": "Vorrat & Trockenes"
     },
     {
       "amount": 1,
       "name": "Limette",
-      "note": "Saft"
+      "note": "Saft",
+      "group": "Erdnusssauce",
+      "aisle": "Obst & Gemüse"
     },
     {
       "amount": 1,
-      "name": "Knoblauchzehe"
+      "name": "Knoblauchzehe",
+      "group": "Erdnusssauce",
+      "aisle": "Obst & Gemüse"
     },
     {
       "amount": 1,
       "unit": "daumengroßes Stück",
-      "name": "Ingwer"
+      "name": "Ingwer",
+      "group": "Erdnusssauce",
+      "aisle": "Obst & Gemüse"
     },
     {
       "amount": 3,
       "unit": "EL",
-      "name": "Sojasauce"
+      "name": "Sojasauce",
+      "note": "am besten helle Sojasauce",
+      "group": "Erdnusssauce",
+      "aisle": "Gewürze & Öle"
     },
     {
       "amount": 1,
       "unit": "TL",
-      "name": "Crispy Chilli"
+      "name": "Crispy Chilli Öl",
+      "group": "Erdnusssauce",
+      "aisle": "Gewürze & Öle"
     },
     {
       "amount": 75,
       "unit": "ml",
       "name": "Nudelwasser",
-      "note": "50-100 ml"
+      "note": "50–100 ml",
+      "group": "Erdnusssauce"
+    },
+    {
+      "amount": 200,
+      "unit": "g",
+      "name": "Planted Chicken oder Naturtofu",
+      "note": "kein Räuchertofu",
+      "group": "Planted Chicken / Sesamtofu",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "amount": 2,
+      "unit": "EL",
+      "name": "Sojasauce",
+      "group": "Planted Chicken / Sesamtofu",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "amount": 1,
+      "unit": "EL",
+      "name": "Wasser",
+      "group": "Planted Chicken / Sesamtofu"
+    },
+    {
+      "amount": 0.5,
+      "unit": "TL",
+      "name": "Speisestärke",
+      "group": "Planted Chicken / Sesamtofu",
+      "aisle": "Backzutaten"
+    },
+    {
+      "amount": 1,
+      "unit": "EL",
+      "name": "Sesam",
+      "group": "Planted Chicken / Sesamtofu",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Öl zum Anbraten",
+      "note": "Sesamöl oder Rapsöl",
+      "group": "Planted Chicken / Sesamtofu",
+      "aisle": "Gewürze & Öle"
     },
     {
       "name": "Frühlingszwiebeln",
-      "group": "Optional"
+      "group": "Optional zum Toppen",
+      "aisle": "Obst & Gemüse"
     },
     {
       "name": "Koriander",
-      "group": "Optional"
+      "group": "Optional zum Toppen",
+      "aisle": "Obst & Gemüse"
     },
     {
       "name": "gehackte Erdnüsse",
-      "group": "Optional"
+      "group": "Optional zum Toppen",
+      "aisle": "Vorrat & Trockenes"
     },
     {
       "name": "Crispy Chilli Öl",
-      "group": "Optional"
+      "group": "Optional zum Toppen",
+      "aisle": "Gewürze & Öle"
     }
   ],
   "steps": [
-    "Wascht und schneidet das Gemüse in feine Streifen.",
-    "Schneidet den Tofu in 3-4 cm große Dreiecke und bratet diese in etwas Öl von allen Seiten an, bis sie goldbraun sind. Vermengt Wasser, Sojasauce und Stärke und löscht den Tofu damit ab. Gebt den Sesam darüber und lasst alles kurz braten, bis der Tofu glänzt und die Flüssigkeit verdampft ist. Stellt ihn beiseite.",
-    "Kocht die Nudeln nach Anleitung und fangt etwas vom Nudelwasser auf. Spült die Nudeln gründlich ab.",
-    "Gebt Kokosmilch, Erdnussbutter, Sojasauce, Knoblauch, Ingwer, Limettensaft und Crispy Chilli Öl in ein hohes Gefäß und püriert alles mit einem Pürierstab zu einer Sauce. Sollte die Sauce eher dickflüssig sein (Sie dickt in der Pfanne noch ordentlich ein!), gebt ihr 50-100ml Nudelwasser hinzu.",
-    "Gebt nun die Nudeln und das Gemüse in die Pfanne, gießt die Sauce hinein und lasst alles für einige Minuten kochen bis die Sauce sämig ist. Serviert die Nudeln mit Tofu, gehackten Erdnüssen, Crispy Chilli Öl und Frühlingszwiebeln oder Koriander."
+    "Das Gemüse waschen und in feine Streifen schneiden.",
+    "Planted Chicken oder in 3–4 cm große Dreiecke geschnittenen Naturtofu in etwas Öl von allen Seiten goldbraun anbraten. Wasser, Sojasauce und Speisestärke verrühren und damit ablöschen. Sesam darübergeben und kurz mitbraten, bis alles glänzt und die Flüssigkeit verdampft ist. Beiseitestellen.",
+    "Die Reisbandnudeln nach Packungsanleitung kochen, etwas Nudelwasser auffangen und die Nudeln gründlich abspülen.",
+    "Kokosmilch, Erdnussbutter, Sojasauce, Knoblauch, Ingwer, Limettensaft und Crispy Chilli Öl in ein hohes Gefäß geben und mit einem Pürierstab zu einer glatten Sauce pürieren. Falls sie sehr dickflüssig ist (sie dickt in der Pfanne noch nach), 50–100 ml warmes Nudelwasser unterrühren.",
+    "Nudeln und Gemüse in die Pfanne geben, die Sauce darübergießen und alles einige Minuten köcheln lassen, bis die Sauce sämig ist. Mit dem Planted Chicken bzw. Sesamtofu, gehackten Erdnüssen, Crispy Chilli Öl und Frühlingszwiebeln oder Koriander servieren."
   ],
+  "tips": "Für die Tofu-Variante empfiehlt Marry Kotter frischen Naturtofu (z. B. aus dem Asiamarkt oder Rewe Bio) statt Räuchertofu sowie helle Sojasauce (z. B. Lee Kum Kee). Statt Tofu oder Planted Chicken klappt auch Hähnchen oder komplett ohne Protein.",
   "image": "images/yummy/reisnudeln-in-cremiger-erdnusssauce-mit-planted-chicken.jpg",
   "aiGeneratedImage": false
 }
