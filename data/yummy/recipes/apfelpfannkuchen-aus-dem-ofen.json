@@ -1,0 +1,96 @@
+{
+  "id": "apfelpfannkuchen-aus-dem-ofen",
+  "world": "yummy",
+  "title": "Apfelpfannkuchen aus dem Ofen",
+  "subtitle": "Fluffiger, goldbrauner Blech-Pfannkuchen mit fruchtigen Apfelstücken und Zimt-Zucker – ganz ohne Wenden",
+  "category": "Frühstück",
+  "prepMinutes": 10,
+  "cookMinutes": 20,
+  "servings": 1,
+  "servingsLabel": "Blech",
+  "bakingPan": {
+    "type": "rect",
+    "sizeA": 37,
+    "sizeB": 45,
+    "label": "Backblech (ca. 37 × 45 cm)"
+  },
+  "image": "/images/yummy/apfelpfannkuchen-aus-dem-ofen.jpg",
+  "aiGeneratedImage": false,
+  "veggie": true,
+  "sourceNote": "Instagram (@foodwerk.de)",
+  "sourceUrl": "https://www.instagram.com/reel/DGpkf6xMm-7/",
+  "tags": [
+    "Ofengericht",
+    "Schnell",
+    "Hausmannskost"
+  ],
+  "ingredients": [
+    {
+      "name": "Milch",
+      "amount": 400,
+      "unit": "ml",
+      "group": "Pfannkuchenteig",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Weizenmehl",
+      "amount": 160,
+      "unit": "g",
+      "group": "Pfannkuchenteig",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Eier",
+      "amount": 2,
+      "unit": "Stück",
+      "group": "Pfannkuchenteig",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Zucker",
+      "amount": 3,
+      "unit": "EL",
+      "group": "Pfannkuchenteig",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "neutrales Öl",
+      "amount": 3,
+      "unit": "EL",
+      "note": "z. B. Sonnenblumenöl",
+      "group": "Pfannkuchenteig",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise",
+      "group": "Pfannkuchenteig",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Äpfel",
+      "amount": 2,
+      "unit": "Stück",
+      "note": "geschält, entkernt und in kleine Stücke geschnitten",
+      "group": "Pfannkuchenteig",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Zimt & Zucker",
+      "note": "nach Geschmack zum Bestreuen",
+      "group": "Topping",
+      "aisle": "Backzutaten"
+    }
+  ],
+  "steps": [
+    "Den Backofen auf 200 °C Ober-/Unterhitze vorheizen und ein Backblech mit hochwertigem Backpapier auslegen.",
+    "Zucker, Salz, Öl und Eier in einer Schüssel gut verrühren.",
+    "Mehl und Milch abwechselnd dazugeben und alles zu einem glatten, klümpchenfreien Teig verrühren.",
+    "Die Äpfel schälen, entkernen und in kleine Stücke schneiden.",
+    "Den Teig auf das vorbereitete Backblech gießen und die Apfelstücke gleichmäßig darauf verteilen.",
+    "Im vorgeheizten Ofen ca. 20 Minuten backen, bis der Pfannkuchen goldbraun ist.",
+    "Direkt warm mit Zimt und Zucker bestreuen, in Stücke schneiden (optional aufrollen) und genießen."
+  ],
+  "tips": "Unbedingt gutes, beschichtetes Backpapier (z. B. braune Bögen) verwenden, damit der dünne Pfannkuchen nach dem Backen nicht kleben bleibt. Auf einem kleineren Blech (z. B. 30 × 40 cm) wird der Pfannkuchen etwas dicker und braucht ggf. 2–3 Minuten länger."
+}
