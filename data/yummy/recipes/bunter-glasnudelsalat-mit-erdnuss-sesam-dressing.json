@@ -1,0 +1,139 @@
+{
+  "id": "bunter-glasnudelsalat-mit-erdnuss-sesam-dressing",
+  "world": "yummy",
+  "title": "Bunter Glasnudelsalat mit Erdnuss-Sesam-Dressing",
+  "subtitle": "Knackiger, farbenfroher Glasnudelsalat mit Rotkohl, Möhren, zweierlei Paprika, Mungbohnensprossen, Cashews und cremigem Erdnuss-Limetten-Dressing",
+  "category": "Salat",
+  "prepMinutes": 20,
+  "cookMinutes": 5,
+  "servings": 4,
+  "image": "/images/yummy/bunter-glasnudelsalat-mit-erdnuss-sesam-dressing.jpg",
+  "aiGeneratedImage": false,
+  "veggie": true,
+  "sourceNote": "Instagram (@_juleklein_)",
+  "sourceUrl": "https://www.instagram.com/reel/C87cwFTOWHw/",
+  "tags": [
+    "Asiatisch",
+    "Schnell",
+    "Sommer",
+    "Vegan"
+  ],
+  "ingredients": [
+    {
+      "name": "Glasnudeln",
+      "amount": 150,
+      "unit": "g",
+      "group": "Salat",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "kleiner Rotkohl",
+      "amount": 0.25,
+      "unit": "Stück",
+      "note": "fein gehobelt oder geschnitten",
+      "group": "Salat",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Möhren",
+      "amount": 2,
+      "unit": "Stück",
+      "note": "grob geraspelt",
+      "group": "Salat",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Mungbohnensprossen",
+      "amount": 1,
+      "unit": "Tasse",
+      "note": "ca. 100 g, frisch oder aus dem Glas",
+      "group": "Salat",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "gelbe Paprika",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "fein gewürfelt",
+      "group": "Salat",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "rote Paprika",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "fein gewürfelt",
+      "group": "Salat",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Frühlingszwiebeln",
+      "amount": 3,
+      "unit": "Stück",
+      "note": "2–3 Stück, in feine Ringe geschnitten",
+      "group": "Salat",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "frischer Koriander oder Thai-Basilikum",
+      "amount": 1,
+      "unit": "Handvoll",
+      "note": "grob gehackt",
+      "group": "Salat",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Cashewkerne",
+      "amount": 50,
+      "unit": "g",
+      "note": "grob gehackt, zum Toppen",
+      "group": "Salat",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Sesamöl",
+      "amount": 2,
+      "unit": "EL",
+      "group": "Erdnuss-Sesam-Dressing",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Erdnussmus",
+      "amount": 2,
+      "unit": "EL",
+      "note": "bei Nussallergie: Tahini",
+      "group": "Erdnuss-Sesam-Dressing",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Sojasauce",
+      "amount": 3,
+      "unit": "EL",
+      "group": "Erdnuss-Sesam-Dressing",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Knoblauch",
+      "amount": 1,
+      "unit": "Zehe",
+      "note": "optional, fein gepresst",
+      "group": "Erdnuss-Sesam-Dressing",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Limette",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "Saft (oder ½ Zitrone)",
+      "group": "Erdnuss-Sesam-Dressing",
+      "aisle": "Obst & Gemüse"
+    }
+  ],
+  "steps": [
+    "Die Glasnudeln nach Packungsanleitung in heißem Wasser ca. 4 Minuten einweichen bzw. garen, abgießen, kurz kalt abspülen und mit einer Küchenschere etwas kürzer schneiden.",
+    "Rotkohl sehr fein schneiden oder hobeln, Möhren raspeln, gelbe und rote Paprika fein würfeln, Frühlingszwiebeln in Ringe schneiden und Koriander bzw. Thai-Basilikum grob hacken.",
+    "Für das Dressing Sesamöl, Erdnussmus, Sojasauce, Limettensaft und nach Wunsch fein gepressten Knoblauch in einer kleinen Schüssel glatt verrühren (bei Bedarf mit 1–2 EL warmem Wasser geschmeidiger rühren).",
+    "Das vorbereitete Gemüse, die Mungbohnensprossen und die Glasnudeln in einer großen Schüssel mit dem Dressing gründlich vermengen. Mit gehackten Cashewkernen und frischen Kräutern toppen und servieren."
+  ],
+  "tips": "Für eine nussfreie Variante empfiehlt @_juleklein_ in den Kommentaren Tahini statt Erdnussmus. Wenn du es besonders würzig-cremig magst, einfach die anderthalbfache bis doppelte Menge Dressing anrühren – und bei Meal Prep Dressing sowie Cashews am besten erst kurz vor dem Essen zugeben."
+}
