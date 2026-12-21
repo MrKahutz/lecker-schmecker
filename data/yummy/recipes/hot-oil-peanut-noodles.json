@@ -1,0 +1,134 @@
+{
+  "id": "hot-oil-peanut-noodles",
+  "world": "yummy",
+  "title": "Hot-Oil Peanut Noodles",
+  "subtitle": "Ultraschnelle, cremig-würzige Reisbandnudeln mit heißem Öl über Erdnussbutter, Gochugaru-Chili, Knoblauch und Sesam",
+  "category": "Hauptgericht",
+  "prepMinutes": 5,
+  "cookMinutes": 5,
+  "servings": 2,
+  "image": "/images/yummy/hot-oil-peanut-noodles.jpg",
+  "aiGeneratedImage": false,
+  "veggie": true,
+  "sourceNote": "Instagram (@peacefoodsarah)",
+  "sourceUrl": "https://www.instagram.com/reel/DRh0-apDKtF/",
+  "tags": [
+    "Asiatisch",
+    "Pasta",
+    "Pfannengericht",
+    "Schnell",
+    "Vegan"
+  ],
+  "ingredients": [
+    {
+      "name": "Reisbandnudeln",
+      "amount": 250,
+      "unit": "g",
+      "group": "Nudeln & Hot-Oil-Sauce",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Erdnussbutter",
+      "amount": 2,
+      "unit": "EL",
+      "note": "oder Erdnussmus",
+      "group": "Nudeln & Hot-Oil-Sauce",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Chiliflocken",
+      "amount": 2,
+      "unit": "EL",
+      "note": "z. B. Gochugaru (mild-fruchtig); bei schärferen Flocken entsprechend weniger",
+      "group": "Nudeln & Hot-Oil-Sauce",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Frühlingszwiebeln",
+      "amount": 3,
+      "unit": "Stück",
+      "note": "in Ringe geschnitten",
+      "group": "Nudeln & Hot-Oil-Sauce",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Sesamsamen",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Nudeln & Hot-Oil-Sauce",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Knoblauch",
+      "amount": 5,
+      "unit": "Zehen",
+      "note": "fein gehackt oder gepresst",
+      "group": "Nudeln & Hot-Oil-Sauce",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Dattelsirup",
+      "amount": 1,
+      "unit": "EL",
+      "note": "alternativ etwas Zucker oder Ahornsirup",
+      "group": "Nudeln & Hot-Oil-Sauce",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Reisessig",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Nudeln & Hot-Oil-Sauce",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "dunkle Sojasauce",
+      "amount": 2,
+      "unit": "EL",
+      "group": "Nudeln & Hot-Oil-Sauce",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "neutrales Öl",
+      "amount": 100,
+      "unit": "ml",
+      "note": "z. B. Erdnuss- oder Rapsöl",
+      "group": "Nudeln & Hot-Oil-Sauce",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Nudelwasser",
+      "amount": 3,
+      "unit": "EL",
+      "note": "optional zum Cremigrühren",
+      "group": "Nudeln & Hot-Oil-Sauce"
+    },
+    {
+      "name": "Frühlingszwiebeln",
+      "note": "extra, in Ringen",
+      "group": "Zum Garnieren",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Limette",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "Saft nach Geschmack",
+      "group": "Zum Garnieren",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Crispy Chili Öl",
+      "note": "nach Geschmack",
+      "group": "Zum Garnieren",
+      "aisle": "Gewürze & Öle"
+    }
+  ],
+  "steps": [
+    "Die Reisbandnudeln in Salzwasser fast gar kochen (etwa 30 Sekunden kürzer als auf der Packung angegeben). Etwas Nudelwasser auffangen, die Nudeln abgießen und kurz kalt abspülen.",
+    "Erdnussbutter, Chiliflocken, Frühlingszwiebeln, Sesamsamen, Knoblauch, Dattelsirup, Reisessig und dunkle Sojasauce in eine kalte Pfanne (oder große hitzebeständige Schüssel) geben.",
+    "Das neutrale Öl in einem kleinen Topf stark erhitzen und vorsichtig über die kalte Mischung gießen, damit es zischt und die Aromen aufschließt. Alles direkt gut verrühren.",
+    "Die Nudeln dazugeben, in der Sauce wenden und bei schwacher Hitze kurz cremig ziehen lassen – bei Bedarf 2–3 EL Nudelwasser unterrühren. Mit extra Frühlingszwiebeln, frischem Limettensaft und Crispy Chili Öl servieren."
+  ],
+  "tips": "Durch das Übergießen der kalten Zutaten mit sehr heißem Öl entfalten Knoblauch, Sesam und Chili ihr volles Aroma, ohne bitter zu verbrennen. Für eine leichtere Variante lässt sich das Öl reduzieren und durch etwas mehr Nudelwasser oder Gemüsebrühe ersetzen. Schmeckt auch super mit angebratenem Tofu oder extra Gemüse."
+}
