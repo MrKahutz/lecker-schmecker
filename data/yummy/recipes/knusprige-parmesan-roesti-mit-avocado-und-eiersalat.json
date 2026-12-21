@@ -1,0 +1,89 @@
+{
+  "id": "knusprige-parmesan-roesti-mit-avocado-und-eiersalat",
+  "world": "yummy",
+  "title": "Knusprige Parmesan-Rösti mit Avocado & Eiersalat",
+  "subtitle": "Ofen-Rösti mit goldbrauner Parmesankruste, dünnen Avocadoscheiben und cremigem Eiersalat mit Essiggurken und Senf",
+  "category": "Hauptgericht",
+  "prepMinutes": 15,
+  "cookMinutes": 15,
+  "servings": 6,
+  "servingsLabel": "Rösti",
+  "image": "/images/yummy/knusprige-parmesan-roesti-mit-avocado-und-eiersalat.jpg",
+  "aiGeneratedImage": false,
+  "veggie": true,
+  "sourceNote": "Instagram (@fit_sophia_laetitia)",
+  "sourceUrl": "https://www.instagram.com/reel/DgVkbC4BqdG/",
+  "tags": [
+    "Ofengericht",
+    "Schnell",
+    "Veggie"
+  ],
+  "ingredients": [
+    {
+      "name": "Rösti",
+      "amount": 1,
+      "unit": "Packung",
+      "note": "z. B. Pahmeyer, 6 Stück",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Parmesan",
+      "amount": 80,
+      "unit": "g",
+      "note": "gerieben",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Eier",
+      "amount": 3,
+      "unit": "Stück",
+      "note": "wachsweich gekocht",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Avocado",
+      "amount": 1,
+      "unit": "Stück",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "scharfer Senf",
+      "amount": 1,
+      "unit": "TL",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Mayonnaise",
+      "amount": 2,
+      "unit": "EL",
+      "note": "1–2 EL",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Essiggurken",
+      "amount": 2,
+      "unit": "Stück",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Petersilie",
+      "note": "etwas, frisch",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Salz & Pfeffer",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "frische Microgreens",
+      "note": "optional zum Servieren",
+      "aisle": "Obst & Gemüse"
+    }
+  ],
+  "steps": [
+    "Ein Backblech mit Backpapier belegen. Den geriebenen Parmesan in sechs kleinen Häufchen darauf verteilen, je ein Rösti daraufsetzen und leicht andrücken. Bei 200 °C ca. 15 Minuten im Ofen knusprig backen.",
+    "Für den Eiersalat die wachsweich gekochten Eier, eine halbe Avocado, Essiggurken, Petersilie, Senf, Mayonnaise, Salz und Pfeffer auf ein Brett geben. Alles zusammen mit einem Messer klein hacken und dabei vermengen. Die andere Avocadohälfte in dünne Scheiben schneiden.",
+    "Die Rösti aus dem Ofen holen, zuerst mit den Avocadoscheiben belegen und dann den Eiersalat darauf verteilen. Wer mag, gibt noch frische Microgreens darüber."
+  ],
+  "tips": "Für perfekt wachsweiche Eier zimmerwarme Eier 6,5 Minuten in kochendem Wasser garen."
+}
