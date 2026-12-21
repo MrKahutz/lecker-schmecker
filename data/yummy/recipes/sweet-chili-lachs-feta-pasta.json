@@ -1,0 +1,134 @@
+{
+  "id": "sweet-chili-lachs-feta-pasta",
+  "world": "yummy",
+  "title": "Sweet-Chili-Lachs-Feta-Pasta",
+  "subtitle": "Cremige Farfalle mit honig-gewürztem Lachs, Sweet-Chili-Sauce, Frischkäse, Feta und frischem Rucola – warm oder kalt als Nudelsalat",
+  "category": "Hauptgericht",
+  "prepMinutes": 10,
+  "cookMinutes": 15,
+  "servings": 3,
+  "image": "/images/yummy/sweet-chili-lachs-feta-pasta.jpg",
+  "aiGeneratedImage": false,
+  "veggie": false,
+  "sourceNote": "Instagram (@kirstyfletcher)",
+  "sourceUrl": "https://www.instagram.com/reel/DMppI6nIUrz/",
+  "tags": [
+    "Pasta",
+    "Schnell"
+  ],
+  "ingredients": [
+    {
+      "name": "Pasta",
+      "amount": 150,
+      "unit": "g",
+      "note": "z. B. Farfalle (ungekocht gewogen)",
+      "group": "Pasta & Lachs",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Lachsfilets",
+      "amount": 2,
+      "unit": "Stück",
+      "note": "ohne Gräten",
+      "group": "Pasta & Lachs",
+      "aisle": "Fleisch & Fisch"
+    },
+    {
+      "name": "flüssiger Honig",
+      "amount": 10,
+      "unit": "g",
+      "note": "ca. 2 TL zum Glasieren des Lachses",
+      "group": "Pasta & Lachs",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Paprikapulver",
+      "amount": 0.5,
+      "unit": "TL",
+      "group": "Pasta & Lachs",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Chilipulver",
+      "amount": 0.5,
+      "unit": "TL",
+      "group": "Pasta & Lachs",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Zwiebelgranulat",
+      "amount": 0.5,
+      "unit": "TL",
+      "group": "Pasta & Lachs",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Knoblauchpulver",
+      "amount": 0.5,
+      "unit": "TL",
+      "group": "Pasta & Lachs",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "gemischte Kräuter",
+      "amount": 0.5,
+      "unit": "TL",
+      "note": "getrocknet",
+      "group": "Pasta & Lachs",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Salz & Pfeffer",
+      "note": "je 1 Prise",
+      "group": "Pasta & Lachs",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Frischkäse",
+      "amount": 50,
+      "unit": "g",
+      "note": "im Original Light-Frischkäse",
+      "group": "Sauce & Toppings",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Mayonnaise",
+      "amount": 30,
+      "unit": "g",
+      "note": "im Original Light-Mayo",
+      "group": "Sauce & Toppings",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Sweet-Chili-Sauce",
+      "amount": 30,
+      "unit": "g",
+      "group": "Sauce & Toppings",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Feta",
+      "amount": 20,
+      "unit": "g",
+      "note": "zerbröckelt",
+      "group": "Sauce & Toppings",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Rucola",
+      "amount": 1,
+      "unit": "Handvoll",
+      "note": "grob gehackt",
+      "group": "Sauce & Toppings",
+      "aisle": "Obst & Gemüse"
+    }
+  ],
+  "steps": [
+    "Die Pasta nach Packungsanleitung in Salzwasser al dente kochen und abgießen (für die kalte Nudelsalat-Variante kurz kalt abschrecken und abkühlen lassen).",
+    "Die Lachsfilets mit Honig bestreichen und rundherum mit Paprikapulver, Chilipulver, Zwiebelgranulat, Knoblauchpulver, gemischten Kräutern sowie Salz und Pfeffer würzen.",
+    "Den Lachs im Airfryer bei 180 °C ca. 10 Minuten (oder im Ofen bei 200 °C ca. 12 Minuten bzw. in der Pfanne) gar und leicht karamellisiert garen.",
+    "Die gekochte Pasta in eine große Schüssel geben. Den gegarten Lachs daraufsetzen, grob gehackten Rucola, Frischkäse, Mayonnaise und Sweet-Chili-Sauce hinzufügen und den Feta darüberbröckeln.",
+    "Alles mit einer Gabel gut durchmengen, dabei den Lachs in mundgerechte Stücke zerpflücken, bis eine cremige Sauce alles überzieht. Warm oder gekühlt als Nudelsalat servieren."
+  ],
+  "tips": "Schmeckt sowohl warm als auch kalt – @kirstyfletcher findet sie in den Kommentaren sogar kalt als cremigen Nudelsalat am leckersten (ideal zum Vorbereiten). Nährwerte laut Original mit Light-Produkten: ca. 412 kcal, 25 g Protein, 48 g KH, 12 g Fett pro Portion."
+}
