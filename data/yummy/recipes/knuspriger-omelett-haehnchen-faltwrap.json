@@ -1,0 +1,108 @@
+{
+  "id": "knuspriger-omelett-haehnchen-faltwrap",
+  "world": "yummy",
+  "title": "Knuspriger Omelett-Hähnchen-Faltwrap",
+  "subtitle": "Gefalteter Tortilla-Wrap auf einer dünnen Omelett-Schicht mit gewürztem Hähnchen, Avocado, Käse, Frischkäse, Tomate und Salat – in unter 30 Minuten",
+  "category": "Hauptgericht",
+  "prepMinutes": 10,
+  "cookMinutes": 18,
+  "servings": 1,
+  "servingsLabel": "Wrap",
+  "image": "/images/yummy/knuspriger-omelett-haehnchen-faltwrap.jpg",
+  "aiGeneratedImage": false,
+  "veggie": false,
+  "sourceNote": "Instagram (@paula.singele)",
+  "sourceUrl": "https://www.instagram.com/reel/DMGlAzgN17S/",
+  "tags": [
+    "Wraps",
+    "Pfannengericht",
+    "Schnell"
+  ],
+  "ingredients": [
+    {
+      "name": "großer Weizen-Tortilla",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "gekauft oder selbst gemacht (siehe Tipp)",
+      "group": "Wrap & Omelett",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Eier",
+      "amount": 2,
+      "unit": "Stück",
+      "group": "Wrap & Omelett",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Hähnchenbrustfilet",
+      "amount": 120,
+      "unit": "g",
+      "note": "kleine Portion, nach Bedarf",
+      "group": "Hähnchen & Füllung",
+      "aisle": "Fleisch & Fisch"
+    },
+    {
+      "name": "Öl",
+      "amount": 1,
+      "unit": "EL",
+      "note": "zum Würzen und Braten",
+      "group": "Hähnchen & Füllung",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Salz, Pfeffer, Knoblauch, Paprikapulver & Kräutermischung",
+      "note": "zum Würzen des Hähnchens",
+      "group": "Hähnchen & Füllung",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Avocado",
+      "amount": 0.5,
+      "unit": "Stück",
+      "note": "gewürfelt",
+      "group": "Hähnchen & Füllung",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Scheibenkäse",
+      "amount": 1,
+      "unit": "Scheibe",
+      "note": "1–2 Scheiben nach Geschmack",
+      "group": "Hähnchen & Füllung",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Frischkäse",
+      "amount": 1,
+      "unit": "EL",
+      "group": "Hähnchen & Füllung",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Tomate",
+      "amount": 0.5,
+      "unit": "Stück",
+      "note": "in Scheiben",
+      "group": "Hähnchen & Füllung",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Salat",
+      "amount": 2,
+      "unit": "Blätter",
+      "note": "z. B. Romana- oder Eisbergsalat",
+      "group": "Hähnchen & Füllung",
+      "aisle": "Obst & Gemüse"
+    }
+  ],
+  "steps": [
+    "Das Hähnchenbrustfilet mit Öl, Salz, Pfeffer, Knoblauch, Paprikapulver und einer Kräutermischung würzen. Im Airfryer bei 180 °C 8 Minuten pro Seite garen (alternativ in der Pfanne rundherum goldbraun anbraten) und anschließend in kleine Würfel schneiden.",
+    "Die 2 Eier verquirlen, leicht salzen und in eine vorgeheizte, leicht gefettete Pfanne gießen, sodass ein dünnes Omelett entsteht.",
+    "Solange das Ei oben noch leicht feucht ist, den Tortilla direkt darauflegen und sanft andrücken, damit beides zusammenhaftet. Mit einem Pfannenwender wenden, sodass der Tortilla unten liegt, kurz weiterbraten und mit der Ei-Seite nach oben auf einen Teller legen.",
+    "Den Tortilla von der unteren Kante bis zur Mitte hin einmal gerade einschneiden, sodass 4 gedachte Quadranten entstehen.",
+    "Die 4 Viertel belegen: unten links den Scheibenkäse, oben links Frischkäse und Tomatenscheiben, oben rechts die Salatblätter und unten rechts Avocado- sowie Hähnchenwürfel.",
+    "Beginnend unten links im Uhrzeigersinn Viertel für Viertel zu einem kompakten Dreieck zusammenfalten. Den Wrap in der trockenen Pfanne von beiden Seiten 2 Minuten goldbraun und knusprig anrösten, halbieren und sofort genießen."
+  ],
+  "tips": "Selbstgemachte Tortillas (Bonus-Rezept von @paula.singele aus den Kommentaren): 250 g Mehl, 5 g Salz, 3 EL Öl und ca. 100 ml kaltes Wasser zu einem glatten Teig verkneten, 15–30 Min. gekühlt ruhen lassen, in Kugeln teilen (10 Min. ruhen lassen), hauchdünn ausrollen und in einer trockenen heißen Pfanne ca. 1 Min. je Seite backen, bis Blasen entstehen. Gestapelt unter einem sauberen Küchentuch weich halten (1 Woche im Kühlschrank oder 1 Monat tiefgekühlt haltbar)."
+}
