@@ -1,0 +1,145 @@
+{
+  "id": "ofenblech-mexican-bowl",
+  "world": "yummy",
+  "title": "Ofenblech Mexican Bowl",
+  "subtitle": "Geröstete Süßkartoffelwürfel, schwarze Bohnen, Mais und rote Zwiebeln vom Blech – getoppt mit Avocado, Cherrytomaten, Tortilla-Chips und Chipotle-Limetten-Dressing",
+  "category": "Hauptgericht",
+  "prepMinutes": 10,
+  "cookMinutes": 25,
+  "servings": 3,
+  "image": "/images/yummy/ofenblech-mexican-bowl.jpg",
+  "aiGeneratedImage": false,
+  "veggie": true,
+  "sourceNote": "Instagram (@nourishbyanna)",
+  "sourceUrl": "https://www.instagram.com/reel/DRUxA5LiKVA/",
+  "tags": [
+    "Ofengericht",
+    "Tex-Mex",
+    "Vegan"
+  ],
+  "ingredients": [
+    {
+      "name": "Süßkartoffeln",
+      "amount": 280,
+      "unit": "g",
+      "note": "in kleine Würfel geschnitten",
+      "group": "Vom Backblech",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Mais",
+      "amount": 1,
+      "unit": "Glas",
+      "note": "abgetropft",
+      "group": "Vom Backblech",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "schwarze Bohnen",
+      "amount": 1,
+      "unit": "Glas",
+      "note": "abgegossen und gründlich abgespült",
+      "group": "Vom Backblech",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "rote Zwiebel",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "halbiert und in Ringe geschnitten",
+      "group": "Vom Backblech",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 2,
+      "unit": "EL",
+      "group": "Vom Backblech",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Tortilla-Chips",
+      "amount": 35,
+      "unit": "g",
+      "note": "grob zerbröselt",
+      "group": "Frische Toppings",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Cherrytomaten",
+      "amount": 150,
+      "unit": "g",
+      "note": "geviertelt",
+      "group": "Frische Toppings",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Avocado",
+      "amount": 0.5,
+      "unit": "Stück",
+      "note": "große (oder 1 kleine), gewürfelt",
+      "group": "Frische Toppings",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "frischer Koriander",
+      "amount": 10,
+      "unit": "g",
+      "note": "klein gehackt",
+      "group": "Frische Toppings",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Limette",
+      "amount": 0.5,
+      "unit": "Stück",
+      "note": "Saft",
+      "group": "Dressing",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 3,
+      "unit": "EL",
+      "group": "Dressing",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Sojajoghurt",
+      "amount": 1.5,
+      "unit": "EL",
+      "note": "oder Naturjoghurt",
+      "group": "Dressing",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Paprikapulver",
+      "amount": 0.5,
+      "unit": "TL",
+      "group": "Dressing",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Chipotle-Chiliflocken",
+      "amount": 0.5,
+      "unit": "TL",
+      "group": "Dressing",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Salz",
+      "amount": 0.5,
+      "unit": "TL",
+      "note": "nach Geschmack",
+      "group": "Dressing",
+      "aisle": "Gewürze & Öle"
+    }
+  ],
+  "steps": [
+    "Den Backofen auf 200 °C Umluft vorheizen. Süßkartoffeln in kleine Würfel schneiden, die rote Zwiebel halbieren und in Ringe schneiden. Mais abgießen und schwarze Bohnen gründlich abspülen, bis keine Bläschen mehr zu sehen sind.",
+    "Süßkartoffeln, Zwiebeln, Mais und schwarze Bohnen mit 2 EL Olivenöl auf einem Backblech verteilen und 25 Minuten im vorgeheizten Ofen rösten.",
+    "Inzwischen Koriander klein hacken, Cherrytomaten vierteln, Avocado würfeln und die Tortilla-Chips grob zerbröseln.",
+    "Alle frischen Toppings zusammen mit den Dressing-Zutaten (Limettensaft, 3 EL Olivenöl, Sojajoghurt, Paprikapulver, Chipotle-Chiliflocken und Salz) direkt auf das Blech oder in eine große Schüssel geben, alles gut durchmischen und sofort genießen."
+  ],
+  "tips": "Schmeckt pur als Bowl, in Mini-Romanasalat-Blättern für extra Crunch oder eingerollt im Tortilla-Wrap. Statt Süßkartoffeln funktionieren auch normale Kartoffeln super."
+}
