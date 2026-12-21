@@ -1,0 +1,160 @@
+{
+  "id": "ofen-gnocchi-salat-mit-burrata",
+  "world": "yummy",
+  "title": "Ofen-Gnocchi-Salat mit Burrata",
+  "subtitle": "Knusprige Süßkartoffel-Gnocchi und geröstetes Ofengemüse auf Rucola mit cremiger Burrata, Oliven, getrockneten Tomaten, Pinienkernen und Balsamico-Dressing",
+  "category": "Salat",
+  "prepMinutes": 10,
+  "cookMinutes": 25,
+  "servings": 3,
+  "image": "/images/yummy/ofen-gnocchi-salat-mit-burrata.jpg",
+  "aiGeneratedImage": false,
+  "veggie": true,
+  "sourceNote": "Instagram (@fit_sophia_laetitia)",
+  "sourceUrl": "https://www.instagram.com/reel/C7PH-Ogsn9S/",
+  "tags": [
+    "Italienisch",
+    "Ofengericht",
+    "Sommer",
+    "Veggie"
+  ],
+  "ingredients": [
+    {
+      "name": "Süßkartoffel-Gnocchi",
+      "amount": 1,
+      "unit": "Packung",
+      "note": "ca. 400–500 g (z. B. bei Rewe oder Knuspr)",
+      "group": "Vom Backblech",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Spitzpaprika",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "klein geschnitten",
+      "group": "Vom Backblech",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Zucchini",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "klein gewürfelt",
+      "group": "Vom Backblech",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Schalotte",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "in Streifen geschnitten",
+      "group": "Vom Backblech",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 2,
+      "unit": "EL",
+      "note": "zum Marinieren fürs Blech",
+      "group": "Vom Backblech",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Salz & Pfeffer",
+      "note": "zum Würzen",
+      "group": "Vom Backblech",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Rucola",
+      "amount": 2,
+      "unit": "Handvoll",
+      "group": "Salat & Burrata",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Burrata",
+      "amount": 1,
+      "unit": "Stück",
+      "group": "Salat & Burrata",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Kirschtomaten",
+      "amount": 8,
+      "unit": "Stück",
+      "note": "halbiert",
+      "group": "Salat & Burrata",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "grüne Oliven",
+      "amount": 1,
+      "unit": "Handvoll",
+      "note": "halbiert",
+      "group": "Salat & Burrata",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "getrocknete Tomaten",
+      "amount": 1,
+      "unit": "Handvoll",
+      "note": "in Streifen geschnitten",
+      "group": "Salat & Burrata",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Pinienkerne",
+      "amount": 1,
+      "unit": "Handvoll",
+      "note": "trocken geröstet",
+      "group": "Salat & Burrata",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Knoblauch",
+      "amount": 1,
+      "unit": "Zehe",
+      "note": "fein gehackt",
+      "group": "Salat & Burrata",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 3,
+      "unit": "EL",
+      "note": "nach Geschmack",
+      "group": "Dressing",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Balsamico Bianco",
+      "amount": 2,
+      "unit": "EL",
+      "note": "nach Geschmack",
+      "group": "Dressing",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Ahornsirup",
+      "amount": 1,
+      "unit": "TL",
+      "group": "Dressing",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Salz & Pfeffer",
+      "note": "nach Geschmack",
+      "group": "Dressing",
+      "aisle": "Gewürze & Öle"
+    }
+  ],
+  "steps": [
+    "Den Backofen auf 220 °C vorheizen. Zucchini, Spitzpaprika und Schalotte klein schneiden und zusammen mit den Süßkartoffel-Gnocchi auf einem mit Backpapier belegten Backblech verteilen.",
+    "Alles mit Olivenöl, Salz und Pfeffer marinieren und ca. 25 Minuten im vorgeheizten Ofen backen, bis die Gnocchi außen knusprig und das Gemüse gar sind.",
+    "Inzwischen die Pinienkerne in einer trockenen Pfanne goldbraun rösten, Kirschtomaten und Oliven halbieren, getrocknete Tomaten in Streifen schneiden und die Knoblauchzehe fein hacken.",
+    "Das warme Ofengemüse und die knusprigen Gnocchi zusammen mit Rucola, Kirschtomaten, Oliven, getrockneten Tomaten, Pinienkernen, Knoblauch und der Burrata in eine große Salatschüssel geben.",
+    "Die Burrata mit zwei Gabeln auseinanderziehen. Die Zutaten für das Dressing (Olivenöl, Balsamico Bianco, Ahornsirup, Salz und Pfeffer) vermengen, über den Salat geben und nach Geschmack direkt so servieren oder locker durchmischen."
+  ],
+  "tips": "Süßkartoffel-Gnocchi gibt es u. a. bei Rewe oder Knuspr – normale Gnocchi funktionieren natürlich genauso gut. Statt Rucola passt auch frischer Babyspinat prima."
+}
