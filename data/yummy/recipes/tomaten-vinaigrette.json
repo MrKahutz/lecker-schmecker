@@ -1,0 +1,80 @@
+{
+  "id": "tomaten-vinaigrette",
+  "world": "yummy",
+  "title": "Tomaten-Vinaigrette",
+  "subtitle": "Cremiges Sommer-Dressing aus reifer Tomate, frischem Basilikum, Dijon-Senf, Honig und Olivenöl",
+  "category": "Sonstiges",
+  "prepMinutes": 5,
+  "cookMinutes": 0,
+  "servings": 1,
+  "servingsLabel": "Glas",
+  "image": "/images/yummy/tomaten-vinaigrette.jpg",
+  "aiGeneratedImage": false,
+  "veggie": true,
+  "sourceNote": "Instagram (@chefreillymeehan)",
+  "sourceUrl": "https://www.instagram.com/p/DayM3q_Rlle/",
+  "tags": [
+    "Sommer",
+    "Schnell",
+    "Veggie"
+  ],
+  "ingredients": [
+    {
+      "name": "große rote Tomate",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "reif, z. B. Ochsenherz- oder Fleischtomate",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Rotweinessig",
+      "amount": 120,
+      "unit": "ml",
+      "note": "oder weißer Balsamico (½ Cup)",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Knoblauch",
+      "amount": 1,
+      "unit": "Zehe",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "frisches Basilikum",
+      "amount": 10,
+      "unit": "Blätter",
+      "note": "8–12 Blätter",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Honig",
+      "amount": 1,
+      "unit": "EL",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Dijon-Senf",
+      "amount": 1,
+      "unit": "EL",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 360,
+      "unit": "ml",
+      "note": "oder 50/50 mit neutralem Öl wie Rapsöl (1½ Cups)",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Salz & Pfeffer",
+      "note": "nach Geschmack",
+      "aisle": "Gewürze & Öle"
+    }
+  ],
+  "steps": [
+    "Die Tomate waschen, den Strunk entfernen und grob zerteilen. Die Knoblauchzehe schälen.",
+    "Tomate, Essig, Knoblauch, Basilikum, Honig, Dijon-Senf, Olivenöl sowie Salz und Pfeffer in einen Standmixer geben.",
+    "Alles auf hoher Stufe glatt und cremig pürieren, abschmecken und in ein sauberes Schraubglas füllen."
+  ],
+  "tips": "Passt super als Basis für jeden Sommersalat oder als Finish über gegrilltem Gemüse. Hält sich im Kühlschrank 1–2 Wochen (vor dem Servieren kurz schütteln)."
+}
