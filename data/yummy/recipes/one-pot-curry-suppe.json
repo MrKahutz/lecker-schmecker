@@ -4,76 +4,93 @@
   "title": "One-Pot-Curry-Suppe",
   "subtitle": "Cremige Kokos-Curry-Suppe mit veganen Dumplings, Champignons, Zuckererbsen und Chiliöl",
   "category": "Suppe",
-  "prepMinutes": 10,
+  "prepMinutes": 5,
   "cookMinutes": 15,
   "servings": 4,
-  "sourceUrl": "https://www.instagram.com/reel/DDC5AMasqYD/?igsh=OG0yMHRzem5jMDg3",
+  "sourceNote": "Instagram (@fit_sophia_laetitia)",
+  "sourceUrl": "https://www.instagram.com/reel/DDC5AMasqYD/",
   "tags": [
+    "Asiatisch",
     "Curry",
     "Dumplings",
+    "One-Pot",
     "Schnell",
-    "Veggie"
+    "Vegan"
   ],
   "veggie": true,
   "ingredients": [
     {
       "name": "Vegane Dumplings",
       "amount": 600,
-      "unit": "g"
+      "unit": "g",
+      "note": "tiefgekühlt (TK), direkt gefroren verwenden",
+      "aisle": "Vorrat & Trockenes"
     },
     {
       "name": "Kokosmilch",
       "amount": 1,
-      "unit": "Dose"
+      "unit": "Dose",
+      "aisle": "Vorrat & Trockenes"
     },
     {
       "name": "Gelbe Curry Paste",
       "amount": 1.5,
       "unit": "EL",
-      "note": "1–2 EL"
+      "note": "1–2 EL",
+      "aisle": "Gewürze & Öle"
     },
     {
       "name": "Wasser",
       "amount": 400,
-      "unit": "ml"
+      "unit": "ml",
+      "note": "oder Gemüsebrühe"
     },
     {
       "name": "Sojasauce",
       "amount": 2.5,
       "unit": "EL",
-      "note": "2–3 EL"
+      "note": "2–3 EL",
+      "aisle": "Gewürze & Öle"
     },
     {
       "name": "Champignons",
       "amount": 150,
-      "unit": "g"
+      "unit": "g",
+      "note": "in Scheiben",
+      "aisle": "Obst & Gemüse"
     },
     {
       "name": "Zuckererbsen",
       "amount": 100,
-      "unit": "g"
+      "unit": "g",
+      "aisle": "Obst & Gemüse"
     },
     {
       "name": "Paprika",
       "amount": 1,
-      "unit": "Stück"
+      "unit": "Stück",
+      "note": "in Streifen",
+      "aisle": "Obst & Gemüse"
     },
     {
       "name": "Zitronengras",
       "amount": 1,
-      "unit": "Stängel"
+      "unit": "Stängel",
+      "aisle": "Obst & Gemüse"
     },
     {
       "name": "Chiliöl",
-      "note": "zum Servieren"
+      "note": "zum Servieren",
+      "aisle": "Gewürze & Öle"
     }
   ],
   "steps": [
-    "Gemüse klein schneiden.",
-    "Zusammen mit den Dumplings und dem Zitronengras in einen Topf geben.",
-    "Mit Kokosmilch, Curry Paste, Wasser und Sojasauce kurz einkochen.",
-    "Nochmal abschmecken und mit Chiliöl servieren."
+    "Champignons in Scheiben, Paprika in Streifen und Zuckererbsen mundgerecht schneiden; Zitronengras grob teilen.",
+    "Gemüse zusammen mit den tiefgekühlten Dumplings und dem Zitronengras in einen großen Topf geben.",
+    "Kokosmilch, gelbe Currypaste, Wasser (oder Gemüsebrühe) und Sojasauce zugeben, gut verrühren und 10–15 Minuten sanft einkochen lassen, bis die Dumplings innen komplett heiß sind.",
+    "Zitronengras entfernen, die Suppe nochmals abschmecken (optional mit einem Spritzer Limettensaft) und mit Chiliöl servieren."
   ],
+  "tips": "Wichtig aus den Kommentaren: Unbedingt tiefgekühlte (TK-)Dumplings verwenden – frische aus dem Kühlregal zerfallen beim Mitkochen leicht (diese lieber separat anbraten und erst zum Schluss zugeben). Nach 10 Minuten kurz an einem Dumpling testen, ob es innen schon heiß ist.",
   "image": "images/yummy/one-pot-curry-suppe.jpg",
   "aiGeneratedImage": true
 }
