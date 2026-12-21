@@ -1,0 +1,119 @@
+{
+  "id": "ofen-ratatouille-mit-linsen-und-burrata",
+  "world": "yummy",
+  "title": "Ofen-Ratatouille mit Linsen & Burrata",
+  "subtitle": "Aromatisch geröstete Aubergine und Zucchini mit Tomaten, braunen Linsen, frischen Kräutern und cremiger Burrata",
+  "category": "Hauptgericht",
+  "prepMinutes": 10,
+  "cookMinutes": 40,
+  "servings": 2,
+  "image": "/images/yummy/ofen-ratatouille-mit-linsen-und-burrata.jpg",
+  "aiGeneratedImage": false,
+  "veggie": true,
+  "sourceNote": "Instagram (@fit_sophia_laetitia)",
+  "sourceUrl": "https://www.instagram.com/reel/C6OwHfuMgUZ/",
+  "tags": [
+    "Italienisch",
+    "Ofengericht",
+    "Sommer",
+    "Veggie"
+  ],
+  "ingredients": [
+    {
+      "name": "Aubergine",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "in grobe Stücke geschnitten",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Zucchini",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "in grobe Stücke geschnitten",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Zwiebel",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "in grobe Stücke geschnitten",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Knoblauch",
+      "amount": 4,
+      "unit": "Zehen",
+      "note": "4–5 Zehen, abgezogen und fein gehackt",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 3,
+      "unit": "EL",
+      "note": "zum Marinieren",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Paprikapulver edelsüß",
+      "amount": 1,
+      "unit": "TL",
+      "note": "nach Geschmack",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Salz & Pfeffer",
+      "note": "nach Geschmack",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "gehackte Tomaten",
+      "amount": 2,
+      "unit": "Dosen",
+      "note": "in Stücken (à ca. 400 g)",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "braune Linsen",
+      "amount": 1,
+      "unit": "Dose",
+      "note": "abgegossen und abgespült",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Ahornsirup",
+      "amount": 1,
+      "unit": "TL",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "frische Petersilie",
+      "amount": 0.5,
+      "unit": "Bund",
+      "note": "gehackt",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "frisches Basilikum",
+      "amount": 0.5,
+      "unit": "Bund",
+      "note": "gehackt",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Burrata",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "1–2 Stück zum Servieren",
+      "aisle": "Kühlregal & Milch"
+    }
+  ],
+  "steps": [
+    "Den Backofen auf 220 °C vorheizen. Aubergine, Zucchini und Zwiebel in grobe Stücke schneiden. Den Knoblauch abziehen und fein hacken.",
+    "Das Gemüse mit dem Knoblauch in eine große Auflaufform geben und kräftig mit Olivenöl, Salz, Pfeffer und Paprikapulver edelsüß marinieren.",
+    "Bei 220 °C ca. 30 Minuten im vorgeheizten Ofen rösten.",
+    "Abgespülte braune Linsen, stückige Tomaten und Ahornsirup dazugeben, gut untermischen und nochmals 10 Minuten im Ofen backen.",
+    "Frische Petersilie und Basilikum hacken, unter das heiße Ofengemüse heben, nochmals abschmecken und mit Burrata servieren."
+  ],
+  "tips": "Schmeckt mit knusprigem Brot warm genial und am nächsten Tag auch kalt richtig gut. Statt brauner Linsen funktionieren laut Kommentaren auch Kichererbsen prima."
+}
