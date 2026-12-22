@@ -8,6 +8,8 @@
   "cookMinutes": 25,
   "servings": 12,
   "servingsLabel": "Stück",
+  "image": "/images/gitti/schoko-muffins-mit-trockenfruechten.jpg",
+  "aiGeneratedImage": true,
   "veggie": true,
   "originalImages": [
     "/images/gitti/originals/schoko-muffins-mit-trockenfruechten-original.jpg"

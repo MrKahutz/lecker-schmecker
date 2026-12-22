@@ -8,6 +8,8 @@
   "cookMinutes": 15,
   "servings": 4,
   "servingsLabel": "Portionen",
+  "image": "/images/gitti/quarkkuechlein-mit-haferflocken.jpg",
+  "aiGeneratedImage": true,
   "veggie": true,
   "originalImages": [
     "/images/gitti/originals/quarkkuechlein-mit-haferflocken-original.jpg"
