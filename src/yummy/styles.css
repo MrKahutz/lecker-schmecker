@@ -1489,9 +1489,46 @@ img {
   background: var(--surface);
 }
 
+.y-cook-title-wrap {
+  min-width: 0;
+  flex: 1;
+}
+
+.y-cook-title {
+  font-weight: 500;
+  font-size: 0.94rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.y-cook-sub {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  margin-top: 2px;
+}
+
+.y-cook-scale-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
 .y-cook-progress {
   height: 2px;
   background: var(--surface-control);
+  flex-shrink: 0;
 }
 
 .y-cook-progress-fill {
@@ -1500,23 +1537,286 @@ img {
   transition: width var(--dur-base) var(--ease-out);
 }
 
-.y-cook-stage {
+.y-cook-body {
   flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.y-cook-body.has-aside {
+  grid-template-columns: minmax(0, 1fr) clamp(250px, 35vw, 350px);
+}
+
+.y-cook-stage {
+  min-height: 0;
+  overflow-y: auto;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  max-width: 760px;
-  width: 100%;
-  margin: 0 auto;
-  padding: 28px 24px;
+  padding: 28px 32px;
   touch-action: pan-y;
+}
+
+.y-cook-stage-inner {
+  max-width: 720px;
+  width: 100%;
+  margin: auto;
 }
 
 .y-cook-text {
   font-family: var(--font-display);
-  font-size: clamp(1.4rem, 3.2vw, 2rem);
+  font-size: clamp(1.35rem, 2.8vw, 1.95rem);
   line-height: 1.5;
   margin: 12px 0 0;
+}
+
+/* Side Ingredients Panel (Tablet / Fold / Desktop) */
+.y-cook-aside {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.y-cook-aside-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 18px 12px;
+  border-bottom: 1px solid var(--line);
+  flex-shrink: 0;
+}
+
+.y-cook-aside-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.y-cook-aside-sub {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 3px;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.y-cook-aside-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 14px 14px 24px;
+}
+
+.y-cook-aside-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.y-cook-aside-section.is-current {
+  padding: 10px 10px 12px;
+  margin-bottom: 14px;
+  border-radius: var(--r-card);
+  background: var(--accent-soft);
+  border: 1px solid color-mix(in srgb, var(--accent) 26%, transparent);
+}
+
+.y-cook-aside-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent-strong);
+  padding: 0 4px;
+}
+
+.y-cook-aside-eyebrow.is-muted {
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+
+.y-cook-aside-group + .y-cook-aside-group {
+  margin-top: 12px;
+}
+
+.y-cook-group-label {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  padding: 2px 6px 4px;
+}
+
+.y-cook-ing-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.y-cook-ing-row {
+  margin: 0;
+}
+
+.y-cook-ing-btn {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 7px 8px;
+  border: none;
+  border-left: 2px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ink);
+  text-align: left;
+  font-size: 0.87rem;
+  line-height: 1.38;
+  cursor: pointer;
+  transition: background var(--dur-fast) var(--ease-out), opacity var(--dur-fast);
+}
+
+.y-cook-ing-btn:hover {
+  background: var(--surface-hover);
+}
+
+.y-cook-ing-btn.is-relevant:not(.is-compact) {
+  border-left-color: var(--accent);
+  background: color-mix(in srgb, var(--accent-soft) 65%, transparent);
+}
+
+.y-cook-ing-btn.is-compact {
+  padding: 5px 6px;
+}
+
+.y-cook-ing-btn.is-checked {
+  opacity: 0.48;
+}
+
+.y-cook-ing-btn.is-checked .y-cook-ing-label {
+  text-decoration: line-through;
+}
+
+.y-cook-ing-btn .y-check {
+  margin-top: 2px;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.y-cook-ing-label {
+  flex: 1;
+  min-width: 0;
+}
+
+.y-cook-ing-amt {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent-strong);
+  margin-right: 6px;
+}
+
+.y-cook-ing-name {
+  color: var(--ink);
+}
+
+/* Inline step ingredients card (Mobile portrait or when desktop aside is closed) */
+.y-cook-inline-ings {
+  margin-top: 22px;
+  padding: 14px 14px 12px;
+  border-radius: var(--r-card);
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.y-cook-inline-ings.is-mobile-only {
+  display: none;
+}
+
+.y-cook-inline-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.y-cook-inline-meta {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+}
+
+.y-cook-all-link {
+  margin-top: 8px;
+  padding: 6px 4px 2px;
+  border: none;
+  background: transparent;
+  color: var(--accent-strong);
+  font-size: 0.82rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.y-cook-mobile-ing-btn,
+.y-cook-mobile-only-btn {
+  display: none;
+}
+
+.y-cook-aside-toggle.is-active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+@media (max-width: 639px) {
+  .y-cook-top {
+    padding: 10px 14px;
+  }
+
+  .y-cook-wake-label {
+    display: none;
+  }
+
+  .y-cook-aside-toggle,
+  .y-cook-aside {
+    display: none;
+  }
+
+  .y-cook-mobile-ing-btn {
+    display: inline-flex;
+  }
+
+  .y-cook-mobile-only-btn {
+    display: inline-block;
+  }
+
+  .y-cook-body.has-aside {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .y-cook-stage {
+    padding: 20px 18px;
+    justify-content: flex-start;
+  }
+
+  .y-cook-stage-inner {
+    margin: 0 auto;
+  }
+
+  .y-cook-inline-ings.is-mobile-only {
+    display: block;
+  }
 }
 
 .y-cook-bottom {
@@ -1527,6 +1827,7 @@ img {
   padding: 12px 20px calc(12px + env(safe-area-inset-bottom));
   border-top: 1px solid var(--line);
   background: var(--surface);
+  flex-shrink: 0;
 }
 
 /* Weekly Planner */
