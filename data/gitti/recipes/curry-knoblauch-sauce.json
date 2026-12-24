@@ -1,0 +1,91 @@
+{
+  "id": "curry-knoblauch-sauce",
+  "world": "gitti",
+  "title": "Curry-Knoblauch-Sauce",
+  "subtitle": "Würzige Fondue-Sauce mit Mayonnaise, Joghurt, Senf, Curry, Knoblauch und feinen Erbsen",
+  "category": "Salate & Beilagen",
+  "prepMinutes": 10,
+  "cookMinutes": 0,
+  "servings": 4,
+  "servingsLabel": "Portionen",
+  "veggie": true,
+  "originalImages": [
+    "/images/gitti/originals/curry-knoblauch-sauce-original.jpg"
+  ],
+  "originalNote": "Original-Rezeptausschnitt aus Gittis Sammlung",
+  "tags": [
+    "Fondue",
+    "Soße",
+    "Dip",
+    "Schnell"
+  ],
+  "ingredients": [
+    {
+      "name": "Mayonnaise",
+      "amount": 125,
+      "unit": "g",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Joghurt",
+      "amount": 2,
+      "unit": "EL",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Senf",
+      "amount": 1,
+      "unit": "TL",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Zwiebel",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "geschält und fein gerieben",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Knoblauchzehen",
+      "amount": 2,
+      "unit": "Stück",
+      "note": "geschält und mit Salz zerdrückt",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Salz",
+      "note": "nach Geschmack",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "weißer Pfeffer",
+      "note": "aus der Mühle",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Curry",
+      "amount": 0.5,
+      "unit": "TL",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Zitronensaft",
+      "amount": 0.5,
+      "unit": "TL",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Erbsen",
+      "amount": 0.5,
+      "unit": "kleine Dose",
+      "note": "abgetropft",
+      "aisle": "Vorrat & Trockenes"
+    }
+  ],
+  "steps": [
+    "Die Mayonnaise mit dem Joghurt und dem Senf glatt verrühren.",
+    "Die Zwiebel schälen und fein reiben. Die Knoblauchzehen schälen und mit Salz zerdrücken.",
+    "Zwiebel und Knoblauch dazugeben und mit Salz, weißem Pfeffer, Curry und Zitronensaft abschmecken.",
+    "Zum Schluss die Erbsen unterheben."
+  ]
+}

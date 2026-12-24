@@ -1,0 +1,95 @@
+{
+  "id": "nusshoernchen",
+  "world": "gitti",
+  "title": "Nusshörnchen",
+  "subtitle": "Zarte Frischkäse-Teighörnchen mit gerösteten Haselnüssen, Zimt-Zucker und weißer Kuchenglasur",
+  "category": "Feste & Weihnachten",
+  "prepMinutes": 45,
+  "cookMinutes": 10,
+  "servings": 42,
+  "servingsLabel": "Stück",
+  "veggie": true,
+  "originalImages": [
+    "/images/gitti/originals/nusshoernchen-original.jpg"
+  ],
+  "originalNote": "Original-Rezeptausschnitt aus Gittis Sammlung · Seite 29",
+  "tags": [
+    "Plätzchen",
+    "Weihnachten",
+    "Backen",
+    "Nüsse"
+  ],
+  "ingredients": [
+    {
+      "name": "weiche Butter",
+      "amount": 80,
+      "unit": "g",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Doppelrahmfrischkäse",
+      "amount": 80,
+      "unit": "g",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Zucker",
+      "amount": 70,
+      "unit": "g",
+      "note": "aufgeteilt: 40 g für den Teig, 30 g für die Füllung",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Eier (Kl. M)",
+      "amount": 2,
+      "unit": "Stück",
+      "note": "getrennt",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Mehl",
+      "amount": 150,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Haselnusskerne",
+      "amount": 60,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Zimtpulver",
+      "amount": 0.25,
+      "unit": "TL",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "weiße Kuchenglasur",
+      "amount": 50,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Zuckerdekor",
+      "amount": 2.5,
+      "unit": "EL",
+      "note": "2–3 EL",
+      "aisle": "Backzutaten"
+    }
+  ],
+  "steps": [
+    "Butter, Frischkäse, 40 g Zucker, 1 Prise Salz und die Eigelbe in einer Schüssel mit den Quirlen des Handrührers gründlich verrühren. Mehl zugeben und mit den Knethaken kurz verkneten. Mit den Händen zu einem glatten Teig verkneten, flach drücken und verpackt mind. 2 Stunden kalt stellen.",
+    "Haselnusskerne im Blitzhacker nicht zu fein zerkleinern. In einer Pfanne ohne Fett bei mittlerer Hitze goldgelb rösten. Vollständig abkühlen lassen und mit Zimtpulver und 30 g Zucker mischen.",
+    "Den Ofen auf 180 °C (Umluft 160 °C) vorheizen. Teig auf einer leicht bemehlten Arbeitsfläche 3 mm dünn ausrollen. Mithilfe einer Untertasse (ca. 13 cm Ø) Kreise ausschneiden. Teigreste erneut verkneten und kalt stellen. Kreise in je 6 „Tortenstücke“ schneiden. Teig dünn mit Eiweiß bepinseln und mit der Nussmischung bestreuen. Die Tortenstücke von der breiten Seite aus zur Spitze hin aufrollen und zu kleinen Hörnchen formen.",
+    "Die Hörnchen auf mit Backpapier belegte Bleche setzen und nacheinander im heißen Ofen auf der mittleren Schiene 10 Minuten backen. Vollständig abkühlen lassen.",
+    "Die weiße Kuchenglasur schmelzen und mit einem Teelöffel streifig über den Hörnchen verteilen. Mit Zuckerdekor bestreuen und fest werden lassen."
+  ],
+  "tips": "Gut gelagert halten sie ca. 4 Wochen. Zubereitungszeit ca. 2 Stunden plus Kühlzeiten. Pro Stück: 1 g E, 4 g F, 5 g KH = 61 kcal (258 kJ)."
+}

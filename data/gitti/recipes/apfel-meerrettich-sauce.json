@@ -1,0 +1,81 @@
+{
+  "id": "apfel-meerrettich-sauce",
+  "world": "gitti",
+  "title": "Apfel-Meerrettich-Sauce",
+  "subtitle": "Klassisch-pikante Fondue-Sauce mit gedünsteten Apfelwürfeln, Mayonnaise und geriebenem Meerrettich",
+  "category": "Salate & Beilagen",
+  "prepMinutes": 15,
+  "cookMinutes": 15,
+  "servings": 4,
+  "servingsLabel": "Portionen",
+  "veggie": true,
+  "originalImages": [
+    "/images/gitti/originals/apfel-meerrettich-sauce-original.jpg"
+  ],
+  "originalNote": "Original-Rezeptausschnitt aus Gittis Sammlung",
+  "tags": [
+    "Fondue",
+    "Soße",
+    "Dip",
+    "Hausmannskost"
+  ],
+  "ingredients": [
+    {
+      "name": "Äpfel",
+      "amount": 2,
+      "unit": "Stück",
+      "note": "geschält, entkernt und klein gewürfelt",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Weinessig",
+      "amount": 125,
+      "unit": "ml",
+      "note": "⅛ l (im Text steht Weißwein – siehe Tipp)",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Mayonnaise",
+      "amount": 125,
+      "unit": "g",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "geriebener Meerrettich",
+      "amount": 3,
+      "unit": "EL",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Pfeffer",
+      "amount": 1,
+      "unit": "Prise",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Zitronensaft",
+      "amount": 0.5,
+      "unit": "TL",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Zucker",
+      "amount": 1,
+      "unit": "Prise",
+      "aisle": "Backzutaten"
+    }
+  ],
+  "steps": [
+    "Die Äpfel schälen, entkernen und klein würfeln.",
+    "Den Weißwein bzw. Weinessig und die Äpfel in einen Topf geben und 15 Minuten dünsten. Danach vollständig erkalten lassen.",
+    "Die Mayonnaise und den geriebenen Meerrettich dazurühren.",
+    "Mit Salz, Pfeffer, Zitronensaft und Zucker abschmecken."
+  ],
+  "tips": "Hinweis zum Original-Ausschnitt: In der Zutatenliste steht „⅛ l Weinessig“, im Zubereitungstext „Weißwein“ – ein kleiner Druckfehler im Original. Für einen milderen Geschmack empfiehlt sich Weißwein (oder weniger Essig mit etwas Wasser)."
+}

@@ -1,0 +1,81 @@
+{
+  "id": "steinpilzsosse-zu-fondue",
+  "world": "gitti",
+  "title": "Steinpilzsoße zu Fondue",
+  "subtitle": "Aromatische, handgeschriebene Fondue-Soße mit getrockneten Steinpilzen, geschmorten Zwiebeln, Crème fraîche und Schnittlauch",
+  "category": "Salate & Beilagen",
+  "prepMinutes": 35,
+  "cookMinutes": 30,
+  "servings": 4,
+  "servingsLabel": "Portionen",
+  "veggie": true,
+  "originalImages": [
+    "/images/gitti/originals/steinpilzsosse-zu-fondue-original.jpg"
+  ],
+  "originalNote": "Handgeschriebenes Rezept Nr. (20) aus Gittis Sammlung",
+  "tags": [
+    "Fondue",
+    "Soße",
+    "Pilze",
+    "Beilage"
+  ],
+  "ingredients": [
+    {
+      "name": "getrocknete Steinpilze",
+      "amount": 50,
+      "unit": "g",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Wasser",
+      "amount": 250,
+      "unit": "ml",
+      "note": "¼ l, kochend"
+    },
+    {
+      "name": "Zwiebeln",
+      "amount": 4,
+      "unit": "Stück",
+      "note": "kleingeschnitten",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Butter",
+      "amount": 2,
+      "unit": "EL",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Crème fraîche",
+      "amount": 3,
+      "unit": "EL",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Salz",
+      "note": "nach Geschmack",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Pfeffer",
+      "note": "nach Geschmack",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Muskatnuss",
+      "note": "nach Geschmack",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Schnittlauch",
+      "note": "zum Unterrühren",
+      "aisle": "Obst & Gemüse"
+    }
+  ],
+  "steps": [
+    "Die getrockneten Steinpilze mit dem kochenden Wasser übergießen und 30 Minuten einweichen lassen.",
+    "Inzwischen die kleingeschnittenen Zwiebeln in der Butter 15 Minuten lang dämpfen.",
+    "Crème fraîche und die Steinpilze samt Einweichwasser dazugeben und weitere 15 Minuten dämpfen. Mit Salz, Pfeffer und Muskatnuss würzen.",
+    "Die Soße abkühlen lassen und zum Schluss den Schnittlauch unterrühren."
+  ]
+}

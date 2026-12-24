@@ -1,0 +1,90 @@
+{
+  "id": "paprikasauce",
+  "world": "gitti",
+  "title": "Paprikasauce",
+  "subtitle": "Cremig-pikante Fondue-Sauce mit Mayonnaise, saurer Sahne, Tomatenmark, Tomatenpaprika und Tabasco",
+  "category": "Salate & Beilagen",
+  "prepMinutes": 10,
+  "cookMinutes": 0,
+  "servings": 4,
+  "servingsLabel": "Portionen",
+  "veggie": true,
+  "originalImages": [
+    "/images/gitti/originals/paprikasauce-original.jpg"
+  ],
+  "originalNote": "Original-Rezeptausschnitt aus Gittis Sammlung",
+  "tags": [
+    "Fondue",
+    "Soße",
+    "Dip",
+    "Schnell"
+  ],
+  "ingredients": [
+    {
+      "name": "Mayonnaise",
+      "amount": 100,
+      "unit": "g",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "saure Sahne",
+      "amount": 2,
+      "unit": "EL",
+      "aisle": "Kühlregal & Milch"
+    },
+    {
+      "name": "Tomatenmark",
+      "amount": 2,
+      "unit": "EL",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Tomatenpaprika",
+      "amount": 0.5,
+      "unit": "kleines Glas",
+      "note": "kleingeschnitten",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "Prise",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Pfeffer",
+      "amount": 1,
+      "unit": "Prise",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Paprikapulver",
+      "amount": 1,
+      "unit": "Prise",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Tabasco",
+      "amount": 1,
+      "unit": "Spritzer",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Zitronensaft",
+      "amount": 1,
+      "unit": "TL",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Zucker",
+      "amount": 1,
+      "unit": "Prise",
+      "aisle": "Backzutaten"
+    }
+  ],
+  "steps": [
+    "Die Mayonnaise mit der sauren Sahne und dem Tomatenmark glatt verrühren.",
+    "Den Tomatenpaprika klein schneiden und daruntermischen.",
+    "Mit Salz, Pfeffer, Paprikapulver und Tabasco würzen. Mit Zitronensaft und Zucker abschmecken und alles gut verrühren."
+  ]
+}

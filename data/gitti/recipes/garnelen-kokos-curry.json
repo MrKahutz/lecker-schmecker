@@ -1,0 +1,135 @@
+{
+  "id": "garnelen-kokos-curry",
+  "world": "gitti",
+  "title": "Garnelen-Kokos-Curry",
+  "subtitle": "Pikantes Curry mit Garnelen, frischer Papaya, Kokosmilch, Basmatireis und gerösteten Kokosraspeln",
+  "category": "Hauptgerichte",
+  "prepMinutes": 25,
+  "cookMinutes": 20,
+  "servings": 4,
+  "servingsLabel": "Portionen",
+  "image": "/images/gitti/garnelen-kokos-curry.jpg",
+  "aiGeneratedImage": false,
+  "veggie": false,
+  "sourceNote": "meine Familie & ich 1/2021 · S. 29",
+  "originalImages": [
+    "/images/gitti/originals/garnelen-kokos-curry-original.jpg"
+  ],
+  "originalNote": "meine Familie & ich 1/2021 · Seite 29",
+  "tags": [
+    "Curry",
+    "Garnelen",
+    "Asiatisch",
+    "Gäste"
+  ],
+  "ingredients": [
+    {
+      "name": "Lauchzwiebeln",
+      "amount": 4,
+      "unit": "Stück",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "kleine Papaya",
+      "amount": 1,
+      "unit": "Stück",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Ingwer",
+      "amount": 25,
+      "unit": "g",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Knoblauchzehen",
+      "amount": 2,
+      "unit": "Stück",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Garnelen",
+      "amount": 18,
+      "unit": "Stück",
+      "note": "16–20 Stück, roh, mit Schale",
+      "aisle": "Fleisch & Fisch"
+    },
+    {
+      "name": "Basmatireis",
+      "amount": 300,
+      "unit": "g",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Salz",
+      "note": "nach Geschmack",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "geröstetes Sesamöl",
+      "amount": 1.5,
+      "unit": "EL",
+      "note": "1–2 EL",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "rote Currypaste",
+      "amount": 1.5,
+      "unit": "TL",
+      "note": "1–2 TL (Asienregal)",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Sojasauce",
+      "amount": 2.5,
+      "unit": "EL",
+      "note": "2–3 EL",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Fischsauce",
+      "amount": 3,
+      "unit": "EL",
+      "note": "ersatzweise Sojasauce",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Kokosmilch",
+      "amount": 400,
+      "unit": "ml",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Pfeffer",
+      "note": "nach Geschmack",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "brauner Zucker",
+      "note": "zum Abschmecken",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Limette",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "Saft",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Kokosraspel",
+      "amount": 60,
+      "unit": "g",
+      "note": "geröstet",
+      "aisle": "Backzutaten"
+    }
+  ],
+  "steps": [
+    "Lauchzwiebeln putzen, waschen, in feine Ringe schneiden und beiseitestellen. Papaya schälen, halbieren, Kerne entfernen und das Fruchtfleisch in Stücke schneiden. Ingwer schälen, Knoblauch abziehen, beides klein hacken.",
+    "Garnelen nach Belieben schälen und evtl. etwas Schale an der Schwanzspitze dranlassen. Garnelen am Rücken entlang einschneiden und jeweils den schwarzen Darmfaden entfernen. Garnelen abbrausen und trocken tupfen.",
+    "Reis nach Packungsangabe in Salzwasser kochen.",
+    "Sesamöl in einer breiten Pfanne (oder im Wok) erhitzen, Ingwer und Knoblauch darin andünsten. Currypaste unterrühren. Sojasauce, Fischsauce und Kokosmilch dazugießen, alles 2 Minuten köcheln. Curry mit Salz, Pfeffer, Zucker und Limettensaft abschmecken. Garnelen im Curry gar ziehen lassen (mit Schale 4–5 Minuten, ohne Schale 2–3 Minuten).",
+    "Reis, Papaya und Garnelen-Curry anrichten. Mit gerösteten Kokosraspeln und Lauchzwiebelringen bestreut servieren."
+  ],
+  "tips": "Pro Portion: 585 kcal / 2460 kJ, 45 g KH, 17 g EW, 36 g F."
+}

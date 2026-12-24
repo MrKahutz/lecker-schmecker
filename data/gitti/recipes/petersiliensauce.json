@@ -1,0 +1,74 @@
+{
+  "id": "petersiliensauce",
+  "world": "gitti",
+  "title": "Petersiliensauce",
+  "subtitle": "Warme Kräuter-Fondue-Sauce mit viel glatter Petersilie, Schalotte, Champignons und Magerquark",
+  "category": "Salate & Beilagen",
+  "prepMinutes": 15,
+  "cookMinutes": 8,
+  "servings": 4,
+  "servingsLabel": "Portionen",
+  "veggie": false,
+  "originalImages": [
+    "/images/gitti/originals/petersiliensauce-original.jpg"
+  ],
+  "originalNote": "Original-Rezeptausschnitt aus Gittis Sammlung · Foto: Christian Teubner",
+  "tags": [
+    "Fondue",
+    "Soße",
+    "Kräuter",
+    "Beilage"
+  ],
+  "ingredients": [
+    {
+      "name": "glatte Petersilie",
+      "amount": 130,
+      "unit": "g",
+      "note": "entstielt und gehackt",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Schalotte",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "gehackt",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Hühnerbrühe",
+      "amount": 125,
+      "unit": "ml",
+      "note": "⅛ l",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Salz & Pfeffer",
+      "note": "etwas",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Champignons",
+      "amount": 50,
+      "unit": "g",
+      "note": "gekocht und kleingeschnitten",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Zitronensaft",
+      "note": "etwas",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Magerquark",
+      "amount": 1,
+      "unit": "EL",
+      "aisle": "Kühlregal & Milch"
+    }
+  ],
+  "steps": [
+    "Die Petersilie zusammen mit der gehackten Schalotte in der Hühnerbrühe ca. 5–8 Minuten kochen.",
+    "Mit Salz und Pfeffer würzen, vom Herd nehmen, abkühlen lassen und dann in eine Mixschüssel geben.",
+    "Die Champignons hineingeben und alles fein pürieren.",
+    "Zum Schluss Zitronensaft und Magerquark unterquirlen. Die Sauce im Wasserbad warmhalten."
+  ]
+}

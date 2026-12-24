@@ -1,0 +1,85 @@
+{
+  "id": "tomaten-chutney",
+  "world": "gitti",
+  "title": "Tomaten-Chutney",
+  "subtitle": "Würzig-süßes Vorrats-Chutney aus Tomaten, getrockneten Aprikosen, Ingwer, Knoblauch und Cayennepfeffer",
+  "category": "Salate & Beilagen",
+  "prepMinutes": 25,
+  "cookMinutes": 120,
+  "servings": 2,
+  "servingsLabel": "Gläser (à ¼ l)",
+  "veggie": true,
+  "originalImages": [
+    "/images/gitti/originals/tomaten-chutney-original.jpg"
+  ],
+  "originalNote": "Original-Rezeptausschnitt aus Gittis Sammlung",
+  "tags": [
+    "Chutney",
+    "Eingemachtes",
+    "Grillen",
+    "Vorrat"
+  ],
+  "ingredients": [
+    {
+      "name": "Tomaten",
+      "amount": 1500,
+      "unit": "g",
+      "note": "1,5 kg",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "getrocknete Aprikosen",
+      "amount": 100,
+      "unit": "g",
+      "note": "in feine Streifen geschnitten",
+      "aisle": "Vorrat & Trockenes"
+    },
+    {
+      "name": "Ingwerwurzel",
+      "amount": 1,
+      "unit": "Stück",
+      "note": "etwa 3 cm, geschält und fein gehackt",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Knoblauchzehen",
+      "amount": 4,
+      "unit": "Stück",
+      "note": "abgezogen und fein gehackt",
+      "aisle": "Obst & Gemüse"
+    },
+    {
+      "name": "Zucker",
+      "amount": 300,
+      "unit": "g",
+      "aisle": "Backzutaten"
+    },
+    {
+      "name": "Essig",
+      "amount": 300,
+      "unit": "ml",
+      "note": "300 ccm",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "EL",
+      "aisle": "Gewürze & Öle"
+    },
+    {
+      "name": "Cayennepfeffer",
+      "amount": 1.5,
+      "unit": "TL",
+      "note": "1–2 TL",
+      "aisle": "Gewürze & Öle"
+    }
+  ],
+  "steps": [
+    "Die Tomaten überbrühen, abziehen und grob hacken. Die Aprikosen in feine Streifen schneiden. Ingwer schälen, Knoblauchzehen abziehen und beides fein hacken.",
+    "Alles zusammen mit den Tomaten und Aprikosen in einen breiten, flachen Topf geben. Zucker, Essig, Salz und Cayennepfeffer unterrühren und aufkochen lassen.",
+    "Bei kleiner Hitze etwa 2 Stunden dicklich einkochen lassen. Dabei häufig umrühren.",
+    "In vorbereitete Gläser füllen und sofort gut verschließen."
+  ],
+  "tips": "In weiten, flachen Töpfen verdampft die Flüssigkeit beim Chutneykochen am besten und die Masse dickt eher ein. Hält sich mindestens ein Jahr (pro Glas ca. 1010 kcal / 4225 kJ). Schmeckt gut zu gegrilltem und gebratenem Fleisch oder dünn auf Käse gestrichen."
+}
